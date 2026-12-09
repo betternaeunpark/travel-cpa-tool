@@ -533,11 +533,11 @@ function cardHTML(it){
     </div>
     <div class="perf"></div>
     <div class="stub">
-      <div>
+      <div class="stubL">
         <div class="money">${bp? money(bp.v) : '가격 확인 필요'}<small>${lowest? `${bp.n}곳 중 ${esc(bp.where)} 최저가` : esc(it.priceNote||'참고가')}</small></div>
-        ${lowest? `<div class="cmprow">${Object.entries(it.priceBy).filter(([k,v])=>v!=null).sort((a,b)=>Number(a[1])-Number(b[1])).map(([k,v],i)=> i===0? `<b>${esc(k)} ${money(v)}</b>` : `${esc(k)} ${money(v)}`).join(' · ')}</div>`:''}
       </div>
       <button class="go" data-write="${it.id}">${S.sel.includes(it.id)?'선택됨 ✓':'이 글 쓰기'}</button>
+      ${lowest? `<div class="cmprow">${Object.entries(it.priceBy).filter(([k,v])=>v!=null).sort((a,b)=>Number(a[1])-Number(b[1])).map(([k,v],i)=> i===0? `<b>${esc(k)} ${money(v)}</b>` : `${esc(k)} ${money(v)}`).join(' · ')}</div>`:''}
     </div>
   </article>`;
 }
