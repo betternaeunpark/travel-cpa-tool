@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>여행 CPA 블로그 작성기</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+:root{
+  color-scheme:light dark;
+  --bg:#f4efe4; --paper:#fffdf7; --sunken:#efe7d6;
+  --ink:#1f1c17; --muted:#6d6559; --faint:#9b9183;
+  --line:#e2d8c4; --line2:#eee6d5;
+  --accent:#0e6b58; --accent-2:#0a5344; --accent-soft:#e2efe9;
+  --hot:#bd420c; --hot-soft:#fbeade;
+  --gold:#a8843c;
+  --shadow:0 1px 2px rgba(31,28,23,.05), 0 14px 34px -24px rgba(31,28,23,.5);
+  --r:16px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12110e; --paper:#1b1a16; --sunken:#211f19;
+    --ink:#f2ecdf; --muted:#a69c8c; --faint:#7d7466;
+    --line:#2e2a23; --line2:#252119;
+    --accent:#63c3a7; --accent-2:#8ad9c1; --accent-soft:#1a2b26;
+    --hot:#f08a5f; --hot-soft:#2c1e16;
+    --gold:#d3ab63;
+    --shadow:0 1px 2px rgba(0,0,0,.55), 0 18px 40px -26px rgba(0,0,0,.9);
+  }
+}
+body{
+  background:
+    radial-gradient(1200px 500px at 12% -10%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 70%),
+    var(--bg);
+  color:var(--ink);
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-size:15px; line-height:1.55;
+  padding:calc(10px + env(safe-area-inset-top)) 14px calc(30px + env(safe-area-inset-bottom));
+  -webkit-text-size-adjust:100%; -webkit-tap-highlight-color:transparent;
+}
+h1,h2,h3,h4{margin:0;font-family:Jua,Pretendard,sans-serif;font-weight:400;letter-spacing:-.01em}
+button{font:inherit;color:inherit;cursor:pointer}
+input,textarea,select{font:inherit;color:inherit}
+.wrap{max-width:1560px;margin:0 auto}
+
+/* ── top ── */
+.topbar{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:2px 2px 12px}
+.eyebrow{margin:0 0 3px;font-size:9.5px;letter-spacing:.22em;font-weight:800;color:var(--gold);text-transform:uppercase}
+.brand h1{font-size:26px;line-height:1.1}
+.brand .sub{margin:4px 0 0;font-size:12px;color:var(--muted)}
+.btn{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 13px;font-size:12.5px;font-weight:700;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn.solid{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){ .btn.solid{color:#0d201b} }
+.btn.ghost{background:transparent}
+.btn.sm{padding:6px 10px;font-size:11.5px}
+.btn.wide{width:100%;justify-content:center;padding:13px;font-size:14.5px;border-radius:13px}
+
+/* ── steps ── */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--sunken);border:1px solid var(--line);border-radius:14px;padding:5px;margin:0 0 12px}
+.steps button{border:0;background:transparent;border-radius:10px;padding:9px 4px;font-size:12px;font-weight:800;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:2px}
+.steps button .n{font-family:Jua,sans-serif;font-size:11px;opacity:.7}
+.steps button[aria-selected="true"]{background:var(--paper);color:var(--ink);box-shadow:var(--shadow)}
+.steps button[aria-selected="true"] .n{color:var(--accent);opacity:1}
+
+/* ── layout ── */
+@media (min-width:1024px){ .steps{display:none} }
+.layout{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:1024px){
+  .layout{grid-template-columns:minmax(340px,392px) minmax(0,1fr);gap:22px;align-items:start}
+  .panes{display:grid;gap:20px;min-width:0}
+}
+.pane{min-width:0;display:none}
+.pane.on{display:block}
+@media (min-width:1024px){
+  .pane{display:block!important}
+  .pane-list{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;padding-right:4px}
+  .pane-list::-webkit-scrollbar{width:7px}
+  .pane-list::-webkit-scrollbar-thumb{background:var(--line);border-radius:99px}
+}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+
+/* ── filters ── */
+.filters{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 78%,transparent);padding:2px 0 6px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 8px;min-width:0;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 12px;font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap;flex:0 0 auto}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){ .chip[aria-pressed="true"]{color:#0d201b} }
+.chip.mini{padding:5px 9px;font-size:11.5px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:2px 0 8px}
+.tabs button{border:1px solid var(--line);background:var(--paper);border-radius:11px;padding:8px 4px;font-size:11.5px;font-weight:800;color:var(--muted);line-height:1.25}
+.tabs button[aria-pressed="true"]{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));color:var(--accent-2)}
+.tabs small{display:block;font-size:9.5px;font-weight:600;opacity:.75}
+.search{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--paper);border-radius:11px;padding:8px 10px;margin:0 0 8px}
+.search input{border:0;background:transparent;outline:0;width:100%;font-size:13px}
+.search span{color:var(--faint);font-size:13px}
+.count{font-size:11px;color:var(--faint);padding:0 3px 6px;display:flex;justify-content:space-between;gap:8px}
+
+/* ── ticket card ── */
+.grid{display:grid;gap:10px}
+.ticket{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.ticket.sel{border-color:var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 26%,transparent),var(--shadow)}
+.ticket .head{padding:11px 12px 9px;display:grid;gap:6px}
+.ticket .row1{display:flex;align-items:flex-start;gap:6px;justify-content:space-between}
+.ticket .name{font-family:Jua,sans-serif;font-size:15.5px;line-height:1.28;word-break:keep-all;overflow-wrap:anywhere}
+.ticket .where{font-size:11px;color:var(--muted);display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.dot{width:3px;height:3px;border-radius:99px;background:var(--faint);display:inline-block}
+.pf{font-size:10px;font-weight:800;letter-spacing:.02em;padding:2px 6px;border-radius:6px;background:var(--sunken);color:var(--muted);border:1px solid var(--line)}
+.pf.low{background:var(--hot-soft);color:var(--hot);border-color:color-mix(in srgb,var(--hot) 30%,transparent)}
+.stars{font-size:11.5px;color:var(--muted);display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.stars b{color:var(--ink);font-size:12.5px}
+.stars .r{color:var(--gold);font-weight:800}
+.perf{position:relative;border-top:1px dashed var(--line);margin:0 12px}
+.perf::before,.perf::after{content:"";position:absolute;top:-7px;width:13px;height:13px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.perf::before{left:-19px}
+.perf::after{right:-19px}
+.ticket .stub{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;padding:9px 12px 11px}
+.money{font-family:"JetBrains Mono",Pretendard,monospace;font-weight:700;font-size:16px;line-height:1.1;letter-spacing:-.03em}
+.cmprow{font-size:10px;color:var(--muted);margin-top:3px;line-height:1.45}
+.cmprow b{color:var(--hot);font-weight:800}
+.money small{font-family:Pretendard,sans-serif;font-size:10.5px;font-weight:600;color:var(--faint);display:block;letter-spacing:0;margin-top:2px}
+.stub .go{border:1px solid var(--accent);color:var(--accent-2);background:var(--accent-soft);border-radius:9px;padding:7px 11px;font-size:12px;font-weight:800;white-space:nowrap}
+.stub .go[disabled]{opacity:.55}
+.tag{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:700;color:var(--muted)}
+.tag.lowest{color:var(--hot)}
+.ratebarc{display:flex;gap:2px;margin-top:2px}
+.ratebarc i{height:3px;flex:1;border-radius:9px;background:var(--line);display:block}
+.ratebarc i.on{background:var(--accent)}
+.addcard{border:1px dashed color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--accent-soft) 55%,var(--paper));border-radius:14px;padding:14px;text-align:center;font-size:12.5px;font-weight:800;color:var(--accent-2);display:grid;gap:3px}
+.addcard small{font-weight:600;color:var(--muted);font-size:11px}
+
+/* ── write panel ── */
+.panel{padding:14px}
+.panel + .panel{margin-top:12px}
+.ph{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px}
+.ph h2{font-size:18px}
+.ph .step-no{font-family:Jua,sans-serif;font-size:12px;color:var(--accent)}
+.hint{margin:6px 0 0;font-size:11.5px;line-height:1.5;color:var(--muted)}
+.hint b{color:var(--ink)}
+.selbox{display:grid;gap:8px}
+.selrow{display:flex;gap:9px;align-items:flex-start;justify-content:space-between;border:1px solid var(--line);border-radius:12px;padding:9px 10px;background:var(--sunken)}
+.selrow .slot{font-family:Jua,sans Serif;font-size:12px;color:#fff;background:var(--accent);border-radius:7px;padding:2px 7px;flex:0 0 auto}
+@media (prefers-color-scheme:dark){ .selrow .slot{color:#0d201b} }
+.selrow .nm{font-size:13px;font-weight:800;line-height:1.3;overflow-wrap:anywhere}
+.selrow .meta{font-size:11px;color:var(--muted)}
+.x{border:0;background:transparent;color:var(--faint);font-size:16px;line-height:1;padding:2px 4px}
+.empty{border:1px dashed var(--line);border-radius:12px;padding:16px;text-align:center;color:var(--muted);font-size:12.5px}
+
+.group{margin:0 0 14px}
+.group > label,.glabel{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--ink);margin:0 0 7px}
+.glabel .num{font-family:Jua,sans-serif;color:var(--accent);font-size:12px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:8px 11px;font-size:12px;font-weight:700;color:var(--muted)}
+.opt[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-2)}
+.opt small{display:block;font-size:10px;font-weight:600;opacity:.8;margin-top:1px}
+.field{display:grid;gap:5px}
+.field textarea,.field input[type=text],.field input[type=url],.field input[type=number],.field select{
+  width:100%;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:9px 10px;font-size:13px;outline:0
+}
+.field textarea{min-height:74px;resize:vertical;line-height:1.5}
+.field textarea:focus,.field input:focus,.field select:focus{border-color:var(--accent)}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line);border-radius:11px;padding:10px 11px;background:var(--paper)}
+.sw .t{font-size:12.5px;font-weight:700}
+.sw .d{font-size:10.5px;color:var(--muted);margin-top:1px}
+.toggle{width:42px;height:24px;border-radius:99px;background:var(--line);border:0;position:relative;flex:0 0 auto;transition:.18s}
+.toggle::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:99px;background:#fff;transition:.18s;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.toggle[aria-pressed="true"]{background:var(--accent)}
+.toggle[aria-pressed="true"]::after{left:21px}
+
+/* photos */
+.drop{border:1px dashed color-mix(in srgb,var(--accent) 40%,var(--line));border-radius:12px;padding:16px 12px;text-align:center;background:color-mix(in srgb,var(--accent-soft) 40%,var(--paper));display:grid;gap:4px;justify-items:center}
+.drop .big{font-size:13px;font-weight:800}
+.drop .small{font-size:11px;color:var(--muted)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:10px}
+.thumb{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--sunken);display:grid}
+.thumb img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.thumb .tbar{display:flex;align-items:center;justify-content:space-between;padding:3px 4px;background:var(--paper);border-top:1px solid var(--line)}
+.thumb .tbar button{border:0;background:transparent;font-size:12px;color:var(--muted);padding:1px 4px;line-height:1}
+.thumb .idx{position:absolute;top:4px;left:4px;background:rgba(15,20,18,.72);color:#fff;font-size:10px;font-weight:800;border-radius:6px;padding:1px 5px}
+.thumb .cap{border:0;border-top:1px solid var(--line2);padding:5px 6px;font-size:10.5px;width:100%;background:var(--paper)}
+.thumb .cap:focus{outline:0;background:color-mix(in srgb,var(--accent-soft) 60%,var(--paper))}
+
+/* output */
+.paper{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 15px;box-shadow:var(--shadow)}
+.paper .tt{font-family:Jua,sans-serif;font-size:19px;line-height:1.3;margin:0 0 4px;word-break:keep-all}
+.paper h3{font-family:Jua,sans-serif;font-size:15.5px;margin:18px 0 6px;color:var(--accent-2)}
+.paper p{margin:0 0 9px;font-size:13.5px;line-height:1.72;word-break:keep-all;color:var(--ink)}
+.paper .fig{margin:10px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--sunken)}
+.paper .fig img{width:100%;display:block}
+.paper .fig figcaption{font-size:10.5px;color:var(--muted);padding:5px 8px;text-align:center}
+.paper .cmp{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:12px}
+.paper .cmp th,.paper .cmp td{border:1px solid var(--line);padding:6px 7px;text-align:left;vertical-align:top}
+.paper .cmp th{background:var(--sunken);font-weight:800;font-size:11.5px}
+.paper .cmp td:first-child{font-weight:700;white-space:nowrap;background:color-mix(in srgb,var(--sunken) 55%,var(--paper))}
+.titleopt{display:grid;gap:6px;margin:0 0 12px}
+.titleopt button{text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:9px 11px;font-size:13px;font-weight:700;line-height:1.4}
+.titleopt button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.titleopt span{display:block;font-size:10px;color:var(--muted);font-weight:600;margin-bottom:2px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.actions .full{grid-column:1/-1}
+.copybox{margin-top:14px;border:1px solid var(--line);border-radius:12px;background:var(--sunken);overflow:hidden}
+.copybox .cbt{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 11px;font-size:12px;font-weight:800;border-bottom:1px solid var(--line);background:var(--paper)}
+.copybox .cbt span{font-size:10.5px;font-weight:600;color:var(--muted)}
+.copybox textarea{display:block;width:100%;height:300px;border:0;background:transparent;padding:11px;font-size:12.5px;line-height:1.65;resize:vertical;outline:0;-webkit-user-select:text;user-select:text}
+.warn{border:1px solid color-mix(in srgb,var(--hot) 35%,transparent);background:var(--hot-soft);color:var(--hot);border-radius:10px;padding:9px 11px;font-size:11.5px;font-weight:700;margin:0 0 10px}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:50;display:none;background:rgba(15,14,12,.5);backdrop-filter:blur(2px);padding:16px;overflow:auto}
+.modal.on{display:grid;place-items:center}
+.sheet{width:min(520px,100%);background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
+.sheet h2{font-size:19px;margin:0 0 3px}
+.sheet .hint{margin:0 0 12px}
+.sheet .grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sheet .foot{display:flex;gap:8px;margin-top:14px}
+
+.foot-note{font-size:10.5px;color:var(--faint);line-height:1.5;margin:14px 2px 0;text-align:center}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);border-radius:99px;padding:9px 16px;font-size:12.5px;font-weight:800;opacity:0;pointer-events:none;transition:.22s;z-index:60}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="topbar">
+    <div class="brand">
+      <p class="eyebrow">Travel CPA Writer</p>
+      <h1>여행 CPA 블로그 작성기</h1>
+      <p class="sub">6개 제휴 플랫폼 · 지역별 인기·최저가·아고다 평점 → 네이버 블로그 원고까지</p>
+    </div>
+    <button class="btn" id="openAdd">＋ 직접 추가</button>
+  </header>
+
+  <nav class="steps" id="steps" aria-label="작성 단계">
+    <button data-step="1" aria-selected="true"><span class="n">STEP 1</span>글감 고르기</button>
+    <button data-step="2" aria-selected="false"><span class="n">STEP 2</span>설정·사진</button>
+    <button data-step="3" aria-selected="false"><span class="n">STEP 3</span>원고·복사</button>
+  </nav>
+
+  <div class="layout">
+    <section class="pane pane-list on" id="pane1">
+      <div class="filters">
+        <div class="chips" id="regionChips"></div>
+        <div class="chips" id="cityChips"></div>
+        <div class="tabs" id="sortTabs">
+          <button data-sort="pop" aria-pressed="true">🔥 인기 추천<small>리뷰 많은 순</small></button>
+          <button data-sort="price" aria-pressed="false">💸 최저가·특가<small>플랫폼 최저가 비교</small></button>
+          <button data-sort="rating" aria-pressed="false">⭐ 아고다 평점<small>높은 순</small></button>
+        </div>
+        <div class="chips" id="platformChips"></div>
+        <div class="search"><span>⌕</span><input id="q" type="text" placeholder="상품·도시 검색 (예: 후쿠오카, 호핑)" autocomplete="off"></div>
+      </div>
+      <div class="count"><span id="cnt">–</span><span id="cntNote"></span></div>
+      <div class="grid" id="list"></div>
+      <p class="foot-note">평점·객실·시설 정보는 아고다·예약사 공개 정보를 2026-12-09 전후로 확인한 값입니다. 가격은 표시 날짜 기준 참고가(세금 포함 여부 표기)이며 실시간으로 달라집니다. 링크는 각 플랫폼 상품 페이지로 연결되며, 글에 넣을 때는 본인 제휴 링크로 바꿔 주세요.</p>
+    </section>
+
+    <div class="panes">
+      <section class="pane" id="pane2">
+        <div class="card panel">
+          <div class="ph"><h2>글감 <span class="step-no">STEP 2</span></h2><button class="btn sm ghost" id="toList">＋ 글감 추가</button></div>
+          <div class="selbox" id="selBox"></div>
+          <p class="hint" id="selHint">숙소는 1개, 투어는 A·B 2개를 고르면 비교 글이 만들어집니다.</p>
+        </div>
+
+        <div class="card panel">
+          <div class="ph"><h2>글 설정</h2><span class="step-no" id="modeLabel">숙소 글</span></div>
+
+          <div class="group">
+            <div class="glabel"><span class="num">01</span>글 톤</div>
+            <div class="opts" id="toneOpts">
+              <button class="opt" data-tone="review" aria-pressed="true">후기형<small>내가 다녀온 경험으로</small></button>
+              <button class="opt" data-tone="info" aria-pressed="false">정보형<small>안 가봤지만 알려주는 톤</small></button>
+            </div>
+          </div>
+
+          <div class="group">
+            <div class="glabel"><span class="num">02</span>가격 위치</div>
+            <div class="opts" id="pricePosOpts">
+              <button class="opt" data-pos="flow" aria-pressed="true">글 흐름대로</button>
+              <button class="opt" data-pos="intro" aria-pressed="false">서론</button>
+              <button class="opt" data-pos="b1" aria-pressed="false">본문 1번째</button>
+              <button class="opt" data-pos="b2" aria-pressed="false">본문 2번째</button>
+              <button class="opt" data-pos="b3" aria-pressed="false">본문 3번째</button>
+            </div>
+          </div>
+
+          <div class="group">
+            <div class="glabel"><span class="num">03</span>링크 개수</div>
+            <div class="opts" id="linkOpts">
+              <button class="opt" data-links="auto" aria-pressed="true">글 종류대로</button>
+              <button class="opt" data-links="2" aria-pressed="false">2개</button>
+              <button class="opt" data-links="3" aria-pressed="false">3개</button>
+              <button class="opt" data-links="4" aria-pressed="false">4개</button>
+              <button class="opt" data-links="5" aria-pressed="false">5개</button>
+              <button class="opt" data-links="each" aria-pressed="false">소제목마다</button>
+            </div>
+            <div class="field" style="margin-top:8px">
+              <textarea id="links" placeholder="내 제휴 링크를 한 줄에 하나씩 붙여넣으세요. (마이리얼트립·여기어때·아고다·트립닷컴·클룩·쇼핑커넥트)&#10;비워 두면 [내 제휴링크] 자리표시자로 들어갑니다."></textarea>
+            </div>
+          </div>
+
+          <div class="group">
+            <div class="glabel"><span class="num">04</span>문구·서식</div>
+            <div class="sw" style="margin-bottom:7px">
+              <div><div class="t">대가성 문구 자동 포함</div><div class="d">수수료 안내 문장을 글 끝에 넣습니다</div></div>
+              <button class="toggle" data-toggle="fee" aria-pressed="true" aria-label="대가성 문구"></button>
+            </div>
+            <div class="sw" style="margin-bottom:7px">
+              <div><div class="t">이모지 0개</div><div class="d">네이버 블로그 사용자 스타일 (끄면 이모지 사용)</div></div>
+              <button class="toggle" data-toggle="noemoji" aria-pressed="true" aria-label="이모지 없이"></button>
+            </div>
+            <div class="sw" style="margin-bottom:7px">
+              <div><div class="t">소제목 깔끔한 서식</div><div class="d">소제목을 한 줄로 떼어 굵게 붙여넣기</div></div>
+              <button class="toggle" data-toggle="heads" aria-pressed="true" aria-label="소제목 서식"></button>
+            </div>
+            <div class="sw">
+              <div><div class="t">공식 사진 사용 안내</div><div class="d">가 본 적 없으면 공식 사진을 씁니다</div></div>
+              <button class="toggle" data-toggle="official" aria-pressed="true" aria-label="공식 사진 안내"></button>
+            </div>
+          </div>
+
+          <div class="group" style="margin-bottom:0">
+            <div class="glabel"><span class="num">05</span>내 사진 첨부 (폰·PC 모두)</div>
+            <div class="drop" id="drop">
+              <div class="big">사진을 고르거나 여기로 끌어다 놓으세요</div>
+              <div class="small">여러 장 한 번에 · JPG·PNG·HEIC · 순서는 아래에서 바꿀 수 있어요</div>
+              <input type="file" id="fileInput" accept="image/*" multiple class="sr">
+              <button class="btn sm solid" id="pickBtn" type="button">사진 선택</button>
+            </div>
+            <div class="thumbs" id="thumbs"></div>
+            <p class="hint" id="photoHint">사진을 넣으면 본문에 [사진1], [사진2] 위치가 자동으로 잡힙니다. 캡션은 사진 아래 칸에 적어 주세요. 첨부한 사진은 이 화면에서만 유지되니, 새로 열면 다시 골라 주세요.</p>
+          </div>
+
+          <div class="actions">
+            <button class="btn wide solid full" id="genBtn">원고 생성 →</button>
+          </div>
+          <p class="hint">생성 후 STEP 3에서 제목 3안을 고르고 복사하면 네이버 에디터에 그대로 붙습니다.</p>
+        </div>
+      </section>
+
+      <section class="pane" id="pane3">
+        <div class="card panel" id="outPanel">
+          <div class="ph"><h2>완성 원고 <span class="step-no">STEP 3</span></h2><button class="btn sm ghost" id="regen">↻ 다시 생성</button></div>
+          <div id="outEmpty" class="empty">왼쪽에서 글감을 고르고 <b>원고 생성</b>을 누르면 여기에 원고가 나옵니다.</div>
+          <div id="outBody" style="display:none"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="addModal">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="addTitle">
+    <h2 id="addTitle">목록에 없는 상품 추가</h2>
+    <p class="hint">내 제휴 링크가 있는 상품이나 새로 찾은 상품을 바로 글로 만들 수 있어요. 저장하면 이 기기에 남습니다.</p>
+    <div class="field" style="margin-bottom:8px"><input type="text" id="aName" placeholder="상품·숙소 이름 (예: 컴포트인 후쿠오카 텐진)"></div>
+    <div class="grid2" style="margin-bottom:8px">
+      <div class="field"><select id="aType"><option value="stay">숙소</option><option value="tour">투어·입장권</option></select></div>
+      <div class="field"><select id="aRegion">
+        <option value="japan">일본</option><option value="vietnam">베트남</option><option value="thailand">태국</option>
+        <option value="taiwan-hk">대만·홍콩</option><option value="guam-hawaii">괌·하와이</option>
+        <option value="europe-americas">유럽·미주</option><option value="korea">국내</option>
+      </select></div>
+    </div>
+    <div class="grid2" style="margin-bottom:8px">
+      <div class="field"><input type="text" id="aCity" placeholder="도시 (예: 후쿠오카)"></div>
+      <div class="field"><select id="aPlatform">
+        <option>마이리얼트립</option><option>여기어때</option><option>아고다</option><option>트립닷컴</option><option>클룩</option><option>쇼핑커넥트</option>
+      </select></div>
+    </div>
+    <div class="grid2" style="margin-bottom:8px">
+      <div class="field"><input type="number" id="aPrice" placeholder="1박/1인 가격(원)" step="100"></div>
+      <div class="field"><input type="number" id="aRating" placeholder="평점 (10점 만점, 없으면 비움)" step="0.1"></div>
+    </div>
+    <div class="field" style="margin-bottom:8px"><input type="url" id="aUrl" placeholder="제휴·상품 링크 URL"></div>
+    <div class="field" style="margin-bottom:8px"><textarea id="aNote" placeholder="위치·객실·시설 메모 (예: 하카타역 도보 5분, 트윈 22㎡, 조식 1,800엔)"></textarea></div>
+    <div class="foot">
+      <button class="btn solid" id="addSave" style="flex:1;justify-content:center">추가하기</button>
+      <button class="btn ghost" id="addCancel">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = {"checkedAt":"2026-12-09","note":"평점·객실·시설은 아고다/예약사 공개 정보에서 2026-12-09 전후로 확인한 값. 가격은 표시 날짜 기준 참고가(세금 포함)이며 실시간 변동.","items":[{"id":"apa-roppongi","name":"APA 호텔 앤 리조트 롯폰기 에키히가시","nameLocal":"アパホテル＆リゾート〈六本木駅東〉","type":"stay","region":"japan","city":"도쿄","platform":"여기어때","rating":8.6,"reviews":15450,"scores":{"clean":9.1,"service":9.0,"value":8.9,"location":9.2},"weak":"객실이 11~15㎡로 좁고 에어컨 소음 지적","loc":"롯폰기역 5번 출구 도보 6분 · 롯폰기잇초메역 2번 출구 도보 5분","locShort":"롯폰기역 도보 6분","room":"더블 11㎡ · 트윈 15㎡ · 침대 밑 수납 · 도쿄타워 뷰 일부","facil":"18층 인공온천 대욕장·노천탕, 조식 뷔페, 24시간 프런트","price":149468,"priceNote":"12/18 1박 세금 포함","priceFrom":92024,"priceBy":{"여기어때":110810},"priceByNote":"12/09 강의 화면 기준 3곳 비교","url":"https://www.agoda.com/ko-kr/apa-hotel-resort-roppongi-ekihigashi/hotel/tokyo-jp.html","pop":94},{"id":"comfort-inn-tenjin","name":"컴포트 인 후쿠오카 텐진","nameLocal":"コンフォートイン福岡天神","type":"stay","region":"japan","city":"후쿠오카","platform":"아고다","rating":8.5,"reviews":1404,"scores":{"clean":8.7,"service":8.8,"value":8.6,"location":9.2},"weak":"도로변이라 차 소리·방음 아쉬움, 객실 협소","loc":"텐진미나미역 도보 3분(220m) · 하카타역 도보 20분 · 공항 6.3km","locShort":"텐진미나미역 도보 3분","room":"3성 125실 · 더블/트윈, 일본 비즈니스호텔 기준 보통 크기","facil":"1층 코메다커피 조식, 투숙객 드링크바, 코인세탁, 짐 보관함","price":108000,"priceNote":"60일 최저 1박 약 $79.76(≈11만원)","priceFrom":108000,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/comfort-inn-fukuoka-tenjin/hotel/fukuoka-jp.html","pop":88},{"id":"cross-osaka","name":"크로스 호텔 오사카","nameLocal":"クロスホテル大阪","type":"stay","region":"japan","city":"오사카","platform":"아고다","rating":9.0,"reviews":22075,"scores":{"clean":9.2,"service":9.2,"value":8.8,"location":9.7},"weak":"대욕장·사우나·주차장 없음, 객실 크기 아쉬움","loc":"지하철 난바역 14번 출구 도보 3분 · 글리코 간판 1분 · 신사이바시역 5분","locShort":"난바역 도보 3분","room":"더블 24㎡ · 트윈/킹 27㎡ · 욕실·화장실 분리, 욕조 있음 · 229실","facil":"크로스 라운지 15:00~22:00(음료 무료), 조식 뷔페 7:00~10:30(3,300엔)","price":251003,"priceNote":"12/2 1박 세금 포함","priceFrom":189824,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/cross-hotel-osaka/hotel/osaka-jp.html","pop":91},{"id":"mitsui-sapporo","name":"미쓰이 가든 호텔 삿포로","nameLocal":"三井ガーデンホテル札幌","type":"stay","region":"japan","city":"삿포로","platform":"아고다","rating":8.6,"reviews":15777,"scores":{"clean":8.9,"service":8.9,"value":8.5,"location":9.0},"weak":"샤워실·욕실 아쉬움 지적, 겨울 성수기 가격 급등","loc":"삿포로역 도보 3~5분(380m) · 홋카이도청 290m","locShort":"삿포로역 도보 4분","room":"4성 177실 · 세미더블~이그제큐티브 트윈 36㎡","facil":"대욕장·노천탕, 조식 2,970엔, 짐 보관, 주차","price":420800,"priceNote":"12/18 1박 세금 포함(성수기)","priceFrom":87012,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/mitsui-garden-hotel-sapporo/hotel/sapporo-jp.html","pop":80},{"id":"rizzan","name":"리잔 씨파크 호텔 탄차 베이","nameLocal":"リザンシーパークホテル谷茶ベイ","type":"stay","region":"japan","city":"오키나와","platform":"아고다","rating":8.5,"reviews":17944,"scores":{"clean":8.4,"service":8.8,"value":8.7,"location":8.5},"weak":"시설 연식, 주차장이 도로 건너편","loc":"온나손 · 전용 해변까지 50m · 나하공항 리무진 버스 정차","locShort":"전용 해변 50m","room":"객실 32㎡ 이상 · 오션뷰 디럭스·트리플, 총 1,000실 규모","facil":"전용 비치, 실내외 수영장, 조식 뷔페 2곳, 스파, 피트니스","price":146536,"priceNote":"1박 참고가","priceFrom":146536,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/rizzan-sea-park-hotel-tancha-bay/hotel/okinawa-main-island-jp.html","pop":84},{"id":"tokyo-disney","name":"도쿄 디즈니랜드 1데이 패스포트","nameLocal":"東京ディズニーランド 1デーパスポート","type":"tour","region":"japan","city":"도쿄","platform":"클룩","rating":null,"reviews":null,"scores":{},"weak":"날짜 지정권이라 변경·환불 제한, 주말 1,500엔 비쌈","loc":"마이하마역 도보 5분 · JR 게이요선","locShort":"마이하마역 도보 5분","room":"1일 지정일 입장권 · 어른 18세 이상 / 청소년 12~17세 / 어린이 4~11세","facil":"공식 1데이 어른 10,900엔(12월 평일)·12,400엔(토요일)","price":75600,"priceNote":"클룩 표시 최저가(12/1), 어른 기준 날짜별 상이","priceFrom":75600,"priceBy":{"클룩":75600,"트립닷컴":75105,"마이리얼트립":92608},"priceByNote":"12/1 각 판매처 표시가, 12/18 어른 1장 기준","url":"https://www.klook.com/ko/activity/2273-tokyo-disneyland-ticket/","pop":96},{"id":"grand-mercure-danang","name":"그랜드 머큐어 다낭","nameLocal":"Grand Mercure Danang","type":"stay","region":"vietnam","city":"다낭","platform":"아고다","rating":8.5,"reviews":1308,"scores":{"clean":9.0,"service":8.9,"value":8.6,"location":8.2},"weak":"시내 중심과 거리 있어 그랩 필요, 일부 객실 노후","loc":"한강변 하이쩌우 · 다낭공항 차 10분 · 다낭역 3.2km","locShort":"공항 차 10분","room":"5성 272실 · 디럭스 26㎡(시티뷰) · 리버뷰 트윈 26㎡","facil":"야외 수영장, 사우나·스파, 피트니스, 조식 뷔페, 무료 주차","price":203728,"priceNote":"12/17 1박 세금 포함","priceFrom":79027,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/grand-mercure-danang/hotel/da-nang-vn.html","pop":87},{"id":"shilla-haeundae","name":"신라스테이 부산 해운대","nameLocal":"Shilla Stay Busan Haeundae","type":"stay","region":"korea","city":"부산","platform":"여기어때","rating":8.7,"reviews":21288,"scores":{"clean":9.0,"service":9.0,"value":8.6,"location":9.3},"weak":"방음·에어컨 지적, 조식 1인 28,000원","loc":"해운대 해수욕장 110m · 해운대역 도보 7~10분 · 김해공항 차 60분","locShort":"해수욕장 110m","room":"4성 407실 · 스탠다드 패밀리 오션뷰 29㎡(3인) · 프리미어 디럭스 29㎡","facil":"루프톱 인피니티 풀·자쿠지, 피트니스, 조식 뷔페, 무료 주차, 24시간 라운지","price":217140,"priceNote":"12/15 1박 세금 포함","priceFrom":109277,"priceBy":{"여기어때":217140},"priceByNote":"여기어때 9.2점(2,705건)","url":"https://www.agoda.com/ko-kr/shilla-stay-haeundae/hotel/busan-kr.html","pop":90},{"id":"havana-nhatrang","name":"하바나 나트랑 호텔","nameLocal":"Havana Nha Trang Hotel","type":"stay","region":"vietnam","city":"나트랑","platform":"아고다","rating":8.9,"reviews":28545,"scores":{"clean":9.1,"service":9.2,"value":9.2,"location":9.4},"weak":"체크인 시간대 로비 혼잡, 가구·카펫 노후, 수영장 그늘","loc":"쩐푸비치(쩐푸 거리) 바로 앞 · 지하 전용 터널로 해변 직통 · 깜란공항 차 50분","locShort":"쩐푸비치 앞","room":"5성 · 오션뷰 객실 다수 · 3베드룸 오션뷰 스위트까지 · 넓은 객실","facil":"루프톱 인피니티 풀, 사우나·스파, 피트니스, 조식 뷔페, 프라이빗 비치(터널)","price":60387,"priceNote":"1박 참고가(조식 포함 후기 다수)","priceFrom":60387,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/havana-nha-trang-hotel/hotel/nha-trang-vn.html","pop":93},{"id":"novotel-phuquoc","name":"노보텔 푸꾸옥 리조트","nameLocal":"Novotel Phu Quoc Resort","type":"stay","region":"vietnam","city":"푸꾸옥","platform":"아고다","rating":8.7,"reviews":7205,"scores":{"clean":8.7,"service":8.7,"value":8.6,"location":8.8},"weak":"샤워실·방음 지적, 레스토랑 선택지 아쉬움","loc":"롱비치 남쪽 즈엉또 · 푸꾸옥공항 차 10분(4.5km) · 혼톰 케이블카 11.6km","locShort":"공항 차 10분","room":"5성 366실 · 디럭스~스위트, 1세~15세 무료 숙박","facil":"수영장 2곳, 전용 해변(일몰 서향), 키즈클럽, 테니스·탁구·자전거, 사우나·스파, 조식","price":296265,"priceNote":"최근 18일 최저 1박(세금 별도)","priceFrom":296265,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/novotel-phu-quoc-resort/hotel/phu-quoc-vn.html","pop":82},{"id":"nhatrang-crazy-hop","name":"나트랑 크레이지 파티 호핑투어","nameLocal":"Nha Trang Crazy Party Hopping","type":"tour","region":"vietnam","city":"나트랑","platform":"마이리얼트립","rating":4.9,"reviews":1051,"scores":{},"weak":"최소 15인 모객, 파티 음악 소리 큼(아이 동반엔 무리), 시외 픽드랍 추가금","loc":"시내 호텔 무료 픽업·드랍 · 선착장 집결(픽업 30분) · 최대 150명 승선","locShort":"시내 픽드랍 포함","duration":"약 6시간(오전 출발~오후 복귀)","includes":"한국인 가이드, 혼문섬 입장, 점심(BBQ·해물라면·김치·밥), 무제한 맥주·음료, 요트 미끄럼틀·트램펄린·패들보드, 스노클링·낚시 장비, 타월 1인 1장","facil":"팀당 직원 배정 · 한국인 전용 조인투어 · 즉시확정","price":58500,"priceNote":"10% 할인가(정가 65,000원) · 성인 1인","priceFrom":58500,"priceBy":{"마이리얼트립":58500,"여기어때":65000},"priceByNote":"여기어때 표시 정가 기준","url":"https://experiences.myrealtrip.com/products/3159963","pop":89},{"id":"nhatrang-kids-hop","name":"나트랑 키즈 가족 호핑투어","nameLocal":"Nha Trang Kids Family Hopping","type":"tour","region":"vietnam","city":"나트랑","platform":"여기어때","rating":null,"reviews":null,"scores":{},"weak":"해양 액티비티는 만 6세 이상, 시외 지역 픽드랍 추가금(아미아나 팀당 10$·깜란 15$)","loc":"오전 8시 선착장 집결 · 시내 호텔 무료 픽업·드랍","locShort":"시내 픽업 08:00","duration":"오전 8시 픽업 ~ 오후 복귀(약 5~6시간)","includes":"한국인 가이드, 팀당 현지 스텝, 혼문섬+코랄/소이미니비치 입장료, 점심·간식, 고프로 촬영, 패들보드·수상 트램펄린·낚시대, 유아용 구명조끼, 모래놀이 키트, 타월 무료","facil":"48개월 이하 무료 동반 · 베이비시터 옵션(별도) · 어린이 물고기 체험존","price":45000,"priceNote":"10% 쿠폰가(정가 50,000원) · 1인(잔금 현장 결제 별도 안내)","priceFrom":45000,"priceBy":{"여기어때":45000},"priceByNote":"레츠비트립 판매","url":"https://www.yeogi.com/experience/detail/%ED%88%AC%EC%96%B4-%EB%82%98%ED%8A%B8%EB%9E%91-%EC%A6%89%EC%8B%9C%ED%99%95%EC%A0%95-p2236","pop":85},{"id":"banahills-ticket","name":"다낭 바나힐 & 골든브릿지 입장권","nameLocal":"Bà Nà Hills & Golden Bridge","type":"tour","region":"vietnam","city":"다낭","platform":"클룩","rating":null,"reviews":null,"scores":{},"weak":"케이블카 대기 길고 오후엔 붐빔, 차량은 별도 예약(왕복 이동 40분)","loc":"다낭 시내에서 차 40분 · 케이블카 탑승 후 골든브릿지·프렌치빌리지 이동","locShort":"시내에서 차 40분","duration":"입장권 기준 자유 이용(오전 8시 전후 입장 권장)","includes":"왕복 케이블카 + 골든브릿지·르자댕·프렌치빌리지·판타지파크 입장","facil":"뷔페 옵션 별도 · 99cm 이하 무료, 100~139cm 아동권","price":52300,"priceNote":"입장권 성인(클룩) / 뷔페 포함 64,000원","priceFrom":52300,"priceBy":{"클룩":52300,"마이리얼트립":53000},"priceByNote":"뷔페 포함 시 클룩 64,000원·마이리얼트립 68,500원","url":"https://www.klook.com/ko/activity/10513-ba-na-hills-golden-bridge-ticket/","pop":88},{"id":"centara-centralworld","name":"센타라 그랜드 앳 센트럴월드","nameLocal":"Centara Grand at CentralWorld","type":"stay","region":"thailand","city":"방콕","platform":"아고다","rating":8.9,"reviews":25898,"scores":{"clean":9.0,"service":8.9,"value":8.8,"location":9.4},"weak":"조식 942 THB로 비싼 편, 수영장은 26층 규모 대비 작음","loc":"BTS 시암역 도보 9분(560m) · 씨롬역 14분 · 센트럴월드 몰 직결","locShort":"BTS 시암역 도보 9분","room":"5성 55층 · 디럭스~투베드룸 스위트 · 발코니/테라스 일부","facil":"26층 야외 수영장, 루프탑바 Red Sky, 스파 센바레, 피트니스, 테니스, 컨벤션","price":320000,"priceNote":"평균 1박 $220 수준(아고다 안내)","priceFrom":320000,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/centara-grand-at-central-world-hotel/hotel/bangkok-th.html","pop":88},{"id":"anantara-chiangmai","name":"아난타라 치앙마이 리조트","nameLocal":"Anantara Chiang Mai Resort","type":"stay","region":"thailand","city":"치앙마이","platform":"아고다","rating":9.4,"ratingSrc":"익스피디아","reviews":368,"scores":{},"weak":"가격대 높음, 야시장·올드시티까지 도보 15~20분","loc":"핑강변(Charoenprathet Rd) · 나이트바자 도보 10분 · 공항 차 15분","locShort":"핑강변·나이트바자 도보 10분","room":"5성 84실 · 테라스 딜럭스~리버프론트 스위트 · 발코니","facil":"야외 수영장(캐바나·선베드), Anantara Spa, 피트니스·요가, 리버사이드 레스토랑, 무료 주차","price":708426,"priceNote":"12/18 1박(세금 별도) · 총액 840,902원","priceFrom":708426,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/anantara-chiang-mai-resort/hotel/chiang-mai-th.html","pop":70},{"id":"eaton-hk","name":"이튼 HK","nameLocal":"Eaton HK","type":"stay","region":"taiwan-hk","city":"홍콩","platform":"아고다","rating":8.5,"reviews":26493,"scores":{"clean":8.6,"service":8.6,"value":8.3,"location":9.0},"weak":"방음 아쉬움, 객실 17㎡로 좁음","loc":"조던 네이선로드 380 · MTR 조던역 도보 3분 · 빅토리아하버 930m","locShort":"MTR 조던역 도보 3분","room":"4성 465실 · 이튼룸 17㎡ · 서재 25㎡ · 살롱 28㎡","facil":"옥상 수영장, 피트니스, 조식 뷔페, 지하 미슐랭 딤섬집, 반려동물 동반","price":190000,"priceNote":"12/17 1박 세금 포함","priceFrom":138196,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/eaton-hk/hotel/hong-kong-hk.html","pop":86},{"id":"hyatt-guam","name":"하얏트 리젠시 괌","nameLocal":"Hyatt Regency Guam","type":"stay","region":"guam-hawaii","city":"괌","platform":"아고다","rating":8.6,"ratingSrc":"익스피디아","reviews":1004,"scores":{},"weak":"리조트 수준 대비 객실 노후 언급, 조식·공항셔틀 별도","loc":"투몬비치 바로 앞 · 마이크로네시아몰 도보 5분 · 공항 차 10분","locShort":"투몬비치 앞","room":"4.5성 450실 · 오션뷰·랜ai 발코니 · 추가침대 가능","facil":"야외 수영장 4곳+어린이풀(워터슬라이드), 스파, 24시간 피트니스, 레스토랑 4곳, 비치 요가","price":316800,"priceNote":"12/10 1박(세금 별도) · 총액 351,648원","priceFrom":316800,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/hyatt-regency-guam/hotel/guam-gu.html","pop":84},{"id":"hilton-hawaiian-village","name":"힐튼 하와이안 빌리지 와이키키","nameLocal":"Hilton Hawaiian Village Waikiki Beach Resort","type":"stay","region":"guam-hawaii","city":"호놀룰루","platform":"아고다","rating":8.4,"ratingSrc":"익스피디아","reviews":10338,"scores":{},"weak":"리조트 피 30달러선 별도, 2,860실 규모라 동선·체크인 대기","loc":"와이키키 서쪽 끝 해변 22에이커 · 알라모아나몰 도보 15분 · 공항 차 25분","locShort":"와이키키 비치프론트","room":"4.5성 2,860실 · 라나이(발코니) 객실 · 오션뷰 선택","facil":"라군·워터슬라이드 수영장 5곳, 매주 금요일 불꽃놀이, 루아우, 레스토랑 9곳, 스파","price":461138,"priceNote":"12/15 1박 세금 포함 총액(표시가 316,741원+세금)","priceFrom":316741,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/hilton-hawaiian-village-waikiki-beach-resort/hotel/honolulu-hi-us.html","pop":83},{"id":"caesar-park-taipei","name":"시저 파크 호텔 타이베이","nameLocal":"Caesar Park Hotel Taipei","type":"stay","region":"taiwan-hk","city":"타이베이","platform":"아고다","rating":8.3,"reviews":35402,"scores":{"clean":8.2,"service":8.5,"value":8.0,"location":9.5},"weak":"에어컨·방음 불만, 가성비는 타이베이역 평균보다 낮음","loc":"타이베이역 160m · B1이 지하상가·MRT M6와 연결(비 안 맞고 이동)","locShort":"타이베이역 도보 1분","room":"5성 478실 · 메트로폴리스 트윈 33㎡ · 스위트 50㎡","facil":"옥상 스카이 풀, 사우나·스파, 피트니스, 조식 뷔페, B1 식당가 직결","price":353916,"priceNote":"12/18 1박 세금 포함","priceFrom":70853,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/caesar-park-hotel-taipei_6/hotel/taipei-tw.html","pop":85},{"id":"damnoen-saduak","name":"담넌사두억 수상시장+매끌렁 반일투어","nameLocal":"Damnoen Saduak & Maeklong Railway Market","type":"tour","region":"thailand","city":"방콕","platform":"마이리얼트립","rating":4.8,"reviews":2444,"scores":{},"weak":"배값 150바트·팁 별도, 최소 4인 모객, 더위 심함","loc":"아속역 로빈슨백화점 1층 맥도날드 앞 07:50 집결 · 13:15 복귀","locShort":"아속역 07:50 집결","duration":"약 6시간(07:50~13:15)","includes":"한국어 가이드, 전용 차량, 매끌렁 기차표(3정거장), 수상시장 관광","facil":"수상시장 보트 30분(별도 150바트) · 반일 코스","price":22525,"priceNote":"15% 할인가 · 1인","priceFrom":22525,"priceBy":{"마이리얼트립":22525},"priceByNote":"단독(우리끼리) 투어는 28,906원부터","url":"https://experiences.myrealtrip.com/products/4887164","pop":90},{"id":"hotel-eiffel-seine","name":"호텔 에펠 세인","nameLocal":"Hotel Eiffel Seine","type":"stay","region":"europe-americas","city":"파리","platform":"아고다","rating":8.7,"reviews":3408,"scores":{"clean":8.3,"service":8.6,"value":7.8,"location":9.0},"weak":"가성비 점수 7.8로 낮음, 객실 협소·엘리베이터 작음","loc":"메트로 비르아켐역 60m · 에펠탑 도보 8분 · 세느강변","locShort":"비르아켐역 도보 1분","room":"3성 · 클래식 더블~패밀리룸, 파리 기준 좁은 편","facil":"조식 룸, 바, 24시간 프런트, 짐 보관, 무료 Wi-Fi","price":null,"priceNote":"날짜별 요금 상이 — 아고다에서 확인","priceFrom":null,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/hotel-eiffel-seine/hotel/paris-fr.html","pop":76},{"id":"hotel-artemide","name":"호텔 아르테미데","nameLocal":"Hotel Artemide","type":"stay","region":"europe-americas","city":"로마","platform":"아고다","rating":9.2,"reviews":2772,"scores":{"clean":9.2,"service":9.2,"value":8.9,"location":8.8},"weak":"스파 별도(90분 €30·16세 이상), 베이직 더블 13㎡","loc":"테르미니역 도보 10분(640m) · 레푸블리카역 250m · 콜로세움 1.2km","locShort":"테르미니역 도보 10분","room":"4성 · 베이직 더블 13㎡~디럭스·스위트, 매일 무료 미니바","facil":"Artemis Spa(사우나·스팀), 피트니스, 레스토랑, 24시간 프런트","price":136449,"priceNote":"최저 1박(세금 별도) · 평균 346,997원","priceFrom":136449,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/hotel-artemide/hotel/rome-it.html","pop":79},{"id":"hgi-times-square","name":"힐튼 가든 인 뉴욕 타임스스퀘어 노스","nameLocal":"Hilton Garden Inn New York Times Square North","type":"stay","region":"europe-americas","city":"뉴욕","platform":"아고다","rating":8.5,"reviews":2112,"scores":{"clean":8.9,"service":8.7,"value":8.2,"location":9.4},"weak":"객실·엘리베이터 좁음, 뉴욕 물가상 가성비 낮음","loc":"47-50st 록펠러센터역 230m · 타임스스퀘어 도보 5분","locShort":"타임스스퀘어 도보 5분","room":"3성 · 퀸/킹 스탠다드~패밀리룸, 뉴욕 기준 보통 크기","facil":"피트니스, 레스토랑·바, 24시간 프런트, 짐 보관, 주차(유료)","price":null,"priceNote":"날짜별 요금 상이 — 아고다에서 확인","priceFrom":null,"priceBy":{},"priceByNote":"","url":"https://www.agoda.com/ko-kr/cambria-hotel-new-york-times-square/hotel/new-york-ny-us.html","pop":78},{"id":"catalonia-plaza","name":"카탈로니아 바르셀로나 플라자","nameLocal":"Catalonia Barcelona Plaza","type":"stay","region":"europe-americas","city":"바르셀로나","platform":"아고다","rating":8.7,"ratingSrc":"공식 사이트","reviews":null,"scores":{"clean":9.3,"service":9.1,"value":8.7,"location":9.5},"weak":"투숙객 주차 €27/일, 플라자 에스파냐는 구시가와 거리 있음","loc":"플라자 에스파냐 정문 앞 · 메트로·버스 환승 · 공항버스 정류장 도보 2분","locShort":"플라자 에스파냐 앞","room":"4성 · 더블 22㎡~파노라믹 스위트 80㎡ · 방음·상층 리노베이션","facil":"옥상 수영장(파노라마 뷰), 짐, 3개 레스토랑(타파스·지중해·일식), 11개 회의실","price":148000,"priceNote":"€102~ 공식 요금(세금 별도, 약 15만원)","priceFrom":148000,"priceBy":{},"priceByNote":"","url":"https://www.cataloniahotels.com/en/hotel/catalonia-barcelona-plaza","pop":74},{"id":"nine-tree-myeongdong2","name":"나인트리 바이 파르나스 서울 명동2","nameLocal":"NINE TREE BY PARNAS SEOUL MYEONGDONG 2","type":"stay","region":"korea","city":"서울","platform":"여기어때","rating":8.8,"reviews":31550,"scores":{"clean":9.1,"service":9.0,"value":8.9,"location":8.8},"weak":"주차 불가, 조식 30,000원, 에어컨·방음 지적","loc":"을지로3가역 210m 도보 2분 · 명동 720m · 충무로역 450m","locShort":"을지로3가역 도보 2분","room":"4성 408실 · 남산뷰 스카이 더블 27㎡ · 트리플은 화장실·욕실 분리","facil":"피트니스, 조식 뷔페, 편의점, 24시간 프런트, 짐 보관","price":310899,"priceNote":"12/15 1박 세금 포함","priceFrom":166732,"priceBy":{"아고다":310899,"쿠팡여행":273000,"호텔스닷컴":254635,"여기어때":310899},"priceByNote":"12/15 기준 · 여기어때는 9.6점(2,017건)","url":"https://www.agoda.com/ko-kr/nine-tree-premier-hotel-myeong-dong-2/hotel/seoul-kr.html","pop":92},{"id":"paradise-city","name":"파라다이스 시티","nameLocal":"Paradise City","type":"stay","region":"korea","city":"인천","platform":"여기어때","rating":9.0,"reviews":13886,"scores":{"clean":9.5,"service":9.5,"value":9.1,"location":8.6},"weak":"조식 1인 75,000원, 가격 대비 만족도 아쉬움 39%","loc":"인천공항 차 5분 · 파라다이스시티역 300m · 서울 도심 50km","locShort":"공항 차 5분","room":"5성 711실 · 프리미어 디럭스~코너 스위트 · 씨메르·원더박스 포함 상품","facil":"씨메르 스파, 워터파크, 실내외 수영장, 카지노, 원더박스 키즈, 볼링·당구, 공항 셔틀","price":517000,"priceNote":"12/16 1박 세금 포함(씨메르·원더박스 포함 상품)","priceFrom":272000,"priceBy":{"아고다":517000,"여기어때":517000},"priceByNote":"여기어때 9.8점(2,444건)","url":"https://www.agoda.com/ko-kr/paradise-hotel-resort-paradise-city/hotel/incheon-kr.html","pop":89},{"id":"usj-express4","name":"유니버설 스튜디오 재팬 익스프레스 패스 4","nameLocal":"USJ エクスプレス・パス 4","type":"tour","region":"japan","city":"오사카","platform":"클룩","rating":null,"reviews":null,"scores":{},"weak":"입장권 별도(68,400원~), 취소·변경 불가, 키 미달 탑승 불가도 환불 없음","loc":"유니버설시티역 도보 5분 · 신오사카역에서 JR 20분","locShort":"유니버설시티역 도보 5분","duration":"1일(시간 지정 1개 어트랙션)","includes":"익스프레스 4(레이스&죠스) · 닌텐도 월드 입장 확약권 포함 · 마리오카트+해리포터+미니언 메이헴","facil":"즉시 확정 · 4세부터 성인 요금 · 확약권 포함 패스는 104,900원부터","price":104900,"priceNote":"클룩 12/7 기준 1인 최저가(레이스&죠스, 확약권 포함)","priceFrom":104900,"priceBy":{"클룩":104900},"priceByNote":"익스프레스 7은 243,100원부터, 입장권 1일권 68,400원부터","url":"https://www.klook.com/ko/activity/3407-universal-studios-japan-express-pass-osaka/","pop":91},{"id":"everland","name":"에버랜드 자유이용권(종일권)","nameLocal":"Everland Day Pass","type":"tour","region":"korea","city":"용인","platform":"클룩","rating":null,"reviews":null,"scores":{},"weak":"주말·성수기 대기 길고 정가 변동, 셔틀 별도(16,300원)","loc":"용인 처인구 · 서울 강남에서 셔틀 50분 · 전철 분당선 기흥역에서 버스","locShort":"서울 셔틀 50분","duration":"1일 자유이용","includes":"종일권 1인(대인) · 어트랙션 전부 + 사파리·플라워가든","facil":"12월 정상가 55,000원 → 스마트예약 특가 32,000원(소인 29,000원)","price":32000,"priceNote":"12월 클룩/공식 스마트예약 특가(정가 55,000원)","priceFrom":32000,"priceBy":{"클룩":32000,"에버랜드공식":32000},"priceByNote":"제휴카드 50% 시 27,500원 · 왕복 셔틀 16,300원","url":"https://www.klook.com/ko/activity/1311-everland-ticket/","pop":87},{"id":"lotte-jeju","name":"롯데호텔 제주","nameLocal":"LOTTE HOTEL JEJU","type":"stay","region":"korea","city":"제주","platform":"마이리얼트립","rating":9.1,"reviews":11443,"scores":{"clean":9.4,"service":9.6,"value":9.1,"location":9.0},"weak":"조식 1인 85,000원 추가, 성수기 요금 급등","loc":"중문관광단지 · 중문해수욕장 프라이빗 산책로 직결 · 공항 리무진 600번 호텔 내 정차","locShort":"중문해수욕장 직결","room":"5성 · 디럭스~오션뷰 스위트, 오션뷰 사전 선택 가능","facil":"사계절 온수풀 '해온'+야외 자쿠지, 키즈풀, 키즈랩·키즈월드, ACE 액티비티, 볼링장","price":478170,"priceNote":"디럭스룸 1박(2026-08-21 기준, 성수기)","priceFrom":478170,"priceBy":{"마이리얼트립":478170,"아고다":480000,"여기어때":523165,"트립닷컴":568700},"priceByNote":"디럭스룸 같은 날짜 비교 · 여기어때 평일 6% 쿠폰 별도","url":"https://www.agoda.com/ko-kr/lotte-hotel-jeju/hotel/jeju-island-kr.html","pop":90},{"id":"taipei-101","name":"타이베이 101 전망대 입장권(89층)","nameLocal":"台北101 觀景台","type":"tour","region":"taiwan-hk","city":"타이베이","platform":"클룩","rating":null,"reviews":null,"scores":{},"weak":"엘리베이터 대기 길고 101층은 별도 추가, 야외 스카이라인 460은 키 145cm 제한","loc":"타이베이 101 빌딩 5층 티켓카운터 · MRT 타이베이101역 도보 3분","locShort":"MRT 101역 도보 3분","duration":"10:00~21:00(마지막 입장 20:15) · 자유 관람","includes":"89층 실내 전망대 입장 · 360도 조망","facil":"QR 교환 · 89+101층 33,300원 · 익스프레스 43,300원","price":19800,"priceNote":"성인 1인 89층 기본권(클룩)","priceFrom":19800,"priceBy":{"클룩":19800,"마이리얼트립":24999},"priceByNote":"공식 NT$600(약 23,000원) · 클룩이 공홈보다 저렴","url":"https://www.klook.com/ko/activity/1003-taipei-101-observatory-ticket/","pop":86},{"id":"yehliu-jiufen","name":"예류·스펀·지우펀 버스투어(한국어)","nameLocal":"Yehliu·Shifen·Jiufen Bus Tour","type":"tour","region":"taiwan-hk","city":"타이베이","platform":"마이리얼트립","rating":4.8,"reviews":4824,"scores":{},"weak":"차량 통제일엔 지우펀 구간 대중교통(15위안 별도), 비 오면 천등·야경 매력↓","loc":"시먼역 5번 출구 09:40 / 타이베이메인역 M3 10:10 미팅 · 지우펀·야시장 하차 선택","locShort":"시먼역 09:40 집결","duration":"10:20 출발 ~ 17:20 지우펀 출발(야시장 하차 시 21시 전후)","includes":"한국어 가이드, 전용 버스, 예류 70분·스펀폭포 50분·스펀 천등 60분·지우펀 70분","facil":"1인부터 출발 확정 · 예류 입장권은 별도 구매","price":11400,"priceNote":"1인(마이리얼트립 최저가 상품)","priceFrom":11400,"priceBy":{"마이리얼트립":11400},"priceByNote":"같은 코스 13:00 출발 11,000원대 상품도 있음","url":"https://experiences.myrealtrip.com/products/3481405","pop":88}]};
+
+/* ───────── 상태 ───────── */
+const REGIONS = [
+  {k:'all', n:'전체'}, {k:'japan', n:'일본'}, {k:'vietnam', n:'베트남'},
+  {k:'thailand', n:'태국'}, {k:'taiwan-hk', n:'대만·홍콩'}, {k:'guam-hawaii', n:'괌·하와이'},
+  {k:'europe-americas', n:'유럽·미주'}, {k:'korea', n:'국내'}
+];
+const PLATFORMS = ['마이리얼트립','여기어때','아고다','트립닷컴','클룩','쇼핑커넥트'];
+const REGION_NAME = Object.fromEntries(REGIONS.map(r=>[r.k,r.n]));
+
+const LS = {
+  get(k,d){ try{ const v = localStorage.getItem('tcw.'+k); return v==null?d:JSON.parse(v); }catch(e){ return d; } },
+  set(k,v){ try{ localStorage.setItem('tcw.'+k, JSON.stringify(v)); }catch(e){} }
+};
+
+let custom = LS.get('custom', []);
+let items = DATA.items.concat(custom);
+
+const S = {
+  region: LS.get('region','all'),
+  city: LS.get('city','all'),
+  platform: LS.get('platform','all'),
+  sort: LS.get('sort','pop'),
+  q: '',
+  sel: LS.get('sel', []),
+  tone: LS.get('tone','review'),
+  pos: LS.get('pos','flow'),
+  links: LS.get('links','auto'),
+  linkText: LS.get('linkText',''),
+  fee: LS.get('fee',true),
+  noemoji: LS.get('noemoji',true),
+  heads: LS.get('heads',true),
+  official: LS.get('official',true),
+  photos: [],
+  article: null,
+  titlePick: 0,
+  step: 1
+};
+
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function money(v){
+  if(v==null || v==='' ) return '가격 확인 필요';
+  v = Number(v);
+  if(!isFinite(v) || v<=0) return '가격 확인 필요';
+  if(v >= 10000){ const m = v/10000; return (m>=10? Math.round(m) : Math.round(m*10)/10) + '만원'; }
+  return v.toLocaleString('ko-KR') + '원';
+}
+function itemById(id){ return items.find(i=>i.id===id); }
+function bestPrice(it){
+  const p = it.priceBy && Object.keys(it.priceBy).length ? it.priceBy : null;
+  if(!p){ return it.price==null? null : {v:Number(it.price), where:null, n:0}; }
+  const arr = Object.entries(p).filter(([k,v])=>v!=null && isFinite(Number(v)));
+  if(!arr.length) return it.price==null? null : {v:Number(it.price), where:null, n:0};
+  arr.sort((a,b)=>Number(a[1])-Number(b[1]));
+  return {v:Number(arr[0][1]), where:arr[0][0], n:arr.length};
+}
+
+/* ───────── 필터/리스트 ───────── */
+function citiesFor(region){
+  const set = [];
+  items.forEach(i=>{ if((region==='all'||i.region===region) && !set.includes(i.city)) set.push(i.city); });
+  return set;
+}
+function renderFilters(){
+  const rc = $('#regionChips');
+  rc.innerHTML = REGIONS.map(r=>`<button class="chip" data-region="${r.k}" aria-pressed="${S.region===r.k}">${r.n}</button>`).join('');
+  const cities = citiesFor(S.region);
+  if(!cities.includes(S.city)) S.city = 'all';
+  const cc = $('#cityChips');
+  cc.innerHTML = `<button class="chip mini" data-city="all" aria-pressed="${S.city==='all'}">전체 도시</button>` +
+    cities.map(c=>`<button class="chip mini" data-city="${esc(c)}" aria-pressed="${S.city===c}">${esc(c)}</button>`).join('');
+  const pc = $('#platformChips');
+  pc.innerHTML = `<button class="chip mini" data-platform="all" aria-pressed="${S.platform==='all'}">6곳 전체</button>` +
+    PLATFORMS.map(p=>`<button class="chip mini" data-platform="${p}" aria-pressed="${S.platform===p}">${p}</button>`).join('');
+  $$('#sortTabs button').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.sort===S.sort)));
+}
+function visibleItems(){
+  let arr = items.filter(i=>{
+    if(S.region!=='all' && i.region!==S.region) return false;
+    if(S.city!=='all' && i.city!==S.city) return false;
+    if(S.platform!=='all' && i.platform!==S.platform) return false;
+    if(S.q){
+      const q = S.q.toLowerCase();
+      const hay = (i.name+' '+(i.nameLocal||'')+' '+i.city+' '+(i.location||'')+' '+(i.loc||'')).toLowerCase();
+      if(!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  if(S.sort==='pop'){
+    arr.sort((a,b)=>{
+      const ra = a.reviews||0, rb = b.reviews||0;
+      if(rb!==ra) return rb-ra;
+      const pa = (a.rating||0), pb = (b.rating||0);
+      if(pb!==pa) return pb-pa;
+      return (b.pop||0)-(a.pop||0);
+    });
+  } else if(S.sort==='price'){
+    arr.sort((a,b)=>{
+      const pa = bestPrice(a), pb = bestPrice(b);
+      return (pa?pa.v:Infinity) - (pb?pb.v:Infinity);
+    });
+  } else {
+    arr.sort((a,b)=>{
+      const ra = a.rating==null? -1 : Number(a.rating), rb = b.rating==null? -1 : Number(b.rating);
+      if(rb!==ra) return rb-ra;
+      return (b.reviews||0)-(a.reviews||0);
+    });
+  }
+  return arr;
+}
+function cardHTML(it){
+  const bp = bestPrice(it);
+  const sel = S.sel.includes(it.id) ? ' sel' : '';
+  const lowest = bp && bp.where && bp.n>=2;
+  const ratingTxt = it.rating==null
+    ? `<span class="faint" style="color:var(--faint)">평점 미확인</span>`
+    : `<span class="r">★ ${it.rating}</span> <span>(${(it.reviews||0).toLocaleString('ko-KR')})</span>`;
+  const scoreBars = Object.values(it.scores||{}).filter(v=>typeof v==='number').length
+    ? `<div class="ratebarc">${['clean','service','value','location'].map(k=>`<i class="${typeof (it.scores||{})[k]==='number'?'on':''}" title="${k}"></i>`).join('')}</div>` : '';
+  return `<article class="ticket${sel}" data-id="${it.id}">
+    <div class="head">
+      <div class="row1">
+        <div>
+          <div class="name">${esc(it.name)}</div>
+          <div class="where">
+            <span>${esc(REGION_NAME[it.region]||'')}</span><span class="dot"></span><span>${esc(it.city)}</span><span class="dot"></span>
+            <span>${it.type==='tour'?'투어·입장권':'숙소'}</span><span class="pf">${esc(it.platform)}</span>
+          </div>
+        </div>
+        <span class="tag">${it.type==='tour'?'🎟':'🛏'}</span>
+      </div>
+      <div class="stars">${ratingTxt}${it.ratingSrc?` <span style="font-size:10px;color:var(--faint)">${esc(it.ratingSrc)}</span>`:''}${it.ratingSql? '':''}</div>
+      ${scoreBars}
+      <div class="where" style="font-size:11px">${esc(it.locShort||it.loc||'')}</div>
+    </div>
+    <div class="perf"></div>
+    <div class="stub">
+      <div>
+        <div class="money">${bp? money(bp.v) : '가격 확인 필요'}<small>${lowest? `${bp.n}곳 중 ${esc(bp.where)} 최저가` : esc(it.priceNote||'참고가')}</small></div>
+        ${lowest? `<div class="cmprow">${Object.entries(it.priceBy).filter(([k,v])=>v!=null).sort((a,b)=>Number(a[1])-Number(b[1])).map(([k,v],i)=> i===0? `<b>${esc(k)} ${money(v)}</b>` : `${esc(k)} ${money(v)}`).join(' · ')}</div>`:''}
+      </div>
+      <button class="go" data-write="${it.id}">${S.sel.includes(it.id)?'선택됨 ✓':'이 글 쓰기'}</button>
+    </div>
+  </article>`;
+}
+function renderList(){
+  renderFilters();
+  const arr = visibleItems();
+  const list = $('#list');
+  list.innerHTML = `<button class="addcard" id="addInline">＋ 목록에 없는 상품 추가<small>내 제휴 링크만 있으면 바로 글감이 됩니다</small></button>` + arr.map(cardHTML).join('');
+  $('#cnt').textContent = `${arr.length}개 상품`;
+  $('#cntNote').textContent = S.sort==='pop'?'리뷰 많은 순': S.sort==='price'?'낮은 가격 순':'아고다 평점 순';
+  const ai = $('#addInline'); if(ai) ai.onclick = openAdd;
+}
+
+/* ───────── 선택 ───────── */
+function toggleSel(id){
+  const it = itemById(id);
+  if(!it) return;
+  const idx = S.sel.indexOf(id);
+  if(idx>=0){ S.sel.splice(idx,1); }
+  else {
+    if(S.sel.length>=2){
+      // 두 번째 슬롯 교체
+      S.sel[1] = id;
+    } else S.sel.push(id);
+  }
+  LS.set('sel', S.sel);
+  renderList(); renderSel();
+}
+function renderSel(){
+  const box = $('#selBox');
+  if(!S.sel.length){
+    box.innerHTML = `<div class="empty">아직 고른 글감이 없어요.<br>왼쪽 목록에서 <b>이 글 쓰기</b>를 눌러 주세요.</div>`;
+  } else {
+    box.innerHTML = S.sel.map((id,ix)=>{
+      const it = itemById(id); if(!it) return '';
+      return `<div class="selrow">
+        <div style="min-width:0">
+          <div class="nm"><span class="slot">${ix===0?'A':'B'}</span> ${esc(it.name)}</div>
+          <div class="meta">${esc(it.city)} · ${it.type==='tour'?'투어':'숙소'} · ${esc(it.platform)} · ${money((bestPrice(it)||{}).v)}</div>
+        </div>
+        <button class="x" data-unsel="${it.id}" aria-label="빼기">×</button>
+      </div>`;
+    }).join('');
+  }
+  const tours = S.sel.map(itemById).filter(Boolean);
+  const isTour = tours.length===2 && tours.every(t=>t.type==='tour');
+  $('#modeLabel').textContent = isTour ? '투어 비교 글' : (tours[0] && tours[0].type==='tour' ? '투어 글(1개)' : '숙소 글');
+  $('#selHint').innerHTML = isTour
+    ? 'A·B 두 투어로 <b>비교 글</b>을 만듭니다. 제목은 두 상품 + 비교 항목으로 나옵니다.'
+    : (S.sel.length>=1 ? '두 번째 글감을 고르면 A/B 비교 글도 만들 수 있어요.' : '숙소는 1개, 투어는 A·B 2개를 고르면 비교 글이 만들어집니다.');
+}
+$('#list').addEventListener('click', e=>{
+  const w = e.target.closest('[data-write]');
+  if(w){ toggleSel(w.dataset.write); if(S.step===1) goStep(2); return; }
+  const t = e.target.closest('.ticket');
+  if(t && !e.target.closest('button')){ toggleSel(t.dataset.id); }
+});
+$('#selBox').addEventListener('click', e=>{
+  const u = e.target.closest('[data-unsel]');
+  if(u){ S.sel = S.sel.filter(x=>x!==u.dataset.unsel); LS.set('sel',S.sel); renderList(); renderSel(); }
+});
+$('#regionChips').addEventListener('click', e=>{
+  const b = e.target.closest('[data-region]'); if(!b) return;
+  S.region = b.dataset.region; S.city='all'; LS.set('region',S.region); LS.set('city','all'); renderList();
+});
+$('#cityChips').addEventListener('click', e=>{
+  const b = e.target.closest('[data-city]'); if(!b) return;
+  S.city = b.dataset.city; LS.set('city',S.city); renderList();
+});
+$('#platformChips').addEventListener('click', e=>{
+  const b = e.target.closest('[data-platform]'); if(!b) return;
+  S.platform = b.dataset.platform; LS.set('platform',S.platform); renderList();
+});
+$('#sortTabs').addEventListener('click', e=>{
+  const b = e.target.closest('[data-sort]'); if(!b) return;
+  S.sort = b.dataset.sort; LS.set('sort',S.sort); renderList();
+});
+$('#q').addEventListener('input', e=>{ S.q = e.target.value.trim(); renderList(); });
+
+/* ───────── 단계 ───────── */
+function goStep(n){
+  S.step = n;
+  $$('#steps button').forEach(b=>b.setAttribute('aria-selected', String(b.dataset.step==String(n))));
+  ['pane1','pane2','pane3'].forEach((id,i)=>$('#'+id).classList.toggle('on', i===n-1));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+$('#steps').addEventListener('click', e=>{
+  const b = e.target.closest('[data-step]'); if(!b) return; goStep(Number(b.dataset.step));
+});
+$('#toList').onclick = ()=>goStep(1);
+
+/* ───────── 설정 ───────── */
+function bindOpts(sel, key, attr, cast){
+  $(sel).addEventListener('click', e=>{
+    const b = e.target.closest('['+attr+']'); if(!b) return;
+    S[key] = cast? cast(b.getAttribute(attr)) : b.getAttribute(attr);
+    LS.set(key, S[key]);
+    $$(sel+' button').forEach(x=>x.setAttribute('aria-pressed', String(x===b)));
+    if(S.article) gen();
+  });
+  $$(sel+' button').forEach(x=>x.setAttribute('aria-pressed', String(String(x.getAttribute(attr))===String(S[key]))));
+}
+bindOpts('#toneOpts','tone','data-tone');
+bindOpts('#pricePosOpts','pos','data-pos');
+bindOpts('#linkOpts','links','data-links');
+
+$$('[data-toggle]').forEach(btn=>{
+  const key = btn.dataset.toggle;
+  btn.setAttribute('aria-pressed', String(!!S[key]));
+  btn.onclick = ()=>{
+    S[key] = !S[key]; LS.set(key,S[key]); btn.setAttribute('aria-pressed', String(S[key]));
+    if(S.article) gen();
+  };
+});
+$('#links').value = S.linkText;
+$('#links').addEventListener('input', e=>{ S.linkText = e.target.value; LS.set('linkText', S.linkText); if(S.article) gen(); });
+
+/* ───────── 사진 ───────── */
+const fileInput = $('#fileInput');
+$('#pickBtn').onclick = (e)=>{ e.stopPropagation(); fileInput.click(); };
+const drop = $('#drop');
+drop.addEventListener('click', (e)=>{ if(e.target.closest('button')) return; fileInput.click(); });
+['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev, e=>{e.preventDefault(); drop.style.borderColor='var(--accent)';}));
+['dragleave','drop'].forEach(ev=>drop.addEventListener(ev, e=>{e.preventDefault(); drop.style.borderColor='';}));
+drop.addEventListener('drop', e=>{ if(e.dataTransfer && e.dataTransfer.files) addFiles(e.dataTransfer.files); });
+fileInput.addEventListener('change', e=>{ addFiles(e.target.files); fileInput.value=''; });
+
+function addFiles(files){
+  Array.from(files).forEach(f=>{
+    if(!f.type.startsWith('image/')) return;
+    const r = new FileReader();
+    r.onload = ()=>{
+      S.photos.push({id:'p'+Date.now()+Math.random().toString(36).slice(2,6), name:f.name, src:r.result, cap:''});
+      renderThumbs();
+    };
+    r.readAsDataURL(f);
+  });
+}
+function renderThumbs(){
+  const box = $('#thumbs');
+  box.innerHTML = S.photos.map((p,i)=>`<div class="thumb" data-pid="${p.id}">
+    <span class="idx">${i+1}</span>
+    <img src="${p.src}" alt="${esc(p.name)}">
+    <div class="tbar">
+      <button data-mv="up" data-pid="${p.id}" title="위로">↑</button>
+      <button data-mv="down" data-pid="${p.id}" title="아래로">↓</button>
+      <button data-rm="1" data-pid="${p.id}" title="삭제">✕</button>
+    </div>
+    <input class="cap" data-cap="${p.id}" value="${esc(p.cap)}" placeholder="한 줄 캡션">
+  </div>`).join('');
+  $('#photoHint').textContent = S.photos.length
+    ? `${S.photos.length}장 · 본문에 [사진1]~[사진${S.photos.length}] 위치가 자동 배치됩니다. 순서를 바꾸면 번호도 따라갑니다. (사진은 이 화면에서만 유지)`
+    : '사진을 넣으면 본문에 [사진1], [사진2] 위치가 자동으로 잡힙니다. 캡션은 사진 아래 칸에 적어 주세요. 첨부한 사진은 이 화면에서만 유지되니, 새로 열면 다시 골라 주세요.';
+}
+$('#thumbs').addEventListener('click', e=>{
+  const mv = e.target.closest('[data-mv]');
+  if(mv){
+    const pid = mv.dataset.pid, i = S.photos.findIndex(p=>p.id===pid);
+    const j = mv.dataset.mv==='up' ? i-1 : i+1;
+    if(j>=0 && j<S.photos.length){ const [x] = S.photos.splice(i,1); S.photos.splice(j,0,x); renderThumbs(); }
+    return;
+  }
+  const rm = e.target.closest('[data-rm]');
+  if(rm){ S.photos = S.photos.filter(p=>p.id!==rm.dataset.pid); renderThumbs(); }
+});
+$('#thumbs').addEventListener('input', e=>{
+  const c = e.target.closest('[data-cap]'); if(!c) return;
+  const p = S.photos.find(x=>x.id===c.dataset.cap); if(p) p.cap = c.value;
+});
+
+/* ───────── 원고 생성 ───────── */
+// ── 조사 처리 ──
+function hasBatchim(w){
+  const s = String(w||'').trim().replace(/[)\]}'"”’]$/,'');
+  if(!s) return null;
+  const c = s.charCodeAt(s.length-1);
+  if(c < 0xAC00 || c > 0xD7A3) return null;
+  return (c - 0xAC00) % 28 !== 0;
+}
+function J(w, withB, withoutB){ const b = hasBatchim(w); return b===null ? withoutB : (b? withB : withoutB); }
+const P = {
+  i: w => J(w,'이','가'),
+  eun: w => J(w,'은','는'),
+  eul: w => J(w,'을','를'),
+  wa: w => J(w,'과','와'),
+  ro: w => J(w,'으로','로')
+};
+
+function scorePairs(it){
+  const map = {clean:'청결도', service:'서비스', value:'가격 대비 만족도', location:'위치'};
+  const arr = Object.entries(it.scores||{}).filter(([k,v])=>typeof v==='number' && map[k]).map(([k,v])=>({k,label:map[k],v}));
+  if(arr.length<2) return null;
+  const top = arr.reduce((a,b)=>b.v>a.v?b:a);
+  const low = arr.reduce((a,b)=>b.v<a.v?b:a);
+  if(top.k===low.k) return null;
+  return {top, low};
+}
+function linkLines(n){
+  const urls = (S.linkText||'').split('\n').map(s=>s.trim()).filter(Boolean);
+  const out = [];
+  for(let i=0;i<n;i++){
+    const u = urls.length? urls[Math.min(i,urls.length-1)] : '[내 제휴링크]';
+    out.push(`▶ 예약 링크: ${u}`);
+  }
+  return out;
+}
+function em(txt, e){ return S.noemoji ? txt : (e? e+' '+txt : txt); }
+function clean(s){ return String(s||'').trim().replace(/[.。]\s*$/,''); }
+
+function buildStay(it){
+  const p = scorePairs(it);
+  const reviewTone = S.tone==='review';
+  const bp = bestPrice(it);
+  const price = money(bp? bp.v : it.price);
+  const note = clean(it.priceNote);
+  const weakShort = clean((it.weak||'').split(/[,，]/)[0]) || '객실 크기';
+  const locAll = (it.locShort||'')+' '+(it.loc||'');
+  const hasWalk = /도보|걸어|분 거리|도보 \d/.test(locAll);
+  const hasStation = hasWalk || /역/.test(locAll);
+  const howFar = hasWalk ? '역에서 걸어서 몇 분이냐' : (/공항|리무진|공항버스/.test(locAll) ? '공항에서 얼마나 걸리냐' : '주요 지점까지 얼마나 걸리냐');
+  const titles = [
+    `${it.name} 후기 | ${it.locShort||it.city}, ${it.city} 여행 동선이 편했어요`,
+    `${it.name} 가격·위치 정리 | ${it.city} 숙소로 괜찮을까`,
+    `${it.name} 솔직 후기 — ${p? p.top.label+' 좋고 '+p.low.label+' 아쉬움' : '위치와 가격만 정리'}`
+  ];
+  const blocks = [];
+
+  // 서론
+  blocks.push({h:null, ps:[
+    reviewTone
+      ? `${it.city} 여행에서 숙소 고민이 제일 오래 걸리더라고요. 이번에는 ${it.locShort||it.loc} 쪽으로 잡아 봤는데, 결론부터 말하면 ${it.name} 쪽이 만족스러웠습니다.`
+      : `${it.city} 숙소를 알아보고 있다면 ${it.name}${P.eul(it.name)} 한 번 비교해 보세요. 직접 묵지 않아도 예약 전에 확인해야 할 위치·객실·조식·가격은 공개된 정보로 정리했습니다.`,
+    reviewTone
+      ? `숙소를 고를 때 결국 남는 기준은 위치와 조식이었어요. ${howFar}와 조식이 어디서 나오느냐, 이 두 가지만 짚어도 절반은 결정됩니다.`
+      : `처음 보는 숙소라면 사진보다 위치 설명을 먼저 보세요. 같은 "가깝다"도 출구와 동선에 따라 하루 일정이 달라집니다.`
+  ]});
+
+  // 위치
+  blocks.push({h:`위치 | ${it.locShort||''}`, ps:[
+    em(`${clean(it.loc)}.`, '📍'),
+    reviewTone
+      ? (hasWalk
+        ? `짐을 끌고 처음 찾아갈 때 이 거리가 생각보다 중요합니다. 역에서 나와 몇 분인지 알아 두면 도착 첫날 동선이 확실히 편해져요.`
+        : `이동 동선을 미리 그려 두면 도착 첫날이 편합니다. 공항이나 터미널에서 오는 방법과 주변에 무엇이 있는지 같이 봐 두세요.`)
+      : `예약 전에 지도 앱으로 ${hasStation? '역 출구에서 숙소까지' : '공항·터미널에서 숙소까지'} 한 번 찍어 보세요. 비슷한 거리라도 계단과 신호등에 따라 체감이 달라집니다.`,
+    `${it.city} 일정에서 이 위치의 장점은 하루를 짜기 쉽다는 거예요. 아침에 나서서 저녁에 돌아오는 동선이 짧고, 중간에 짐을 두고 쉬러 들어오기도 좋습니다.`
+  ]});
+
+  // 객실
+  blocks.push({h:'객실', ps:[
+    em(`${clean(it.room)}.`, '🛏'),
+    `요금에 따라 방 크기와 침대 구성이 달라지니, 예약 화면에서 객실 이름과 평수를 꼭 확인하세요. 같은 숙소에서도 등급 차이가 큽니다.`,
+    it.weak? `참고로 ${clean(it.weak)}. 이 부분은 미리 알고 가면 실망이 적어요.` : ''
+  ]});
+
+  // 조식·부대시설
+  blocks.push({h:'조식과 부대시설', ps:[
+    em(`${clean(it.facil)}.`, '🍳'),
+    `운영 시간과 요금은 시즌마다 바뀌니 체크인할 때 프런트에 한 번 더 물어보는 게 확실합니다. 특히 수영장·라운지는 휴장일이 있어요.`
+  ]});
+
+  // 가격
+  const hasPrice = (bp && bp.v != null) || it.price != null;
+  blocks.push({h:'가격', ps:[
+    hasPrice ? `1박 ${price} 정도입니다.${note? ' '+note+'.' : ''}` : `정확한 1박 요금은 날짜마다 달라서, 링크에서 날짜를 넣어 확인하는 게 가장 빠릅니다.${note? ' '+note+'.' : ''}`,
+    bp && bp.where && bp.n>=2
+      ? `같은 날짜로 ${bp.n}곳을 비교했을 때 ${bp.where}${P.i(bp.where)} 가장 낮았습니다. 플랫폼마다 프로모션이 달라서 결제 직전에 한 번 더 보는 게 좋아요.`
+      : `같은 방도 날짜에 따라 가격이 크게 달라집니다. 아래 링크에서 원하는 날짜를 넣고 확인하는 게 가장 정확해요.`,
+    `예약 전에 취소 조건과 조식 포함 여부를 같이 보세요. 조식이 빠진 요금이 싸 보여도 두 끼를 더하면 역전되는 경우가 많습니다.`
+  ]});
+
+  // 평점
+  blocks.push({h:'평점, 딱 두 가지만', ps:[
+    p
+      ? `비슷한 ${it.city} 숙소 평균과 견주면 ${p.top.label}${P.i(p.top.label)} ${p.top.v}점으로 가장 높았어요. 여기가 이 숙소의 강점입니다.`
+      : (it.rating!=null ? `평균 평점은 ${it.rating}점${it.reviews? `(${it.reviews.toLocaleString('ko-KR')}건)`:''}입니다${it.ratingSrc? ` (${it.ratingSrc} 기준)`:''}. 항목별 점수는 공개 정보에서 확인되지 않아 평균만 적었어요.` : `이 숙소의 항목별 평점은 확인하지 못했습니다. 링크에서 최신 후기를 보고 판단하시는 게 좋아요.`),
+    p? `반대로 ${p.low.label}${P.eun(p.low.label)} ${p.low.v}점으로 상대적으로 낮게 나옵니다. 이 정도면 미리 알고 가는 걸로 충분해요.` : '',
+    p? `숫자를 전부 나열하기보다, 강점 하나와 아쉬운 점 하나만 기억에 남기는 편이 낫습니다.` : ''
+  ]});
+
+  // 마무리
+  blocks.push({h:'이런 분께 맞아요', ps:[
+    `· ${it.locShort||it.city} 동선이 중요한 분\n· ${p? p.top.label + P.eul(p.top.label) + ' 우선으로 보는 분' : '가격과 위치를 같이 보는 분'}\n· ${reviewTone? '첫날 짐 풀고 바로 움직이고 싶은 분' : '예약 전에 정보를 꼼꼼히 비교하는 분'}`,
+    `${weakShort}${P.i(weakShort)} 신경 쓰인다면 같은 가격대의 다른 숙소와 한 번 비교해 보세요. 아래 링크에서 날짜별 요금을 바로 볼 수 있습니다.`
+  ]});
+  return {titles, blocks, priceBlockIdx:4};
+}
+
+function tourTag(it){
+  const n = (it.name+ ' ' + (it.facil||'') + ' ' + (it.includes||'')).toLowerCase();
+  if(n.includes('키즈')||n.includes('가족')||n.includes('아이')) return '아이와 함께라면';
+  if(n.includes('파티')||n.includes('요트')||n.includes('크레이지')) return '친구·커플끼리 신나게 놀고 싶다면';
+  if(n.includes('반일')||n.includes('포인트')) return '반나절로 핵심만 보려면';
+  if(n.includes('익스프레스')||n.includes('패스')) return '줄 서기 싫다면';
+  if(n.includes('버스')) return '여러 곳을 한 번에 돌고 싶다면';
+  return '가볍게 둘러보고 싶다면';
+}
+function buildTourPair(a,b){
+  const pa = bestPrice(a), pb = bestPrice(b);
+  const va = pa? pa.v : null, vb = pb? pb.v : null;
+  const cheaper = (va!=null&&vb!=null) ? (va<=vb? a : b) : null;
+  const diff = (va!=null&&vb!=null) ? Math.abs(va-vb) : null;
+  const kids = [a,b].some(x=>tourTag(x)==='아이와 함께라면');
+  const titles = [
+    `${a.name} vs ${b.name}, 가격·포함내역 비교`,
+    `${a.city} ${a.type==='tour'?'투어':''} 고민 끝 — ${a.name} vs ${b.name} 한눈에 정리`,
+    `${a.name}, ${b.name} 뭐가 다를까? 가격·소요시간·픽업 비교`
+  ];
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    `${a.city}에서 ${a.type==='tour'?'투어':''}를 고를 때 가장 많이 비교하는 두 개가 ${a.name}${P.wa(a.name)} ${b.name}입니다. 결론부터 말하면 ${cheaper? `가격은 ${cheaper.name}${P.i(cheaper.name)} ${money(diff)} 더 낮고, ` : ''}${kids? '아이와 함께라면 키즈·가족 상품, 어른끼리라면 액티비티가 많은 쪽입니다' : '포함 내역에서 갈립니다'}.`,
+    `같은 곳을 다녀와도 포함된 것이 다릅니다. 아래 표로 먼저 보고, 자세한 건 본문에서 이어서 확인하세요.`
+  ]});
+
+  const rows = [
+    ['가격', `${money(va)}${clean(a.priceNote)?` (${clean(a.priceNote)})`:''}`, `${money(vb)}${clean(b.priceNote)?` (${clean(b.priceNote)})`:''}`],
+    ['포함', clean(a.includes||a.facil)||'-', clean(b.includes||b.facil)||'-'],
+    ['소요시간', clean(a.duration)||'-', clean(b.duration)||'-'],
+    ['픽업', clean(a.loc)||'-', clean(b.loc)||'-']
+  ];
+  blocks.push({h:'한눈에 비교', table:{head:['구분', a.name, b.name], rows}});
+
+  blocks.push({h:`${a.name} — 가격부터 포함까지`, ps:[
+    `1인 ${money(va)}입니다.${clean(a.priceNote)? ' '+clean(a.priceNote)+'.' : ''}`,
+    `포함 내역: ${clean(a.includes||a.facil)||'상품 페이지 확인'}.`,
+    `소요 시간은 ${clean(a.duration)||'상품 페이지 확인'}, 픽업은 ${clean(a.loc)||'상품 페이지 확인'}.`,
+    a.weak? `주의할 점은 ${clean(a.weak)}.` : ''
+  ]});
+  blocks.push({h:`${b.name} — 같은 순서로`, ps:[
+    `1인 ${money(vb)}입니다.${clean(b.priceNote)? ' '+clean(b.priceNote)+'.' : ''}`,
+    `포함 내역: ${clean(b.includes||b.facil)||'상품 페이지 확인'}.`,
+    `소요 시간은 ${clean(b.duration)||'상품 페이지 확인'}, 픽업은 ${clean(b.loc)||'상품 페이지 확인'}.`,
+    b.weak? `주의할 점은 ${clean(b.weak)}.` : ''
+  ]});
+  blocks.push({h:'결론', ps:[
+    `정리하면 이래요. ${cheaper? `가격만 보면 ${cheaper.name}입니다. 차이는 ${diff?money(diff):'크지 않습니다'}.` : `두 상품 가격은 날짜별로 달라서 상품 페이지에서 확인하세요.`}`,
+    `「${tourTag(a)} ${a.name}, ${tourTag(b)} ${b.name}」`,
+    `예약 전에 취소 규정과 최소 인원은 꼭 확인하세요. 모객 인원이 안 차면 취소되는 상품도 있습니다.`
+  ]});
+  return {titles, blocks, priceBlockIdx:2};
+}
+
+function buildSingleTour(it){
+  const bp = bestPrice(it);
+  const titles = [
+    `${it.name} 예약 전 정리 | 가격·포함·소요시간`,
+    `${it.name}, ${money(bp?bp.v:it.price)}부터 — ${it.city}에서 쓸 만할까`,
+    `${it.name} 후기 대신 읽는 체크리스트 4가지`
+  ];
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    `${it.city}에서 ${it.name}${P.eul(it.name)} 고민하고 있다면, 예약 전에 볼 것은 네 가지입니다. 가격, 포함 내역, 소요 시간, 픽업 여부예요. 결론부터 말하면 ${it.locShort||it.loc} 기준으로 움직이면 하루 일정이 깔끔하게 정리됩니다.`
+  ]});
+  blocks.push({h:'가격과 포함 내역', ps:[
+    `1인 ${money(bp?bp.v:it.price)}입니다.${clean(it.priceNote)? ' '+clean(it.priceNote)+'.' : ''}`,
+    it.includes? `포함: ${clean(it.includes)}.` : '',
+    it.facil? `${clean(it.facil)}.` : ''
+  ]});
+  blocks.push({h:'소요 시간과 픽업', ps:[
+    `소요 시간은 ${clean(it.duration)||'상품 페이지에서 확인'}.`,
+    `집결·픽업은 ${clean(it.loc)||'상품 페이지에서 확인'}.`
+  ]});
+  blocks.push({h:'예약 전 체크', ps:[
+    it.weak? `${clean(it.weak)}.` : '취소 규정과 최소 인원을 확인하세요.',
+    `성수기에는 마감이 빠르니 날짜가 정해졌다면 먼저 잡아 두는 편이 좋습니다.`
+  ]});
+  return {titles, blocks, priceBlockIdx:1};
+}
+
+function compose(){
+  const picked = S.sel.map(itemById).filter(Boolean);
+  if(!picked.length) return null;
+  let art;
+  if(picked.length===2 && picked.every(p=>p.type==='tour')) art = buildTourPair(picked[0], picked[1]);
+  else if(picked[0].type==='tour') art = buildSingleTour(picked[0]);
+  else art = buildStay(picked[0]);
+
+  // 가격 블록 이동
+  const pi = art.priceBlockIdx;
+  const priceBlock = art.blocks[pi];
+  if(priceBlock){
+    art.blocks.splice(pi,1);
+    let target = pi;
+    if(S.pos==='intro') target = 1;
+    else if(S.pos==='b1') target = 2;
+    else if(S.pos==='b2') target = 3;
+    else if(S.pos==='b3') target = 4;
+    target = Math.max(0, Math.min(target, art.blocks.length));
+    art.blocks.splice(target,0,priceBlock);
+  }
+
+  // 링크 개수 결정
+  const flow = picked.every(p=>p.type==='tour') && picked.length===2 ? 2 : 1;
+  let n = S.links==='auto' ? flow
+        : S.links==='each' ? art.blocks.length
+        : Number(S.links);
+  n = Math.max(1, Math.min(n, 8));
+  const lines = linkLines(n);
+  if(S.links==='each'){
+    art.blocks.forEach((b,i)=>{ if(lines[i]) b.ps.push(lines[i]); });
+  } else {
+    // 가격 블록 + 뒤 블록들에 분산
+    for(let i=0;i<lines.length;i++){
+      const bi = Math.min(S.pos==='flow'? pi : 0, art.blocks.length-1);
+      const idx = Math.min(bi + i, art.blocks.length-1);
+      art.blocks[idx].ps.push(lines[i]);
+    }
+  }
+
+  // 사진 배치
+  if(S.photos.length){
+    const n2 = art.blocks.length;
+    S.photos.forEach((p,i)=>{
+      const bi = i===0 ? 0 : (i % n2);
+      (art.blocks[bi].photos = art.blocks[bi].photos||[]).push(i+1);
+    });
+  }
+  // 공식 사진 안내
+  if(S.official && picked.some(p=>p.type==='stay')){
+    art.blocks[art.blocks.length-1].ps.push('사진은 숙소 공식 사진을 사용했습니다.');
+  }
+  // 대가성 문구
+  if(S.fee){
+    art.blocks.push({h:null, ps:['이 글은 제휴 마케팅 활동의 일환으로, 링크를 통해 예약·구매할 때 일정액의 수수료를 받을 수 있습니다. 예약 가격은 동일합니다.']});
+  }
+  return art;
+}
+
+function gen(){
+  const art = compose();
+  if(!art){
+    $('#outEmpty').style.display='block'; $('#outBody').style.display='none';
+    toast('먼저 글감을 골라 주세요');
+    return;
+  }
+  S.article = art;
+  S.titlePick = 0;
+  renderOut();
+  goStep(3);
+  LS.set('last_selection', S.sel.map(id=>{ const it=itemById(id); return {id, name:it.name, city:it.city, platform:it.platform, price:(bestPrice(it)||{}).v, url:it.url}; }));
+}
+$('#genBtn').onclick = gen;
+$('#regen').onclick = ()=>{ if(S.article) { S.article = compose(); renderOut(); } };
+
+function markerFig(n){
+  const p = S.photos[n-1];
+  if(!p) return '';
+  return `<figure class="fig"><img src="${p.src}" alt=""><figcaption>${esc(p.cap||('사진 '+n))}</figcaption></figure>`;
+}
+function renderOut(){
+  const art = S.article; if(!art) return;
+  $('#outEmpty').style.display='none';
+  const body = $('#outBody'); body.style.display='block';
+  const t = art.titles[S.titlePick] || art.titles[0];
+  let html = `<div class="titleopt" id="titleOpts">` +
+    art.titles.map((x,i)=>`<button data-t="${i}" aria-pressed="${i===S.titlePick}"><span>제목 ${i+1}안</span>${esc(x)}</button>`).join('') + `</div>`;
+  html += `<div class="paper" id="paper"><p class="tt">${esc(t)}</p>`;
+  art.blocks.forEach(b=>{
+    if(b.h) html += S.heads ? `<h3>${esc(b.h)}</h3>` : `<p><b>${esc(b.h)}</b></p>`;
+    if(b.table){
+      html += `<table class="cmp"><thead><tr>${b.table.head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>` +
+        b.table.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('') + `</tbody></table>`;
+    }
+    (b.ps||[]).forEach(p=>{ if(p) html += `<p>${esc(p).replace(/\n/g,'<br>')}</p>`; });
+    (b.photos||[]).forEach(n=>{ html += markerFig(n); });
+  });
+  html += `</div>`;
+
+  const links = N => linkLines(N).length;
+  html += `<div class="copybox">
+    <div class="cbt">복사용 원고 <span>길게 눌러 전체 선택 → 복사</span></div>
+    <textarea id="copyArea" readonly spellcheck="false"></textarea>
+  </div>
+  <div class="actions">
+    <button class="btn solid full" id="copyAll">전체 복사 (제목 + 본문)</button>
+    <button class="btn" id="copyHtml">HTML 서식으로 복사</button>
+    <button class="btn" id="dlPhotos">사진 순서표 저장</button>
+    <button class="btn full" id="copyBody">본문만 복사</button>
+  </div>
+  <p class="hint">네이버 에디터에서 <b>Ctrl+V(붙여넣기)</b> 하면 문단이 그대로 들어갑니다. 사진은 에디터에서 <b>사진</b> 버튼으로 위 순서대로 올려 주세요.</p>
+  <a class="btn wide" style="margin-top:10px;justify-content:center;text-decoration:none" href="prompt:여행 CPA 작성기에서 고른 상품 최신 최저가·링크 확인해서 블로그 임시저장까지 해줘">루루에게 최신 최저가·임시저장 맡기기</a>`;
+
+  body.innerHTML = html;
+
+  const ca = document.getElementById('copyArea');
+  if(ca){
+    ca.value = plainText(true);
+    ca.addEventListener('focus', ()=>{ try{ ca.setSelectionRange(0, ca.value.length); }catch(e){} });
+    ca.addEventListener('click', ()=>{ try{ ca.setSelectionRange(0, ca.value.length); }catch(e){} });
+  }
+
+  $('#titleOpts').addEventListener('click', e=>{
+    const b = e.target.closest('[data-t]'); if(!b) return;
+    S.titlePick = Number(b.dataset.t); renderOut();
+  });
+  $('#copyAll').onclick = ()=> copyText(plainText(true), '제목+본문을 복사했어요');
+  $('#copyBody').onclick = ()=> copyText(plainText(false), '본문을 복사했어요');
+  $('#copyHtml').onclick = async ()=>{
+    const h = htmlText();
+    try{
+      await navigator.clipboard.write([new ClipboardItem({'text/html': new Blob([h],{type:'text/html'}), 'text/plain': new Blob([plainText(true)],{type:'text/plain'})})]);
+      toast('서식 있는 원고를 복사했어요');
+    }catch(err){ copyText(plainText(true), '서식 복사가 안 돼 본문으로 복사했어요'); }
+  };
+  $('#dlPhotos').onclick = ()=>{
+    const lines = S.photos.length
+      ? S.photos.map((p,i)=>`${i+1}. ${p.cap||'(캡션 없음)'}  [파일: ${p.name}]`).join('\n')
+      : '첨부한 사진이 없습니다.';
+    const txt = `여행 CPA 글 사진 순서\n\n${lines}\n\n※ 원고의 [사진1] 위치에 1번부터 차례로 넣으면 됩니다.`;
+    download(txt, '사진순서.txt');
+  };
+}
+
+function plainText(withTitle){
+  const art = S.article; if(!art) return '';
+  const t = art.titles[S.titlePick] || art.titles[0];
+  let out = withTitle ? t + '\n\n' : '';
+  art.blocks.forEach(b=>{
+    if(b.h) out += (S.heads? b.h : `[${b.h}]`) + '\n';
+    if(b.table){
+      out += b.table.rows.map(r=>`· ${r[0]}: ${r[1]} / ${r[2]}`).join('\n') + '\n';
+    }
+    (b.ps||[]).forEach(p=>{ if(p) out += p + '\n'; });
+    (b.photos||[]).forEach(n=>{ out += `[사진${n}]${S.photos[n-1] && S.photos[n-1].cap ? ' '+S.photos[n-1].cap : ''}\n`; });
+    out += '\n';
+  });
+  return out.replace(/\n{3,}/g,'\n\n').trim();
+}
+function htmlText(){
+  const art = S.article; if(!art) return '';
+  const t = art.titles[S.titlePick] || art.titles[0];
+  let h = `<h1>${esc(t)}</h1>`;
+  art.blocks.forEach(b=>{
+    if(b.h) h += `<h2>${esc(b.h)}</h2>`;
+    if(b.table) h += `<table><thead><tr>${b.table.head.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${b.table.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    (b.ps||[]).forEach(p=>{ if(p) h += `<p>${esc(p).replace(/\n/g,'<br>')}</p>`; });
+    (b.photos||[]).forEach(n=>{ h += `<p>[사진${n}]</p>`; });
+  });
+  return h;
+}
+function copyText(txt, msg){
+  const done = ()=>toast(msg||'복사했어요');
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(done).catch(()=>fallback());
+  } else fallback();
+  function fallback(){
+    const ta = document.createElement('textarea');
+    ta.value = txt; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); done(); }catch(e){ hintCopy(); }
+    document.body.removeChild(ta);
+  }
+}
+function download(text, name){
+  const blob = new Blob([text], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click();
+  setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 400);
+  toast('저장했어요');
+}
+function hintCopy(){
+  const ca = document.getElementById('copyArea');
+  if(ca){ ca.value = plainText(true); ca.scrollIntoView({behavior:'smooth',block:'center'}); try{ ca.focus(); ca.setSelectionRange(0, ca.value.length); }catch(e){} }
+  toast('복사용 원고를 길게 눌러 복사해 주세요');
+}
+let toastTimer;
+function toast(msg){
+  const el = $('#toast'); el.textContent = msg; el.classList.add('on');
+  clearTimeout(toastTimer); toastTimer = setTimeout(()=>el.classList.remove('on'), 1900);
+}
+
+/* ───────── 직접 추가 ───────── */
+function openAdd(){ $('#addModal').classList.add('on'); setTimeout(()=>$('#aName').focus(), 60); }
+$('#openAdd').onclick = openAdd;
+$('#addCancel').onclick = ()=> $('#addModal').classList.remove('on');
+$('#addModal').addEventListener('click', e=>{ if(e.target.id==='addModal') $('#addModal').classList.remove('on'); });
+$('#addSave').onclick = ()=>{
+  const name = $('#aName').value.trim();
+  if(!name){ toast('상품 이름을 넣어 주세요'); return; }
+  const city = $('#aCity').value.trim() || '기타';
+  const note = $('#aNote').value.trim();
+  const it = {
+    id:'custom-'+Date.now(),
+    name, nameLocal:'', type:$('#aType').value, region:$('#aRegion').value, city,
+    platform:$('#aPlatform').value,
+    rating:$('#aRating').value? Number($('#aRating').value): null,
+    reviews:null, scores:{},
+    weak:'',
+    loc: note || '상품 페이지에서 위치 확인',
+    locShort: note ? note.split(/[,，·]/)[0] : '위치 확인 필요',
+    room: note || '객실 정보는 상품 페이지에서 확인',
+    facil: note || '부대시설 정보는 상품 페이지에서 확인',
+    price:$('#aPrice').value? Number($('#aPrice').value): null,
+    priceNote:'직접 입력', priceFrom:null, priceBy:{}, priceByNote:'',
+    url:$('#aUrl').value.trim(), pop:100, custom:true
+  };
+  custom.push(it); LS.set('custom', custom);
+  items = DATA.items.concat(custom);
+  $('#addModal').classList.remove('on');
+  ['aName','aCity','aPrice','aRating','aUrl','aNote'].forEach(id=>$('#'+id).value='');
+  renderList();
+  toggleSel(it.id);
+  goStep(2);
+  toast('추가했어요 — 글 설정으로 넘어갑니다');
+};
+
+/* ───────── 시작 ───────── */
+renderList();
+renderSel();
+renderThumbs();
+window.addEventListener('error', e=>{ document.title = document.title; console.warn('err', e.message); });
+</script>
+</body>
+</html>
