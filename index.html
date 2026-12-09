@@ -673,7 +673,7 @@ function cardHTML(it){
   const rnote = ratingNote(it);
   const ratingTxt = rv==null
     ? `<span class="faint" style="color:var(--faint)">평점 미확인</span>`
-    : `<span class="r">★ ${rv}</span>${it.reviews? ` <span>(${Number(it.reviews).toLocaleString('ko-KR')})</span>`:''}`;
+    : `<span class="r">★ ${rv % 1 === 0 ? rv.toFixed(1) : rv}</span>${it.reviews? ` <span>(${Number(it.reviews).toLocaleString('ko-KR')})</span>`:''}`;
   const scoreBars = Object.values(it.scores||{}).filter(v=>typeof v==='number').length
     ? `<div class="ratebarc">${['clean','service','value','location'].map(k=>`<i class="${typeof (it.scores||{})[k]==='number'?'on':''}" title="${k}"></i>`).join('')}</div>` : '';
   const offN = (it.officialPhotos||[]).length;
@@ -728,7 +728,13 @@ function toggleSel(id){
   const idx = S.sel.indexOf(id);
   if(idx>=0){ S.sel.splice(idx,1); }
   else {
-    if(S.sel.length>=2){
+    const hasGear = S.sel.some(x=>{ const o=itemById(x); return o && o.region==='global'; });
+    if(it.region==='global'){
+      // 여행 준비물은 한 상품 기준 구매 글이므로 다른 글감을 밀어낸다
+      S.sel = [id];
+    } else if(hasGear){
+      S.sel = [id];
+    } else if(S.sel.length>=2){
       // 두 번째 슬롯 교체
       S.sel[1] = id;
     } else S.sel.push(id);
@@ -1456,8 +1462,8 @@ function compose(){
   const picked = S.sel.map(itemById).filter(Boolean);
   if(!picked.length) return null;
   let art;
-  const gear = picked.some(p=>p.region==='global');
-  if(gear) art = buildGear(picked[0]);
+  const gearIt = picked.filter(p=>p.region==='global')[0];
+  if(gearIt) art = buildGear(gearIt);
   else if(picked.length===2 && picked.every(p=>p.type==='tour')) art = buildTourPair(picked[0], picked[1]);
   else if(picked[0].type==='tour') art = buildSingleTour(picked[0]);
   else art = buildStay(picked[0]);
@@ -1575,7 +1581,8 @@ function markerFig(n){
 }
 function typeLabel(picked){
   const tours = picked.length===2 && picked.every(p=>p.type==='tour');
-  if(picked[0] && picked[0].region==='global') return '여행 준비물 글';
+  const gearIt = picked.filter(p=>p.region==='global')[0];
+  if(gearIt) return '여행 준비물 글';
   if(tours) return `${kindLabel(picked[0])} 비교 글(A·B) — 두 상품 각각 링크`;
   if(picked[0] && picked[0].type==='tour') return `${kindLabel(picked[0])} 글`;
   return S.tone==='review' ? '숙소 후기형 글' : '숙소 정보형 글';
