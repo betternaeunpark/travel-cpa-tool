@@ -1244,12 +1244,12 @@ function scorePairs(it){
   if(top.k===low.k) return null;
   return {top, low};
 }
-function linkLines(n){
+function linkLines(n, label){
   const urls = (S.linkText||'').split('\n').map(s=>s.trim()).filter(Boolean);
   const out = [];
   for(let i=0;i<n;i++){
     const u = urls.length? urls[Math.min(i,urls.length-1)] : '[내 제휴링크]';
-    out.push(`▶ 예약 링크: ${u}`);
+    out.push(`▶ ${label||'예약 링크'}: ${u}`);
   }
   return out;
 }
@@ -1488,7 +1488,7 @@ function compose(){
         : S.links==='each' ? art.blocks.length
         : Number(S.links);
   n = Math.max(1, Math.min(n, 8));
-  const lines = linkLines(n);
+  const lines = linkLines(n, art.gear ? '구매 링크' : '예약 링크');
   if(S.links==='each'){
     art.blocks.forEach((b,i)=>{ if(lines[i]) (b.ps = b.ps||[]).push(lines[i]); });
   } else {
@@ -1606,10 +1606,12 @@ function sehiganjeonText(){
   });
   L.push(`- 글 유형: ${typeLabel(picked)}`);
   L.push(`- 내 말투: ${st ? st.name + ' — ' + (st.profileNote||st.desc||'') : '적용 안 함(기본 문체)'}`);
-  L.push(`- 본문 링크: ${S.links==='auto'?'글 종류대로':S.links} / 지도 링크 본문 포함: ${S.maps?'ON':'OFF'}`);
+  L.push(`- 본문 링크: ${S.links==='auto'?'글 종류대로':S.links} / 지도 링크 본문 포함: ${S.maps && picked.some(x=>x.googleMapsUrl)?'ON':'OFF'}`);
   const tt = S.article && S.article.titles[S.titlePick];
   if(tt) L.push(`- 고른 제목: ${tt}`);
-  L.push('지시: 세시간전(3hoursahead.com)에서 이 상품 수익링크를 직접 발급받아 본문 링크 자리에 넣고, 공식 사진 5장과 구글 지도 링크를 포함해 내 말투로 네이버 블로그 임시저장까지 해줘. 발행은 절대 하지 말고 저장만.');
+  L.push(picked.some(x=>x.region==='global')
+    ? '지시: 세시간전(3hoursahead.com)에서 이 상품 수익링크를 직접 발급받아 본문 링크 자리에 넣고, 공식 사진을 5장까지 채워(지금 있는 사진 포함) 내 말투로 네이버 블로그 임시저장까지 해줘. 발행은 절대 하지 말고 저장만.'
+    : '지시: 세시간전(3hoursahead.com)에서 이 상품 수익링크를 직접 발급받아 본문 링크 자리에 넣고, 공식 사진 5장과 구글 지도 링크를 포함해 내 말투로 네이버 블로그 임시저장까지 해줘. 발행은 절대 하지 말고 저장만.');
   return L.join('\n');
 }
 
