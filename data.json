@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-09 23:23 KST",
   "checkedAt": "2026-12-09",
-  "note": "평점·리뷰수·위치·객실·시설·가격대는 아고다·KAYAK·호텔스컴바인·각 판매처 공개 정보를 2026-12-09에 확인한 값. 가격은 확인한 날짜와 조회처 기준 참고가이며 실시간으로 달라짐. 확인하지 못한 가격은 '가격 확인 필요'로 표기.",
+  "note": "평점·리뷰수·위치·객실·시설·가격대는 아고다·KAYAK·호텔스컴바인·각 판매처 공개 정보를 2026-12-09에 확인한 값. 가격은 확인한 날짜와 조회처 기준 참고가이며 실시간으로 달라짐. 확인하지 못한 가격은 '가격 확인 필요'로 표기. 공식 사진은 아고다 숙소 갤러리·마이리얼트립 상품 페이지에서 이미지 URL을 뽑아 2026-12-09에 실제 응답(200·이미지)을 확인했고, 구글 지도 링크는 숙소 영문명·주소와 투어 대표 지점으로 80개 전부 생성.",
   "items": [
     {
       "id": "apa-roppongi",
@@ -32,7 +32,36 @@
       },
       "priceByNote": "12/09 강의 화면 기준 3곳 비교",
       "url": "https://www.agoda.com/ko-kr/apa-hotel-resort-roppongi-ekihigashi/hotel/tokyo-jp.html",
-      "pop": 94
+      "pop": 94,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/33576877/0/6b6177e885621d886bd99c863610b3bd.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/33576877/548414257/530824c8b66fd64db92a4ca3952ecfe0.jpeg?va=1&ce=2&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/400000297.jpg?k=932d4ffb3150d8b7e54b47b890772516f265541bde7489b3c37944f5b31152bc&o=",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/936577432.jpg?k=ae0168a5bab7e35a8e669f132e49d46ec7a28e76d0e115503a8e97ad74d1fd8a&o=",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/33576877/0/3e2b662f94d4f13b0991e5c29ec3a347.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/402224719.jpg?k=a353c81c9568589fee5d990ccd74df15e0c565115698a94b8bdc5645896783b2&o=",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=APA%20Hotel%20%26%20Resort%20Roppongi%20Ekihigashi%2C%203-18-6%20Roppongi%2C%20Minato-ku%2C%20Roppongi%2C%20Tokyo%2C%20Japan%2C%20106-0032",
+      "mapsQuery": "APA Hotel & Resort Roppongi Ekihigashi, 3-18-6 Roppongi, Minato-ku, Roppongi, Tokyo, Japan, 106-0032"
     },
     {
       "id": "comfort-inn-tenjin",
@@ -61,7 +90,28 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/comfort-inn-fukuoka-tenjin/hotel/fukuoka-jp.html",
-      "pop": 88
+      "pop": 88,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/23161205/0/45c60629b1df16f42b71bb474001a079.jpg?va=1&ca=18&ce=1&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/23161205/0/7fad3cfdb48d5b95bf8f27a89442d712.jpg?va=1&ca=18&ce=1&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/23161205/0/a2a7ee11ab596bd83f301f36c1e430fe.jpg?va=1&ca=18&ce=1&s=1024x768",
+          "label": "숙소 전경"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/23161205/0/a7bfbcbb15f4645f07abcb19729cdedb.jpg?va=1&ca=18&ce=1&s=1024x768",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Comfort%20Inn%20Fukuoka%20Tenjin%2C%20Tenjin%2C%20Fukuoka%2C%20Japan%2C%20810-0001",
+      "mapsQuery": "Comfort Inn Fukuoka Tenjin, Tenjin, Fukuoka, Japan, 810-0001"
     },
     {
       "id": "cross-osaka",
@@ -90,7 +140,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/cross-hotel-osaka/hotel/osaka-jp.html",
-      "pop": 91
+      "pop": 91,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/72857/0/45b36a6babdb43af20fa3594d62e6659.jpg?va=1&ce=3&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/72857/112827776/94710adce0d70bebdeb473c5f4e6dc5e.jpeg?va=1&ce=2&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/72857/0/3f4d111ad087faaacdd8ba66dce3c2bc.jpg?va=1&ce=3&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/925538637.jpg?k=6b55a8a61c008a1c65ad10dfb57a3ea08d62ffb5a5c3cabb06ac099d0f2ef4b8&o=",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/72857/0/ee28f97240c2a2913edb8e6f4402b674.jpeg?va=1&ce=2&s=1024x768",
+          "label": "조식 뷔페"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/416499741.jpg?k=6d322f895aa5c8b9d490606451348136e5bcf2c6f60398e98a51f41b0c4fef10&o=",
+          "label": "전망"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cross%20Hotel%20Osaka%EF%BC%88ORIX%20HOTELS%20%26%20RESORTS%EF%BC%89%20%2C%205-15%2C%202%20Chome%2C%20Shinsaibashi-Suji%2C%20Chuo-Ku%2C%20Shinsaibashi%2C%20Osaka%2C%20Japan%2C%20542-0085",
+      "mapsQuery": "Cross Hotel Osaka（ORIX HOTELS & RESORTS） , 5-15, 2 Chome, Shinsaibashi-Suji, Chuo-Ku, Shinsaibashi, Osaka, Japan, 542-0085"
     },
     {
       "id": "mitsui-sapporo",
@@ -119,7 +198,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/mitsui-garden-hotel-sapporo/hotel/sapporo-jp.html",
-      "pop": 80
+      "pop": 80,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/178239/0/ce6bd34b1529dac45efd2c4050da4f76.jpeg?va=1&ce=3&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/178239/1234732712/3c0eaa154308e4a68f47739422292944.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/178239/0/9dc5be2737c1b273c544801be5b8a481.jpeg?va=1&ce=3&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/178239/0/2fc1056e6e0ee43d4437631205764685.jpeg?va=1&ce=3&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/9066192/0/400466e026e34fddd5ef8c88abce73f6.jpg?va=1&ce=3&s=1024x768",
+          "label": "조식 뷔페"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/178239/0/1d1e2cebc3514fb345b046ba934f2ef8.jpeg?va=1&ce=3&s=1024x768",
+          "label": "대욕장"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Sapporo%2C%206-18-3%20Kitagojo-nishi%2C%20Chuo-ku%2C%20Sapporo%2C%20Sapporo%2C%20Japan%2C%20060-0005",
+      "mapsQuery": "Mitsui Garden Hotel Sapporo, 6-18-3 Kitagojo-nishi, Chuo-ku, Sapporo, Sapporo, Japan, 060-0005"
     },
     {
       "id": "rizzan",
@@ -148,7 +256,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/rizzan-sea-park-hotel-tancha-bay/hotel/okinawa-main-island-jp.html",
-      "pop": 84
+      "pop": 84,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/285764/0/d46d7e898b080b702d77e3cda25f116b.jpeg?va=1&ce=3&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/844699352.jpg?k=be86044f5d401d2ffc3153cd663e4e6b2bfcd0895b0e267aa0cdb76a2857e46b&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/285764/0/e7a55c785aeacdf20e4660ef2545ff8f.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/285764/0/5e1444330c10bdb0f00f0ec009084a01.jpeg?va=1&ce=2&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/285764/0/655f038b8555f10adb3cf2140e1534bd.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/285764/0/a728ab801f6e98a719b54c1218d171e5.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Okinawa%20Marriott%20Rizzan%20Resort%20%26%20Spa%2C%201496%20Tancha%2C%20Onna-son%2C%20Kunigami-gun%2C%20Onna%2C%20Okinawa%20Main%20island%2C%20Japan%2C%20904-0496",
+      "mapsQuery": "Okinawa Marriott Rizzan Resort & Spa, 1496 Tancha, Onna-son, Kunigami-gun, Onna, Okinawa Main island, Japan, 904-0496"
     },
     {
       "id": "tokyo-disney",
@@ -176,7 +313,9 @@
       },
       "priceByNote": "12/1 각 판매처 표시가, 12/18 어른 1장 기준",
       "url": "https://www.klook.com/ko/activity/2273-tokyo-disneyland-ticket/",
-      "pop": 96
+      "pop": 96,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Disneyland%2C%20Urayasu%2C%20Chiba%2C%20Japan",
+      "mapsQuery": "Tokyo Disneyland, Urayasu, Chiba, Japan"
     },
     {
       "id": "grand-mercure-danang",
@@ -205,7 +344,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/grand-mercure-danang/hotel/da-nang-vn.html",
-      "pop": 87
+      "pop": 87,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/914530798.jpg?k=34263cd0d4f07f1cec35b209d75d0d2b1f2a0c52fd3d85041831e5b850c386b1&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/281497/87816300/58fa669648cc9e1db31dfa6a31c3265d.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/281497/0/f3f390aaed86a8712a12972bb9b89266.jpeg?va=1&ce=3&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/281497/0/e50626d291b1ad21af428e2818801878.jpeg?va=1&ce=3&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/281497/0/00ac4a3951abbe6483567759488339b4.jpeg?va=1&ce=3&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/281497/0/a4bf37606ca21204aa6037534603c6a9.jpeg?va=1&ce=3&s=1024x768",
+          "label": "스파"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Grand%20Mercure%20Danang%2C%20Lot%20A1%20Zone%20of%20the%20Villas%20of%20Green%20Island%2C%20H%E1%BA%A3i%20Ch%C3%A2u%2C%20Da%20Nang%2C%20Vietnam%2C%2084236",
+      "mapsQuery": "Grand Mercure Danang, Lot A1 Zone of the Villas of Green Island, Hải Châu, Da Nang, Vietnam, 84236"
     },
     {
       "id": "shilla-haeundae",
@@ -236,7 +404,36 @@
       },
       "priceByNote": "여기어때 9.2점(2,705건)",
       "url": "https://www.agoda.com/ko-kr/shilla-stay-haeundae/hotel/busan-kr.html",
-      "pop": 90
+      "pop": 90,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/525037441.jpg?k=e4adaa942d436ca6b519fb5cf00f36b0e1faf983c2dcce9bbe713a39cfc90852&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/579868634.jpg?k=7f56b7fb5b5d31317ecf16c88e8368797366488da1457adb7bba9d7e555b820e&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1974844/0/bc763fb1d1faae00e2d567dffd6b49c6.jpeg?va=1&ce=3&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1974844/0/eb795767ad872ffa3b0679ba1f730bb0.jpeg?va=1&ce=2&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1974844/0/ad06a064bedeb282b296292841e50ebf.jpeg?va=1&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1974844/0/2f3a74db5098d2157801b2927dc292c5.jpeg?va=1&ce=2&s=1024x768",
+          "label": "조식 뷔페"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Shilla%20Stay%20Busan%20Haeundae%2C%2046%2C%20Haeun-daero%20570beon-gil%2C%20Haeundae-gu%2C%20Haeundae-gu%2C%20Busan%2C%20South%20Korea%2C%2048093",
+      "mapsQuery": "Shilla Stay Busan Haeundae, 46, Haeun-daero 570beon-gil, Haeundae-gu, Haeundae-gu, Busan, South Korea, 48093"
     },
     {
       "id": "havana-nhatrang",
@@ -265,7 +462,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/havana-nha-trang-hotel/hotel/nha-trang-vn.html",
-      "pop": 93
+      "pop": 93,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/586479094.jpg?k=7dc914711a6a7e53d41abd9baea7cf6daa4ec82f3392c534f96b633b31f51ceb&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/93676751/0/ca04905c42417aab55ae3c23f6f0461b.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/445610/0/94a32d7f80732b24bcfc59b10f96ea5c.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/445610/0/7aa0ea730ecceb7b379e9f1124b56645.jpg?va=1&ce=4&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/445610/0/07ca4e6d383ad3f145498c3c083ad96c.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/445610/0/313d4717dcc57046c456b60814dab921.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Havana%20Nha%20Trang%20Hotel%2C%2038%20Tran%20Phu%20Street%2C%20Loc%20Tho%2C%20Nha%20Trang%2C%20Vietnam%2C%20650000",
+      "mapsQuery": "Havana Nha Trang Hotel, 38 Tran Phu Street, Loc Tho, Nha Trang, Vietnam, 650000"
     },
     {
       "id": "novotel-phuquoc",
@@ -294,7 +520,9 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/novotel-phu-quoc-resort/hotel/phu-quoc-vn.html",
-      "pop": 82
+      "pop": 82,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Novotel%20Phu%20Quoc%20Resort%2C%20Phu%20Quoc%2C%20Vietnam",
+      "mapsQuery": "Novotel Phu Quoc Resort, Phu Quoc, Vietnam"
     },
     {
       "id": "nhatrang-crazy-hop",
@@ -322,7 +550,32 @@
       },
       "priceByNote": "여기어때 표시 정가 기준",
       "url": "https://experiences.myrealtrip.com/products/3159963",
-      "pop": 89
+      "pop": 89,
+      "officialPhotos": [
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/12/31/POV1/PIEhPdkGVK.jpg",
+          "label": "픽업 후 선착장에서 인원 확인"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/01/6DTP/bijvlX9iTo.jpg",
+          "label": "스피드 보트 탑승 및 혼문섬 이동"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/31/N28t/Ym7qEAIR1g.jpg",
+          "label": "혼문섬 1차스노쿨링"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/31/Sk7d/fIQ8IXpHmQ.jpg",
+          "label": "혼문섬 점심식사"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/31/Ivmw/DLCDD2pFDK.jpg",
+          "label": "대형요트 탑승 오프닝 공연 2차스노쿨링"
+        }
+      ],
+      "officialPhotoSrc": "마이리얼트립 상품 페이지(판매처 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nha%20Trang%20Port%2C%20Nha%20Trang%2C%20Vietnam",
+      "mapsQuery": "Nha Trang Port, Nha Trang, Vietnam"
     },
     {
       "id": "nhatrang-kids-hop",
@@ -349,7 +602,9 @@
       },
       "priceByNote": "레츠비트립 판매",
       "url": "https://www.yeogi.com/experience/detail/%ED%88%AC%EC%96%B4-%EB%82%98%ED%8A%B8%EB%9E%91-%EC%A6%89%EC%8B%9C%ED%99%95%EC%A0%95-p2236",
-      "pop": 85
+      "pop": 85,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nha%20Trang%20Port%2C%20Nha%20Trang%2C%20Vietnam",
+      "mapsQuery": "Nha Trang Port, Nha Trang, Vietnam"
     },
     {
       "id": "banahills-ticket",
@@ -377,7 +632,9 @@
       },
       "priceByNote": "뷔페 포함 시 클룩 64,000원·마이리얼트립 68,500원",
       "url": "https://www.klook.com/ko/activity/10513-ba-na-hills-golden-bridge-ticket/",
-      "pop": 88
+      "pop": 88,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sun%20World%20Ba%20Na%20Hills%2C%20Da%20Nang%2C%20Vietnam",
+      "mapsQuery": "Sun World Ba Na Hills, Da Nang, Vietnam"
     },
     {
       "id": "centara-centralworld",
@@ -406,7 +663,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/centara-grand-at-central-world-hotel/hotel/bangkok-th.html",
-      "pop": 88
+      "pop": 88,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/358070452.jpg?k=62476d5744bd737f6595d54729b22f001333d667e8b7a25a4176c7f62f27cabd&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/362362166.jpg?k=240b0e40e5628a85f5b9fe8030235108d282583686188e7b409b900755721ffc&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/10544519/0/65e0d01fe4ad01d4aed7387f5514b718.jpeg?va=1&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/649622613.jpg?k=8f22291c82bcdda48365b6636c2cb673bf9ea0e14f90fe838aaefbedaa4466c8&o=",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/10544519/0/ca5acb8f60dd97f281d34588510314b1.jpeg?va=1&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/514343330.jpg?k=375905a8cae6e8864f96d2d8a527a63473846093cc660e8fc07d48027c911c52&o=",
+          "label": "스파"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Centara%20Grand%20at%20CentralWorld%2C%20999/99%20Rama%201%20Road%2C%20Patumwan%2C%20Siam%2C%20Bangkok%2C%20Thailand%2C%2010330",
+      "mapsQuery": "Centara Grand at CentralWorld, 999/99 Rama 1 Road, Patumwan, Siam, Bangkok, Thailand, 10330"
     },
     {
       "id": "anantara-chiangmai",
@@ -431,7 +717,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/anantara-chiang-mai-resort/hotel/chiang-mai-th.html",
-      "pop": 70
+      "pop": 70,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/109237284.jpg?k=2ad68a2bd58878310f48ac9bca609d559586ce1511e8c2a4bcda9ca0775b1449&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/48444/3045816/9416e43490ad6397fca003bea0fdb5ce.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/48444/0/9cb561e0f426ecb70123b2c2cecd4ba4.jpeg?va=1&ce=3&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/109239276.jpg?k=9a3943fb9ac831e4e573ad6f4e74274e59d971dda4fb4879a44b0a8607248567&o=",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/48444/0/1148a160515ffdb726a2b52a74683d44.jpeg?va=1&ce=3&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/56662707.jpg?k=7bc65f0a4ffb203243b13aa8096f2fc77128e8e5108f5b27a075356778c0f13d&o=",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Anantara%20Chiang%20Mai%20Resort%2C%20123%20Charoenprathet%20Rd%20T.Changkran%20Muang%2C%20Chiang%20Mai%20Riverside%2C%20Chiang%20Mai%2C%20Thailand%2C%2050100",
+      "mapsQuery": "Anantara Chiang Mai Resort, 123 Charoenprathet Rd T.Changkran Muang, Chiang Mai Riverside, Chiang Mai, Thailand, 50100"
     },
     {
       "id": "eaton-hk",
@@ -460,7 +775,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/eaton-hk/hotel/hong-kong-hk.html",
-      "pop": 86
+      "pop": 86,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4844/0/64bddd633d21a265daf5ea76fbf0474a.jpg?va=1&ce=3&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/494777437.jpg?k=384ac4280e721c60f68b3d4518a9b0bd45849d7cb3346696dbae124f6e61f086&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/189248161.jpg?k=610867451f1c1c00e86ca7b7161846a7e5f9d7d8f0b64dcf1217ca554acb2fc6&o=",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4844/0/5891d60300f7b2507d57cf0d509420e0.jpeg?va=1&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4844/0/b2dae199000b54d33575b96e0124e4ac.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/145054371.jpg?k=bad1305237db8becb2154ed39c743307e88931813a78d9dcf081e0f3d80cd819&o=",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Eaton%20HK%2C%20380%20Nathan%20Road%2C%20Jordan%2C%20Hong%20Kong%2C%20Hong%20Kong%20SAR%2C%20China%2C%2000000",
+      "mapsQuery": "Eaton HK, 380 Nathan Road, Jordan, Hong Kong, Hong Kong SAR, China, 00000"
     },
     {
       "id": "hyatt-guam",
@@ -485,7 +829,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hyatt-regency-guam/hotel/guam-gu.html",
-      "pop": 84
+      "pop": 84,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/648890/0/4f78fb291483bb5a712cb44613eedb69.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/648890/1006043383/7a810abec98541c36680f0d85ff2ae19.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/648890/0/7a8ddaa284bac18c355fdc44c545a358.jpeg?va=1&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/648890/0/3bf995dd2e261c34987c69076a4a9e96.jpeg?va=1&ce=2&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/648890/0/821d37dd9a2a9483708a74c71416fadf.jpeg?va=1&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/648890/0/4e301b3a6dbd4381a79636afc47ba418.jpeg?va=1&ce=2&s=1024x768",
+          "label": "스파"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hyatt%20Regency%20Guam%2C%201155%20Pale%20San%20Vitores%20Road%2C%20Tumon%20Bay%2C%20Guam%2C%20Guam%2C%2096913-4206",
+      "mapsQuery": "Hyatt Regency Guam, 1155 Pale San Vitores Road, Tumon Bay, Guam, Guam, 96913-4206"
     },
     {
       "id": "hilton-hawaiian-village",
@@ -510,7 +883,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hilton-hawaiian-village-waikiki-beach-resort/hotel/honolulu-hi-us.html",
-      "pop": 83
+      "pop": 83,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/925973054.jpg?k=72a8373b24485f7a59c719d5358d1368e7caf2ba6af7bf4921e9e0f877d70687&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2295897/1285718319/9d5d2d351ca4773c9798a6483415479c.jpeg?va=1&ce=4&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2295897/0/1987e67e48a975057d809777ab6a5790.jpeg?va=1&ce=3&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2295897/0/2d7d5a2094fa75e51c0c62c70901c90d.jpeg?va=1&ce=3&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/3450/0/f4f889656798629ecdbb783c27f6bfa4.jpeg?va=1&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2295897/0/8754571b1777537d486a34868a725587.jpeg?va=1&ce=3&s=1024x768",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hilton%20Hawaiian%20Village%20Waikiki%20Beach%20Resort%2C%202005%20Kalia%20Rd%2C%20Waikiki%2C%20Honolulu%20%28HI%29%2C%20United%20States%2C%2096815-1917",
+      "mapsQuery": "Hilton Hawaiian Village Waikiki Beach Resort, 2005 Kalia Rd, Waikiki, Honolulu (HI), United States, 96815-1917"
     },
     {
       "id": "caesar-park-taipei",
@@ -539,7 +941,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/caesar-park-hotel-taipei_6/hotel/taipei-tw.html",
-      "pop": 85
+      "pop": 85,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1368/0/2543c8be4408997d1a2ef40a2d628cef.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/1368/1389111806/7ea417092740297e909c242dc63a00a9.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/28712815.jpg?k=fdc4923a3c4278efefab9c0228147116fb4898077315233b61ed3d102cf16864&o=",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1368/0/d8974b18ae5fd8c916b27aa469168fb2.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/28713125.jpg?k=47e292e8a9e7f6cddce21747f5f0aa57a79b8e9006d64332c9558f8798c907a2&o=",
+          "label": "스파"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/109681648.jpg?k=fba083837b267206f65f48ea9ef744a777adb090656c86c78e78ff8e71c79e8e&o=",
+          "label": "전망"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Caesar%20Park%20Hotel%2C%20No.%2038%20Chung%20Hsiao%20West%20Road%2C%20Section%201%20%2C%20Taipei%20Main%20Station%2C%20Taipei%2C%20Taiwan%2C%2010041",
+      "mapsQuery": "Caesar Park Hotel, No. 38 Chung Hsiao West Road, Section 1 , Taipei Main Station, Taipei, Taiwan, 10041"
     },
     {
       "id": "damnoen-saduak",
@@ -566,7 +997,32 @@
       },
       "priceByNote": "단독(우리끼리) 투어는 28,906원부터",
       "url": "https://experiences.myrealtrip.com/products/4887164",
-      "pop": 90
+      "pop": 90,
+      "officialPhotos": [
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/04/27/XlAf/qdGHNtQT5V.jpg",
+          "label": "미팅 장소 집결"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/04/27/EXjG/ZK4PWKY7YJ.jpg",
+          "label": "담넌사두억 수상시장"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/04/27/cvYG/FJLYQseEdc.jpg",
+          "label": "매끌렁 기찻길 시장"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/04/27/vKyH/aa7Gh5nzXC.JPG",
+          "label": "기차 탑승"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/31/h4IL/Yvxe4st0YL.jpg",
+          "label": "상품 사진 1"
+        }
+      ],
+      "officialPhotoSrc": "마이리얼트립 상품 페이지(판매처 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Damnoen%20Saduak%20Floating%20Market%2C%20Ratchaburi%2C%20Thailand",
+      "mapsQuery": "Damnoen Saduak Floating Market, Ratchaburi, Thailand"
     },
     {
       "id": "hotel-eiffel-seine",
@@ -595,7 +1051,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hotel-eiffel-seine/hotel/paris-fr.html",
-      "pop": 76
+      "pop": 76,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/929090984.jpg?k=6c37c7c5c2cd64b78825c6126196e97e245b458ee15681ffb044bdcaa820995d&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/18930438.jpg?k=45a10d6f9336abc18c9a398564230b205880071261590339dcc8aa91eec99a56&o=",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/240/240/240_16102413520048060966.jpg?va=1&ca=6&ce=1&s=1024x768",
+          "label": "욕실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/21048555.jpg?k=e8723ea59bb60039a17bea87247043812e087c1ebcb3c6bf7c85cfb7d15aa696&o=",
+          "label": "입구"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/18930715.jpg?k=c8bfeda7781773430d74734fe5083b82ae7077d17a70a91f492b1a9ee9cfe465&o=",
+          "label": "발코니·테라스"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/240/0/b97f329ca9fdd8255ffc967ad6c6d776.jpeg?va=1&ce=3&s=1024x768",
+          "label": "피트니스"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Eiffel%20Seine%2C%203%20Grenelle%20Boulevard%2C%2015th%20-%20Tour%20Eiffel%20-%20Porte%20de%20Versailles%2C%20Paris%2C%20France%2C%2075015",
+      "mapsQuery": "Hotel Eiffel Seine, 3 Grenelle Boulevard, 15th - Tour Eiffel - Porte de Versailles, Paris, France, 75015"
     },
     {
       "id": "hotel-artemide",
@@ -624,7 +1109,9 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hotel-artemide/hotel/rome-it.html",
-      "pop": 79
+      "pop": 79,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Artemide%2C%20Rome%2C%20Italy",
+      "mapsQuery": "Hotel Artemide, Rome, Italy"
     },
     {
       "id": "hgi-times-square",
@@ -653,7 +1140,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/cambria-hotel-new-york-times-square/hotel/new-york-ny-us.html",
-      "pop": 78
+      "pop": 78,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1061434/0/bbcac6a3d5717de1b4e0717ed747a6f5.jpeg?va=1&ce=3&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1061434/468276721/9f7daeff9523814935bcf04cd93475b5.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/484656855.jpg?k=35d52496c6ad19b61a91897dc870d61a86821b8721fa28888b3babeeb156a7c7&o=",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1061434/0/237313521cc0fad9cae35f99872168e0.jpeg?va=1&ce=3&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1061434/0/48067c170dc6667462f4f3e07f6b5be9.jpeg?va=1&s=1024x768",
+          "label": "피트니스"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/484656893.jpg?k=c15a168ec35cbb5aa95bd701c4f7cf98e0b9c35808f4626a80ea2969db79a470&o=",
+          "label": "비즈니스 센터"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hilton%20Garden%20Inn%20New%20York%20Times%20Square%20North%2C%2030%20W%2046th%20St.%2C%20Times%20Square%2C%20New%20York%20%28NY%29%2C%20United%20States%2C%2010036",
+      "mapsQuery": "Hilton Garden Inn New York Times Square North, 30 W 46th St., Times Square, New York (NY), United States, 10036"
     },
     {
       "id": "catalonia-plaza",
@@ -683,7 +1199,9 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.cataloniahotels.com/en/hotel/catalonia-barcelona-plaza",
-      "pop": 74
+      "pop": 74,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B9%B4%ED%83%88%EB%A1%9C%EB%8B%88%EC%95%84%20%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98%20%ED%94%8C%EB%9D%BC%EC%9E%90%2C%20Barcelona%2C%20Spain",
+      "mapsQuery": "카탈로니아 바르셀로나 플라자, Barcelona, Spain"
     },
     {
       "id": "nine-tree-myeongdong2",
@@ -717,7 +1235,36 @@
       },
       "priceByNote": "12/15 기준 · 여기어때는 9.6점(2,017건)",
       "url": "https://www.agoda.com/ko-kr/nine-tree-premier-hotel-myeong-dong-2/hotel/seoul-kr.html",
-      "pop": 92
+      "pop": 92,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/809534282.jpg?k=a9e6e2ad79765ce954d6a1de6a12d9eb00011cfaf2480607eac9fed05e5e64fc&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/42634351/893270282/5155e7ec880c0335f9f14f26376c9f5b.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/172735398.jpg?k=84f170c85bc0677475aac9d5a23262be1455ebf854fc7bc2ca91f81e6e463a26&o=",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/619162685.jpg?k=98b3bbfc7f62a11b3095a7e28518ade7d4d184fa038f060a813234aa8f9828fb&o=",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/344862851.jpg?k=689a1d386e5a88aeef2f9efb1f3b461aed19703ab1d0466877ad0ddcbfb5d6f2&o=",
+          "label": "전망"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1810284/0/2c73b5f063c3d7fa7c39ca35b5a55108.jpeg?va=1&ce=2&s=1024x768",
+          "label": "바·라운지"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=NINE%20TREE%20BY%20PARNAS%20SEOUL%20MYEONGDONG%202%2C%2028%2C%20Mareunnae-ro%2C%20Jung-gu%2C%20Seoul%2C%20South%20Korea%2C%20Myeong-dong%2C%20Seoul%2C%20South%20Korea%2C%2004555",
+      "mapsQuery": "NINE TREE BY PARNAS SEOUL MYEONGDONG 2, 28, Mareunnae-ro, Jung-gu, Seoul, South Korea, Myeong-dong, Seoul, South Korea, 04555"
     },
     {
       "id": "paradise-city",
@@ -749,7 +1296,36 @@
       },
       "priceByNote": "여기어때 9.8점(2,444건)",
       "url": "https://www.agoda.com/ko-kr/paradise-hotel-resort-paradise-city/hotel/incheon-kr.html",
-      "pop": 89
+      "pop": 89,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2070028/0/d79283a759881ed6858c4fc65fcd9b7d.jpeg?va=1&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/201895907.jpg?k=2bf22adb18524e7349f5478c4ff62919dfb7652361f799ff9c43eb97e6643de8&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2070028/0/e5ddf98fb92f55726a08691a257697c7.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/201899815.jpg?k=97a8b3d339e4660f5204fa82f0cfc89cab6c447e20dad6411712522b29db2d8f&o=",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2070028/0/9fe039734dc55a83722e51034817998b.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2070028/0/822d5522b326a9a15b19f9ebf76bdf34.jpeg?va=1&s=1024x768",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Paradise%20City%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%2C%20186%2C%20Yeongjonghaeannam-ro%20321beon-gil%2C%20Yeongjong-gu%2C%20Incheon%2C%20Incheon%20Airport%2C%20Incheon%2C%20South%20Korea%2C%2023358",
+      "mapsQuery": "Paradise City                                                                               , 186, Yeongjonghaeannam-ro 321beon-gil, Yeongjong-gu, Incheon, Incheon Airport, Incheon, South Korea, 23358"
     },
     {
       "id": "usj-express4",
@@ -776,7 +1352,9 @@
       },
       "priceByNote": "익스프레스 7은 243,100원부터, 입장권 1일권 68,400원부터",
       "url": "https://www.klook.com/ko/activity/3407-universal-studios-japan-express-pass-osaka/",
-      "pop": 91
+      "pop": 91,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal%20Studios%20Japan%2C%20Osaka%2C%20Japan",
+      "mapsQuery": "Universal Studios Japan, Osaka, Japan"
     },
     {
       "id": "everland",
@@ -804,7 +1382,9 @@
       },
       "priceByNote": "제휴카드 50% 시 27,500원 · 왕복 셔틀 16,300원",
       "url": "https://www.klook.com/ko/activity/1311-everland-ticket/",
-      "pop": 87
+      "pop": 87,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Everland%2C%20Yongin%2C%20Gyeonggi-do%2C%20South%20Korea",
+      "mapsQuery": "Everland, Yongin, Gyeonggi-do, South Korea"
     },
     {
       "id": "lotte-jeju",
@@ -838,7 +1418,36 @@
       },
       "priceByNote": "디럭스룸 같은 날짜 비교 · 여기어때 평일 6% 쿠폰 별도",
       "url": "https://www.agoda.com/ko-kr/lotte-hotel-jeju/hotel/jeju-island-kr.html",
-      "pop": 90
+      "pop": 90,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/38056627/0/4d0cbbd93a54acdfe173c9a5e2caa353.jpeg?va=1&ce=4&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/42957/1425628197/60822ac839ba37488664689e616b2598.jpeg?va=1&ce=4&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/42957/0/e1a57dd4a95f3213ec96ef8db739c8cc.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/42957/0/df7df1065da5b37c0d6383e58137bd38.jpeg?va=1&ce=2&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/42957/0/58b861bc2850ed27e5f9ff1e808e7ca4.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/38056627/0/d2083ae2f3412969fdef9fcdc677df5e.jpeg?va=1&ce=4&s=1024x768",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=LOTTE%20HOTEL%20JEJU%2C%2035%2C%20Jungmungwangwang-ro%2072beon-gil%2C%20Jungmun%2C%20Jeju%2C%20South%20Korea%2C%2063535",
+      "mapsQuery": "LOTTE HOTEL JEJU, 35, Jungmungwangwang-ro 72beon-gil, Jungmun, Jeju, South Korea, 63535"
     },
     {
       "id": "taipei-101",
@@ -866,7 +1475,9 @@
       },
       "priceByNote": "공식 NT$600(약 23,000원) · 클룩이 공홈보다 저렴",
       "url": "https://www.klook.com/ko/activity/1003-taipei-101-observatory-ticket/",
-      "pop": 86
+      "pop": 86,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Taipei%20101%20Observatory%2C%20Taipei%2C%20Taiwan",
+      "mapsQuery": "Taipei 101 Observatory, Taipei, Taiwan"
     },
     {
       "id": "yehliu-jiufen",
@@ -893,7 +1504,32 @@
       },
       "priceByNote": "같은 코스 13:00 출발 11,000원대 상품도 있음",
       "url": "https://experiences.myrealtrip.com/products/3481405",
-      "pop": 88
+      "pop": 88,
+      "officialPhotos": [
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/19764/58694_original_1719226794.jpg?1719226794",
+          "label": "예류해양국립공원"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/19764/58695_original_1556178164.jpg?1556178164",
+          "label": "스펀 폭포"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/19764/58696_original_1719226793.jpg?1719226793",
+          "label": "스펀 기차역"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/19764/58697_original_1719226794.jpg?1719226794",
+          "label": "진과스"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/19764/58698_original_1574234896.jpg?1574234896",
+          "label": "지우펀"
+        }
+      ],
+      "officialPhotoSrc": "마이리얼트립 상품 페이지(판매처 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Yehliu%20Geopark%2C%20New%20Taipei%20City%2C%20Taiwan",
+      "mapsQuery": "Yehliu Geopark, New Taipei City, Taiwan"
     },
     {
       "id": "guam-reef",
@@ -922,7 +1558,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/guam-reef-hotel/hotel/guam-gu.html",
-      "pop": 80
+      "pop": 80,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/305473/0/43b3f3d22703238945999e00dbcd0296.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/305473/3051829/40d53c706bd491d7330063244cf27c2c.jpeg?va=1&ce=2&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/305473/0/61d40f847a2e0ca3eefd25566de49bfc.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/305473/0/3d8149a0a5728bffe23f817ebbe7d9e7.jpeg?va=1&ce=2&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/305473/0/55b9efca96feb11ba558dec6ae402acd.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/398510140.jpg?k=832fd573697d15d9765872d21762070bf00250b0d1becd065ac674cef08bcb20&o=",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Guam%20Reef%20Hotel%2C%201317%20Pale%20San%20Vitores%20Road%2C%20Tumon%20Bay%2C%20Guam%2C%20Guam%2C%2096913",
+      "mapsQuery": "Guam Reef Hotel, 1317 Pale San Vitores Road, Tumon Bay, Guam, Guam, 96913"
     },
     {
       "id": "waikiki-marriott",
@@ -951,7 +1616,36 @@
       "priceBy": {},
       "priceByNote": "익스피디아 9.0점(3,886건)",
       "url": "https://www.agoda.com/ko-kr/waikiki-beach-marriott-resort-spa_2/hotel/honolulu-hi-us.html",
-      "pop": 79
+      "pop": 79,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2452755/0/a3e181b9b9c6bf22ffdfb7886a1a801c.jpeg?va=1&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4862841/1154031884/e96d9ba4b88569c12f42540a6d394d8a.jpeg?va=1&ce=4&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4862841/0/0fac641580e6555b1a1c0c8e46bc2966.jpeg?va=1&ce=4&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/524093982.jpg?k=3f4694837826e73a73e49ba2ae1fd66d648c54b2ff31fa3ef8c404f3194cb47c&o=",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4862841/0/cfdfdaf0c87fd9bbdeb01fd6d7ae4a75.jpeg?va=1&ce=4&s=1024x768",
+          "label": "스파"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/907750536.jpg?k=c68cca28f789333178e264f156ba5ae08ed440d76f61ab31be4950bc124a7766&o=",
+          "label": "전망"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Waikiki%20Beach%20Marriott%20Resort%20%26%20Spa%2C%202552%20Kalakaua%20Avenue%2C%20Waikiki%2C%20Honolulu%20%28HI%29%2C%20United%20States%2C%2096815",
+      "mapsQuery": "Waikiki Beach Marriott Resort & Spa, 2552 Kalakaua Avenue, Waikiki, Honolulu (HI), United States, 96815"
     },
     {
       "id": "bangkok-grandpalace",
@@ -978,7 +1672,32 @@
       },
       "priceByNote": "단독 투어 4.7점(129건) 2시간30분 상품도 있음",
       "url": "https://experiences.myrealtrip.com/products/4779369",
-      "pop": 85
+      "pop": 85,
+      "officialPhotos": [
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/20/mHvQ/b07fGQdyrT.jpg",
+          "label": "상품 사진 1"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/20/wU3z/jrU5C80URo.jpg",
+          "label": "상품 사진 2"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/20/mRa0/LVrhuLkOaQ.jpg",
+          "label": "상품 사진 3"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/20/7nRG/jPJVGd3Mh1.jpg",
+          "label": "상품 사진 4"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/20/t7nY/eD48AtFBvP.jpg",
+          "label": "상품 사진 5"
+        }
+      ],
+      "officialPhotoSrc": "마이리얼트립 상품 페이지(판매처 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Grand%20Palace%2C%20Bangkok%2C%20Thailand",
+      "mapsQuery": "The Grand Palace, Bangkok, Thailand"
     },
     {
       "id": "mitsui-nagoya-premier",
@@ -1007,7 +1726,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/mitsui-garden-hotel-nagoya-premier/hotel/nagoya-jp.html",
-      "pop": 91
+      "pop": 91,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1194255/0/8ded72f5cac15e41fabbe84fd3a56680.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/28815744/612980422/db2aa6c7bdb6535bf205e7448c8c96d4.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1194255/0/881b3e0758618eb6b35b408d567e6f9e.jpeg?va=1&ce=3&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1194255/0/349458f7fead4c4e221fc7d4fdd41271.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1194255/0/349277e352be0c2eb838c6f2b2791c55.jpeg?va=1&ce=2&s=1024x768",
+          "label": "스파"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/1194255/0/6691eb63d480b58c87250db7a8e87974.jpeg?va=1&ce=2&s=1024x768",
+          "label": "대욕장"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Nagoya%20Premier%2C%204-11-27%20Meieki%2C%20Nakamura-ku%2C%20Nagoya%20Station%2C%20Nagoya%2C%20Japan%2C%20450-0002",
+      "mapsQuery": "Mitsui Garden Hotel Nagoya Premier, 4-11-27 Meieki, Nakamura-ku, Nagoya Station, Nagoya, Japan, 450-0002"
     },
     {
       "id": "legoland-japan-hotel",
@@ -1036,7 +1784,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/legoland-japan-hotel/hotel/nagoya-jp.html",
-      "pop": 86
+      "pop": 86,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4601465/0/a93d4f6b0e98af9a39e4863a0c8f334d.jpeg?va=1&ce=3&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/168361385.jpg?k=3f1f2e30bfa1917267c40af5a497395f3b3cc7e2b40b72249cbf2f7c40119766&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/168362365.jpg?k=4e2368690a057f27b940acec36744709db3652dcc6788cf943a192be7c7daaba&o=",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/168362446.jpg?k=2758ff720ae191a00120da162d9322fb4a56b099e2b23415cd5832039dc4a9a3&o=",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4601465/-1/5ff8e39e153ed3e8a0edce5eb7ba4231.jpg?va=1&ca=7&ce=1&s=1024x768",
+          "label": "조식 뷔페"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/168362308.jpg?k=d4b8741af89fa776727c12138d7b03f08a2fe250a0da439eabb8afaee965d62f&o=",
+          "label": "바·라운지"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=LEGOLAND%20Japan%20Hotel%2C%202-7-1%2C%20Kinjofuto%2C%20Minato-ku%2C%20Port%20of%20Nagoya%2C%20Nagoya%2C%20Japan%2C%20455-8605",
+      "mapsQuery": "LEGOLAND Japan Hotel, 2-7-1, Kinjofuto, Minato-ku, Port of Nagoya, Nagoya, Japan, 455-8605"
     },
     {
       "id": "mitsui-kyoto-shinmachi",
@@ -1065,7 +1842,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/mitsui-garden-hotel-kyoto-shinmachi-bettei/hotel/kyoto-jp.html",
-      "pop": 88
+      "pop": 88,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/542510/0/17afb49a07f4aa91f29b9691e501b2b4.jpeg?va=1&ce=3&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/542510/930703878/5930f6c9e558a2c115fa06c3be771fc4.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/542510/0/c6dfacbffd3b06e614fcbb1abccce911.jpeg?va=1&ce=3&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/750759958.jpg?k=9962ff0fd9bc198a9c604aeec439d920aafa136f0504f4f0518e9b3ed460adb5&o=",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/542510/0/5ca03030fa643b8fe6780a2247a5c524.jpeg?va=1&ce=2&s=1024x768",
+          "label": "온천"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/9073056/0/0ad520bbb8486f8a4d212056c80d90e2.jpg?va=1&ce=0&s=1024x768",
+          "label": "대욕장"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Kyoto%20Shinmachi%20Bettei%2C%20361%20Rokkaku-cho%20Rokkaku-sagaru%20Shinmachidori%20Nakagyo-ku%2C%20Kawaramachi%2C%20Kyoto%2C%20Japan%2C%20604-8212",
+      "mapsQuery": "Mitsui Garden Hotel Kyoto Shinmachi Bettei, 361 Rokkaku-cho Rokkaku-sagaru Shinmachidori Nakagyo-ku, Kawaramachi, Kyoto, Japan, 604-8212"
     },
     {
       "id": "hotel-granvia-kyoto",
@@ -1094,7 +1900,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hotel-granvia-kyoto/hotel/kyoto-jp.html",
-      "pop": 89
+      "pop": 89,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/81775/0/0bc5ef7eb778424052e872896a4ec40f.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/105284598.jpg?k=e31fd05e9b87cd857178b310df036bef105d9132385b6639a2dc42abc93d23f5&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/81775/0/992eda36ff08e7fe21d51a5c6295bcdd.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/81775/0/f6bd3701b56021f0cd3602948638e390.jpeg?va=1&ce=2&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/81775/0/2ca2de5d31a902789bffec89a53668a1.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/685038641.jpg?k=49df9d102ff20123e9eee6b3e507ace03b39bfc801a2d4ae20acb8b0854ee0b6&o=",
+          "label": "바·라운지"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Granvia%20Kyoto%2C%20JR%20Kyoto%20Station%20Karasuma%20Entrance%20Karasuma-Dori%20Shiokoji-Sagaru%20Shimogyo-Ku%20Kyoto%2C%20Shimogyo%2C%20Kyoto%2C%20Japan%2C%20600-8216",
+      "mapsQuery": "Hotel Granvia Kyoto, JR Kyoto Station Karasuma Entrance Karasuma-Dori Shiokoji-Sagaru Shimogyo-Ku Kyoto, Shimogyo, Kyoto, Japan, 600-8216"
     },
     {
       "id": "shinjuku-washington",
@@ -1123,7 +1958,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/shinjuku-washington-hotel-main-building/hotel/tokyo-jp.html",
-      "pop": 84
+      "pop": 84,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/45606/0/09165e1e2ff89210097e851607b85012.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/945459398.jpg?k=f8484a60f784e90037753cc85f0f78ceaaf5da6624a9a710543ca2c9155d188d&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/67155071.jpg?k=5780cd6b4c1de2a4468d7d8b8d7ca787a25bb001d8100c44a16067f39edd6704&o=",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/45606/0/b17f1ee01b1dda312cb09ace0d29f95a.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/45606/0/9c2fbd8933cbd557fdd38aa39c82b3c5.jpg?va=1&ce=3&s=1024x768",
+          "label": "조식 뷔페"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/928497424.jpg?k=bed983eacdae5c4bf21b4a016efc7551cd83a58e8ad210fd10efcd1adec005d9&o=",
+          "label": "전망"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Shinjuku%20Washington%20Hotel%20-%20Main%20Building%2C%203-2-9%20Nishi-Shinjuku%2C%20Shinjuku-ku%20%2C%20Shinjuku%2C%20Tokyo%2C%20Japan%2C%20160-8336",
+      "mapsQuery": "Shinjuku Washington Hotel - Main Building, 3-2-9 Nishi-Shinjuku, Shinjuku-ku , Shinjuku, Tokyo, Japan, 160-8336"
     },
     {
       "id": "namba-oriental",
@@ -1152,7 +2016,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/namba-oriental-hotel/hotel/osaka-jp.html",
-      "pop": 86
+      "pop": 86,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/69290/0/3c516036d6e588600d928663c2cf557b.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/69290/1149982107/a46801d4f8f10364113df8633420c7ab.jpeg?va=1&ce=2&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/7458039/0/a83d9095cc084b2104d55879cfe32627.jpeg?va=1&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/7458039/0/f0f07fe918a493c893ca2d5d75634879.jpeg?va=1&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/69290/0/11072161fe2465343593c2bee3780b1a.jpeg?va=1&ce=2&s=1024x768",
+          "label": "조식 뷔페"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/69290/0/b63c49bbf40400084c27ce51b6cc4e5c.jpeg?va=1&ce=2&s=1024x768",
+          "label": "바·라운지"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Namba%20Oriental%20Hotel%2C%202-8-17%2C%20Sennichimae%2C%20Chuo-ku%2C%20Namba%2C%20Osaka%2C%20Japan%2C%20542-0074",
+      "mapsQuery": "Namba Oriental Hotel, 2-8-17, Sennichimae, Chuo-ku, Namba, Osaka, Japan, 542-0074"
     },
     {
       "id": "hakata-green-1",
@@ -1181,7 +2074,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hakata-green-hotel-building-no-1/hotel/fukuoka-jp.html",
-      "pop": 85
+      "pop": 85,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/782823/0/270401f673f75e58d3fbe4182a4bb1f3.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/782823/3831596/40fe22f5bd48c616feb3edd2694bf540.jpeg?va=1&ce=2&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/782823/0/d270e35ed82c4700691debca219716da.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/782823/0/5de685ca99cacd1de810f422a96fa124.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/782823/0/0c4a97cbad205d0079bfed4bcd30ec1c.jpeg?va=1&ce=2&s=1024x768",
+          "label": "조식 뷔페"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/782823/0/21e32c1283928109010488d1f4081c1c.jpeg?va=1&ce=2&s=1024x768",
+          "label": "프런트"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hakata%20Green%20Hotel%20Building%20No.1%2C%204-4%20%20Hakataeki-Chuogai%20%2C%20Hakata%2C%20Fukuoka%2C%20Japan%2C%20812-0012",
+      "mapsQuery": "Hakata Green Hotel Building No.1, 4-4  Hakataeki-Chuogai , Hakata, Fukuoka, Japan, 812-0012"
     },
     {
       "id": "la-siesta-hanoi",
@@ -1210,7 +2132,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/la-siesta-premium-hang-be/hotel/hanoi-vn.html",
-      "pop": 88
+      "pop": 88,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/196606279.jpg?k=e3e9d66b8a550ad8a7a3d036b8cb16ee934004d4c34f65c98eae90f38415a671&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/6853906/86257255/d6e3039c935670bc55d4df8dab58c261.jpeg?va=1&ce=2&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/6853906/0/d14332f99c70bd10c9adee7ca8918064.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/214871882.jpg?k=7e2188952a373eaf5fe161ef14ecec4b4ad99ea7eb4c5987e674e93e63e34216&o=",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/6853906/0/0ecf9a86e7af6c69d5705c802e3c9e55.jpeg?va=1&s=1024x768",
+          "label": "조식 뷔페"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/6853906/0/8d4e4503f6340f9d32761edc1fc429d8.jpeg?va=1&ce=2&s=1024x768",
+          "label": "스파"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hanoi%20La%20Siesta%20Premium%20Hang%20Be%2C%2027%20Hang%20Be%20street%2C%20Hoan%20Kiem%20district%2C%20Old%20Quarter%2C%20Hanoi%2C%20Vietnam%2C%2010000",
+      "mapsQuery": "Hanoi La Siesta Premium Hang Be, 27 Hang Be street, Hoan Kiem district, Old Quarter, Hanoi, Vietnam, 10000"
     },
     {
       "id": "liberty-central-citypoint",
@@ -1239,7 +2190,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/liberty-central-saigon-citypoint-hotel/hotel/ho-chi-minh-city-vn.html",
-      "pop": 84
+      "pop": 84,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/56108060.jpg?k=095027dd4f78ab836eb517d2d0302ef860342a1c59b7490b42829793b022303d&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/33032692.jpg?k=8a638599c2015bb2e88d6010e4f603910cb730e44168060757b82c7166882230&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/666232/0/bcd6de87725fffbe8dd14ff8450ffed7.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/56108252.jpg?k=16ea01e063b10215f233367d391ee5d3349d1bc357bb8499954329f06ab244a0&o=",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/666232/0/49217bfe0fc38208a82f187022a9f200.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/56108254.jpg?k=dd682b41945ca35e00265471f82bc11acb76cd3544a82430296b8446981fb804&o=",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Liberty%20Central%20Saigon%20Citypoint%20Hotel%2C%2059-61%20Pasteur%20Street%2C%20District%201%2C%20Ho%20Chi%20Minh%20City%2C%20Vietnam%2C%2070000",
+      "mapsQuery": "Liberty Central Saigon Citypoint Hotel, 59-61 Pasteur Street, District 1, Ho Chi Minh City, Vietnam, 70000"
     },
     {
       "id": "hyatt-regency-danang",
@@ -1268,7 +2248,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hyatt-regency-danang-resort-and-spa/hotel/da-nang-vn.html",
-      "pop": 87
+      "pop": 87,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/288263/0/532e8b86925f1650f19f2657aa72566d.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/753514510.jpg?k=0e57b1709d7de35a81a7d2bdda72c03aa877e3ba5ab950461aa3da257458b084&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/288263/0/b58ac052a55385f7602a2683a1c5b63a.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/288263/0/e6d93711403f77f2dff43c8d82593959.jpeg?va=1&ce=2&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/288263/0/56b8da42bd06cc5820ecc7fb103f6d46.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/288263/0/be2ec169ded8d2cf73ac2ed93afe29a5.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hyatt%20Regency%20Danang%20Resort%20And%20Spa%2C%205%20Tr%C6%B0%E1%BB%9Dng%20Sa%2C%20H%C3%B2a%20H%E1%BA%A3i%2C%20Da%20Nang%2C%20Vietnam%2C%20550000",
+      "mapsQuery": "Hyatt Regency Danang Resort And Spa, 5 Trường Sa, Hòa Hải, Da Nang, Vietnam, 550000"
     },
     {
       "id": "vinpearl-nhatrang-bay",
@@ -1297,7 +2306,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/vinpearl-resort-spa-nha-trang-bay/hotel/nha-trang-vn.html",
-      "pop": 85
+      "pop": 85,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/805030/0/876abcf2878bf2dcb465ea11428cd515.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/411660475.jpg?k=5a6b3871bbc8e42fe53b580be4634620a0e07affa8d2b76e6938cdf7b631121a&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/805030/0/7c04bb37eb81bfe8bd0e656b203d447e.jpeg?va=1&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/56426000.jpg?k=7d68f04918ad4854864f38a8f6859dd5dab1e3906628ef8359a68110702f8505&o=",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/805030/0/06d41b64a7fa808954ee97cb5042e018.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/48680991.jpg?k=14a0c73377f811f3cd7ce3f50119a854cd571d9a93b4eb0917f5967280fd1aa2&o=",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Vinpearl%20Resort%20%26%20Spa%20Nha%20Trang%20Bay%2C%20Hon%20Tre%20Island%2C%20Hon%20Tre%2C%20Nha%20Trang%2C%20Vietnam%2C%20650000",
+      "mapsQuery": "Vinpearl Resort & Spa Nha Trang Bay, Hon Tre Island, Hon Tre, Nha Trang, Vietnam, 650000"
     },
     {
       "id": "amari-phuket",
@@ -1326,7 +2364,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/amari-phuket/hotel/phuket-th.html",
-      "pop": 84
+      "pop": 84,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/935625081.jpg?k=1df9a8d3093ac5283d8c6b6e5bff8505a62af718854fc4679a48b1a031c36e50&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/10875/349798377/973982df6ef0d9b499fb9869c64b0f7c.jpeg?va=1&ce=2&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/10875/0/e01296e243de898011d636bde8f6175b.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/10875/0/7d8a62395698a9a17b4b62f876122af9.jpeg?va=1&ce=2&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/10875/0/b11e3e8d8a4e8d3a37545af73437532e.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/6770953/0/62fba6471007a139e3ab973fdbbdf9c3.jpeg?va=1&s=1024x768",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Amari%20Phuket%2C%202%20Meun-Ngern%20Road%2C%20Kathu%20District%2C%20Patong%2C%20Phuket%2C%20Thailand%2C%2083150",
+      "mapsQuery": "Amari Phuket, 2 Meun-Ngern Road, Kathu District, Patong, Phuket, Thailand, 83150"
     },
     {
       "id": "shangrila-mactan",
@@ -1355,7 +2422,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/shangri-la-mactan-cebu/hotel/cebu-ph.html",
-      "pop": 88
+      "pop": 88,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/358240370.jpg?k=19d5f2eea1fbf0c095cf0482250f63411d4392eec06d1cf9ce28f5778ba22a30&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/3135771/0/4594dc253764715d78928ba066bedce6.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/295683110.jpg?k=605a9fecf7926c8f82c77b66e0834511ba73b525ca4fc56fd9f5bb5f4406f216&o=",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/16754070.jpg?k=7658666c182dc27f9b93e06f85e1ad81889e94051cb535f674e7a22705532666&o=",
+          "label": "수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/80040681.jpg?k=096ab667f9a0e60801ac5c04a682373d76d7f29a9e2d82fd4056ffdce04ae62e&o=",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/295683314.jpg?k=4c2d3a112fbf2c759c0da4c6f35cc74f2892116c1913b7215a6c51d526f59580&o=",
+          "label": "스파"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Shangri-La%20Mactan%2C%20Cebu%2C%20Punta%20Enga%C3%B1o%20Road%2C%20Lapu-Lapu%20City%2C%20Cebu%2C%20Mactan%20Island%2C%20Cebu%2C%20Philippines%2C%206015",
+      "mapsQuery": "Shangri-La Mactan, Cebu, Punta Engaño Road, Lapu-Lapu City, Cebu, Mactan Island, Cebu, Philippines, 6015"
     },
     {
       "id": "henann-garden-boracay",
@@ -1384,7 +2480,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/henann-garden-resort/hotel/boracay-island-ph.html",
-      "pop": 87
+      "pop": 87,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/65125/0/f32a9bc93e6cd61a35653d0655652be0.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/65125/2857509/2696cc89c93c03b6be71435f1cf48fc8.jpeg?va=1&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/65125/0/249deb5abb81e3b1d80e8e3cb39b5916.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/65125/0/4d972156ccb5cb2bd7cad902e6672163.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/65125/0/bafea4c3a079d03efafa9bbae2f7dcf4.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/65125/0/40f96b3aacc14480f7181eed36a88d72.jpeg?va=1&s=1024x768",
+          "label": "피트니스"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Henann%20Garden%20Resort%2C%20Barangay%20Balabag%2C%20Station%202%2C%20Boracay%20Island%2C%20Philippines%2C%205608",
+      "mapsQuery": "Henann Garden Resort, Barangay Balabag, Station 2, Boracay Island, Philippines, 5608"
     },
     {
       "id": "marina-bay-sands",
@@ -1413,7 +2538,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/marina-bay-sands/hotel/singapore-sg.html",
-      "pop": 92
+      "pop": 92,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/185945/0/0387b3a605bdc9d07be4790f2f7bfd7a.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/710490323.jpg?k=12591f630f9b5e82825102c6857f1e718e9b144afb9d67268b722f7a86b63741&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/935073733.jpg?k=19aedd97fc6cfbe037f560aeec12aeef69651719a726e44b98f5d040c5312373&o=",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/185945/0/71c8d17ef0255b574d3b7063b67c58d3.jpg?va=1&ce=3&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/185945/0/7e4b064719d8dcece004fa0ba4f591f1.jpg?va=1&ce=3&s=1024x768",
+          "label": "전망"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/5080792/0/8dc18a24f4ce8770a4f6ac23af682a14.jpeg?va=1&s=1024x768",
+          "label": "피트니스"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Marina%20Bay%20Sands%20%2C%2010%20Bayfront%20Avenue%2C%20Marina%20Bay%2C%20Singapore%2C%20Singapore%2C%20018956",
+      "mapsQuery": "Marina Bay Sands , 10 Bayfront Avenue, Marina Bay, Singapore, Singapore, 018956"
     },
     {
       "id": "ayana-bali",
@@ -1442,7 +2596,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/ayana-resort-and-spa-bali_2/hotel/bali-id.html",
-      "pop": 89
+      "pop": 89,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/6504/0/f44a3b128cf1b266a99b230251bcf380.jpeg?va=1&ce=3&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/83571488/1596883495/a4e0d7b8fc2797c79af4b2fd1b7f3eaf.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/85333027/0/0f77ee6d0c09388475f0dc8b7a26148c.jpeg?va=1&ce=4&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/8366335.jpg?k=d47d1a40060c69327e5ebe5cc4201e0716d48ff904b6e7ce9c10848f529f5bb2&o=",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/6504/0/b21308294ca2e83d92091054cfce7327.jpeg?va=1&ce=2&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/115979013.jpg?k=adb847b289e7737d7d2edb4f6449d250057ddd76b4f9eead57bb1db782e695fd&o=",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=AYANA%20Resort%20Bali%2C%20Karang%20Mas%20Estate%2C%20Jl.%20Karang%20Mas%20Sejahtera%2C%20Jimbaran%2C%20Bali%2C%20Indonesia%2C%2080364",
+      "mapsQuery": "AYANA Resort Bali, Karang Mas Estate, Jl. Karang Mas Sejahtera, Jimbaran, Bali, Indonesia, 80364"
     },
     {
       "id": "shangrila-tanjung-aru",
@@ -1471,7 +2654,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/shangri-las-tanjung-aru-resort-spa-kota-kinabalu/hotel/kota-kinabalu-my.html",
-      "pop": 86
+      "pop": 86,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/531912690.jpg?k=4475c5ba6349915dd71a92162fd72fba869d5f36b8d9f99996c784a8d3b49c5c&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/3096639/0/f75beaa3807293e7fd38ed316edbef03.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/159913342.jpg?k=d526719da01a41fdb9f7a3833acbd279c57e5b77de911d08d4396e700d174312&o=",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/295682442.jpg?k=73d2f7d07556b9bb6506612f399c11219d350e15d9e68de1e8a3ad8d1723bfd1&o=",
+          "label": "스파"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/273668389.jpg?k=9311368936e8486fddd257b997b5e9a4a23eb5e332f2d93d8d72fce53d768c59&o=",
+          "label": "전망"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/295682398.jpg?k=76f40bd8afac3773999fd04237cd30fca964bced1b482b8048280f5cb7c17578&o=",
+          "label": "해변"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Shangri-La%20Tanjung%20Aru%2C%20Kota%20Kinabalu%2C%20No%2020%2C%20Jalan%20Aru%2C%20Tanjung%20Aru%2C%20Tanjung%20Aru%2C%20Kota%20Kinabalu%2C%20Malaysia%2C%2088100",
+      "mapsQuery": "Shangri-La Tanjung Aru, Kota Kinabalu, No 20, Jalan Aru, Tanjung Aru, Tanjung Aru, Kota Kinabalu, Malaysia, 88100"
     },
     {
       "id": "cu-hotel-kaohsiung",
@@ -1500,7 +2712,9 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/cu-hotel-kaohsiung/hotel/kaohsiung-tw.html",
-      "pop": 83
+      "pop": 83,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=CU%20Hotel%20Kaohsiung%2C%20Kaohsiung%2C%20Taiwan",
+      "mapsQuery": "CU Hotel Kaohsiung, Kaohsiung, Taiwan"
     },
     {
       "id": "venetian-macao",
@@ -1529,7 +2743,9 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/the-venetian-macao/hotel/macau-mo.html",
-      "pop": 90
+      "pop": 90,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Venetian%20Macao%2C%20Macau",
+      "mapsQuery": "The Venetian Macao, Macau"
     },
     {
       "id": "hotel-nikko-shanghai",
@@ -1558,7 +2774,9 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hotel-nikko-shanghai/hotel/shanghai-cn.html",
-      "pop": 80
+      "pop": 80,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Nikko%20Shanghai%2C%20Shanghai%2C%20China",
+      "mapsQuery": "Hotel Nikko Shanghai, Shanghai, China"
     },
     {
       "id": "shangrila-qingdao",
@@ -1587,7 +2805,9 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/shangri-la-qingdao/hotel/qingdao-cn.html",
-      "pop": 85
+      "pop": 85,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Shangri-La%20Qingdao%2C%20Qingdao%2C%20China",
+      "mapsQuery": "Shangri-La Qingdao, Qingdao, China"
     },
     {
       "id": "pic-saipan",
@@ -1616,7 +2836,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/pic-saipan/hotel/saipan-mp.html",
-      "pop": 86
+      "pop": 86,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/898320581.jpg?k=4425ed95f56d034250c2cd3e8fe5c6f4701e8d3417c411766d3a5b183513f4af&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/4942466/1328198438/9fb84c7caa4300979ac4ed4336a19906.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4942466/0/19daab4710188388bfea063680a48615.jpeg?va=1&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4942466/0/2abd608623b3ce8f04f62ac2238a8aaa.jpeg?va=1&ce=2&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4942466/0/6ef99874eb841b5440c77a3ce224b629.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/605010803.jpg?k=faca9d82c7920ba3829b6052e0145258ad9db15a9af590f4dbf45da7d0dcc516&o=",
+          "label": "전망"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=PIC%20Saipan%2C%20P.O.Box%20502370%2C%20Afetna%2C%20Saipan%2C%20Northern%20Mariana%20Islands%2C%20MP96950",
+      "mapsQuery": "PIC Saipan, P.O.Box 502370, Afetna, Saipan, Northern Mariana Islands, MP96950"
     },
     {
       "id": "sydney-harbour-marriott",
@@ -1645,7 +2894,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/sydney-harbour-marriott-hotel-at-circular-quay_7/hotel/sydney-au.html",
-      "pop": 85
+      "pop": 85,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/5260315/0/9187ba2bc53dc6cb1e28e30b13c66944.jpeg?va=1&ce=4&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/11897/990603164/caad17f617e3ce29dee992d9f83864ee.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/5260315/0/4b889428f7c018d63b66457c2335bd11.jpeg?va=1&ce=4&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/5260315/0/2ad8bdef015894d68d3bdc7327f291be.jpeg?va=1&ce=4&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/5260315/0/7e27395eb1b8274c7ae6fc8438544eb7.jpeg?va=1&ce=4&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/945981747.jpg?k=c9c2561f8f04efb1abb36b300eb76061cfaa4285eb491208135dba25beed1475&o=",
+          "label": "전망"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sydney%20Harbour%20Marriott%20Hotel%20at%20Circular%20Quay%2C%2030%20Pitt%20Street%2C%20Circular%20Quay%2C%20Sydney%2C%20Australia%2C%202000",
+      "mapsQuery": "Sydney Harbour Marriott Hotel at Circular Quay, 30 Pitt Street, Circular Quay, Sydney, Australia, 2000"
     },
     {
       "id": "risonare-guam",
@@ -1670,7 +2948,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hoshino-resorts-risonare-guam/hotel/guam-gu.html",
-      "pop": 80
+      "pop": 80,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/603799723.jpg?k=bc56ebeb0d23bd401cf527380bc86722d675dd3a28584b7f5e2f7dc06606bbe1&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/90333574/0/37741a07b8f76761eee7b71efc634f3d.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/90333574/0/65917236da75eaa91077e86a2aba5e7b.jpeg?va=1&ce=3&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/544590759.jpg?k=1b4e657e41184d44917b500ef307a128214165f34a2bbbfbe4a86412aedd495f&o=",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/512101276.jpg?k=38811a6e76af94b5ddafd094ed3602d6a7e1efba3837a51f93cdc8c1e57b1661&o=",
+          "label": "전망"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/520984827.jpg?k=650194fe09bac7a6e02e19d3e4f8738a656398871484ba0512d2429a3d8fb347&o=",
+          "label": "해변"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hoshino%20Resorts%20RISONARE%20Guam%2C%20445%20Gov%20Carlos%20G%20Camacho%20Rd%2C%20Tamuning%2C%20445%20Gov%20Carlos%20G%20Camacho%20Rd%2C%20Tamuning%2C%20Guam%2C%20Guam%2C%2096913",
+      "mapsQuery": "Hoshino Resorts RISONARE Guam, 445 Gov Carlos G Camacho Rd, Tamuning, 445 Gov Carlos G Camacho Rd, Tamuning, Guam, Guam, 96913"
     },
     {
       "id": "premier-inn-county-hall",
@@ -1699,7 +3006,9 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/premier-inn-london-county-hall/hotel/london-gb.html",
-      "pop": 84
+      "pop": 84,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%20%EC%9D%B8%20%EB%9F%B0%EB%8D%98%20%EC%B9%B4%EC%9A%B4%ED%8B%B0%20%ED%99%80%2C%20London%2C%20UK",
+      "mapsQuery": "프리미어 인 런던 카운티 홀, London, UK"
     },
     {
       "id": "rott-hotel-prague",
@@ -1728,7 +3037,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/rott-hotel/hotel/prague-cz.html",
-      "pop": 82
+      "pop": 82,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/699/69944/69944_15080515200033697225.jpg?va=1&ca=5&ce=1&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/69944/3191139/de9104279cbc9410e946848f5412d3ab.jpg?va=1&ca=20&ce=0&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/699/69944/69944_16021218180039821845.jpg?va=1&ca=6&ce=1&s=1024x768",
+          "label": "피트니스"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/69944/-1/c99e184738a53e7031b309aa59da4ad3.jpg?va=1&ca=7&ce=1&s=1024x768",
+          "label": "내부"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/69944/0/73eb49ff9244021e2b9e52b872ed8b84.jpeg?va=1&ce=0&s=1024x768",
+          "label": "숙소 전경"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/69944/10642318/682a284a94b19f35f7e9b1bcc187a2c8.jpg?va=1&ca=20&ce=0&s=1024x768",
+          "label": "객실"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Rott%20Hotel%2C%20Mal%C3%A9%20nam%C4%9Bst%C3%AD%20138/4%2C%20Prague%2001%2C%20Prague%2C%20Czech%20Republic%2C%20110%2000",
+      "mapsQuery": "Rott Hotel, Malé naměstí 138/4, Prague 01, Prague, Czech Republic, 110 00"
     },
     {
       "id": "victoria-jungfrau-interlaken",
@@ -1757,7 +3095,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/victoria-jungfrau-grand-hotel-and-spa/hotel/interlaken-ch.html",
-      "pop": 81
+      "pop": 81,
+      "officialPhotos": [
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/926612846.jpg?k=e72ccde7a691262d61880089ab67d9a8b9a26a8d43b583274af1f9de7f1ced6f&o=",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/984714/1183945883/c247090288a3485e0dc46b18d34c1432.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/984714/-1/ef75be6251cf674635bea09bdfe2d549.jpg?va=1&ca=9&ce=1&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/984714/0/df324ceada61f14a88ba574c19d0ae69.jpeg?va=1&ce=3&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/984714/0/7013f9242957b6fec05ce7762c703ec8.jpg?va=1&ca=0&ce=1&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/4876359/0/2ee192f5eb698269515ef1653bb1ba35.jpeg?va=1&ce=4&s=1024x768",
+          "label": "스파"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Victoria%20Jungfrau%20Grand%20Hotel%20and%20Spa%2C%20H%C3%B6heweg%2041%2C%20Interlaken%20City%20Center%2C%20Interlaken%2C%20Switzerland%2C%203800",
+      "mapsQuery": "Victoria Jungfrau Grand Hotel and Spa, Höheweg 41, Interlaken City Center, Interlaken, Switzerland, 3800"
     },
     {
       "id": "bellagio-las-vegas",
@@ -1786,7 +3153,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/bellagio-hotel/hotel/las-vegas-nv-us.html",
-      "pop": 86
+      "pop": 86,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/9316/0/1812472da41ac10c614b7fc8e15b1ca8.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/9316/3534420/8ad110e9c945d3e3ec745cedfdc38a8a.jpeg?va=1&ce=2&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/9316/0/f3e03b22594dbbd12fbb91d39c629e98.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/9316/0/66f3666c56ce5b5c44f96a4b424c8f2e.jpeg?va=1&ce=2&s=1024x768",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/9316/0/4131c2d32b8d0a4d6da3383cac9f6437.jpeg?va=1&ce=2&s=1024x768",
+          "label": "피트니스"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/9316/0/ead627158e9cb4fec6744b3fb487a0f9.jpeg?va=1&ce=2&s=1024x768",
+          "label": "음식·음료"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bellagio%20by%20MGM%2C%203600%20Las%20Vegas%20Blvd.%20South%2C%20The%20Strip%2C%20Las%20Vegas%20%28NV%29%2C%20United%20States%2C%2089109",
+      "mapsQuery": "Bellagio by MGM, 3600 Las Vegas Blvd. South, The Strip, Las Vegas (NV), United States, 89109"
     },
     {
       "id": "miyako-la",
@@ -1815,7 +3211,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/miyako-hotel-los-angeles_6/hotel/los-angeles-ca-us.html",
-      "pop": 81
+      "pop": 81,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2462905/0/18a5b73807db0d7103ffd27171c839fa.jpeg?va=1&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/139617741.jpg?k=7a5c97c47c05c642b237abf0a2d7ab50c127e8b630c8a3f34dc2ed5fdf113a11&o=",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/2462905/0/a5133354db8157a118f2b844341e51e7.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/5946016.jpg?k=2bb277ce997e1012d92c3814d99fd01d5d94e3bd422a2bf119e271f6d7c99db2&o=",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/5946033.jpg?k=bcb7e2bd60fbb72ea4dcc35fd07351c82112f4152f5ef1f8543ad9f9962c233f&o=",
+          "label": "바·라운지"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/452544323.jpg?k=e062994754caeaabe760ff9acbeaf9544f6a83a4f57bde3b58673585f0384bbc&o=",
+          "label": "욕실"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Miyako%20Hotel%20Los%20Angeles%2C%20328%20East%201st%20Street%2C%20Downtown%20Los%20Angeles%2C%20Los%20Angeles%20%28CA%29%2C%20United%20States%2C%2090012",
+      "mapsQuery": "Miyako Hotel Los Angeles, 328 East 1st Street, Downtown Los Angeles, Los Angeles (CA), United States, 90012"
     },
     {
       "id": "hilton-paris-opera",
@@ -1844,7 +3269,9 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hilton-paris-opera/hotel/paris-fr.html",
-      "pop": 78
+      "pop": 78,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hilton%20Paris%20Opera%2C%20Paris%2C%20France",
+      "mapsQuery": "Hilton Paris Opera, Paris, France"
     },
     {
       "id": "seamarq-gangneung",
@@ -1873,7 +3300,9 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/seamarq-hotel/hotel/gangneung-si-kr.html",
-      "pop": 86
+      "pop": 86,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=SEAMARQ%20Hotel%2C%20Gangneung%2C%20South%20Korea",
+      "mapsQuery": "SEAMARQ Hotel, Gangneung, South Korea"
     },
     {
       "id": "sono-calm-yeosu",
@@ -1902,7 +3331,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/sono-calm-yeosu/hotel/yeosu-si-kr.html",
-      "pop": 87
+      "pop": 87,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/408395/0/cbe92953f8056a15f54adb5608bd8053.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/408395/150207387/f4c13628988a8fc78b9cf0658ac022c7.jpeg?va=1&ce=2&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/408395/0/a3e33688c9f01112fc112446170f0065.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/408395/0/0d5ea477200fd82876fe62fbb4d20acf.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/408395/0/1cc499f896bf328c521dd42a7d31f27a.jpeg?va=1&ce=2&s=1024x768",
+          "label": "조식 뷔페"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/173923428.jpg?k=f9aff1e43c173782429971ec3ba725ff25e93169c99b03ed08918eead19b3c1d&o=",
+          "label": "욕실"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=SONO%20CALM%20YEOSU%2C%20111%20Odongdo-ro%2C%20Yeosu%2C%20Jeollanam-do%2C%20Sujeong-dong%2C%20Yeosu-si%2C%20South%20Korea",
+      "mapsQuery": "SONO CALM YEOSU, 111 Odongdo-ro, Yeosu, Jeollanam-do, Sujeong-dong, Yeosu-si, South Korea"
     },
     {
       "id": "lahan-select-gyeongju",
@@ -1931,7 +3389,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/hotel-hyundai-gyeongju/hotel/gyeongju-si-kr.html",
-      "pop": 85
+      "pop": 85,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/256174/0/332b1eb3e5ad2182583b1a8d67b0eee6.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/property/91510063/1649683903/161f9cc166360ac32eab011fb8984d20.jpeg?va=1&ce=3&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/257295204.jpg?k=87948f75728858558937044ae0e4a75333cd4dfede79677992298fcf91a38ef9&o=",
+          "label": "로비"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/256286254.jpg?k=a396d4df4cc20292ee0e3be59fec8a14b7715cc13f124d0936bbdfdb800e65ba&o=",
+          "label": "수영장"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/256174/0/9aa76a575334408384396d8f3fe00d32.jpeg?va=1&s=1024x768",
+          "label": "야외 수영장"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/256286370.jpg?k=c4325d8eb0d3046b7875545cf4ddbda57ae3e5de6810ffd2e91bc4ddc5263511&o=",
+          "label": "레스토랑"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lahan%20Select%20Gyeongju%2C%20338%2C%20Bomun-ro%2C%20Bomun-dong%2C%20Gyeongju-si%2C%20South%20Korea%2C%2038117",
+      "mapsQuery": "Lahan Select Gyeongju, 338, Bomun-ro, Bomun-dong, Gyeongju-si, South Korea, 38117"
     },
     {
       "id": "ghibli-park-tour",
@@ -1959,7 +3446,32 @@
       },
       "priceByNote": "12/16 성인 1인 · 공식 스탠다드 입장권은 평일 3,300엔",
       "url": "https://experiences.myrealtrip.com/products/5869295",
-      "pop": 90
+      "pop": 90,
+      "officialPhotos": [
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/16/n0Ye/7inb5yUZHJ.jpg",
+          "label": "상품 사진 1"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/16/UMdo/sF6wzRSpIW.jpg",
+          "label": "상품 사진 2"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/16/DQ1L/JGh2lxlgNw.jpg",
+          "label": "상품 사진 3"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/16/P6JE/DJp1fF2prS.jpg",
+          "label": "상품 사진 4"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/16/mYjx/aw0kW9dGNR.jpg",
+          "label": "상품 사진 5"
+        }
+      ],
+      "officialPhotoSrc": "마이리얼트립 상품 페이지(판매처 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ghibli%20Park%2C%20Nagakute%2C%20Aichi%2C%20Japan",
+      "mapsQuery": "Ghibli Park, Nagakute, Aichi, Japan"
     },
     {
       "id": "legoland-japan-ticket",
@@ -1986,7 +3498,9 @@
       },
       "priceByNote": "콤보(레고랜드+씨라이프) 48,300원부터",
       "url": "https://www.klook.com/ko/activity/14516-legoland-japan-ticket/",
-      "pop": 88
+      "pop": 88,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=LEGOLAND%20Japan%2C%20Nagoya%2C%20Japan",
+      "mapsQuery": "LEGOLAND Japan, Nagoya, Japan"
     },
     {
       "id": "kyoto-bus-tour",
@@ -2013,7 +3527,32 @@
       },
       "priceByNote": "라쿠투어 동일 코스 4.9점(1,326건) 상품도 있음",
       "url": "https://experiences.myrealtrip.com/products/3417854",
-      "pop": 89
+      "pop": 89,
+      "officialPhotos": [
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/49913/107392_original_1546939903.jpg?1546939903",
+          "label": "츠루동탄 우동집 소에몬초점 앞 다리"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/49913/107393_original_1546939904.jpg?1546939904",
+          "label": "후시미이나리"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/49913/107394_original_1546939904.jpg?1546939904",
+          "label": "아라시야마 도게츠교"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/49913/107395_original_1546939904.jpg?1546939904",
+          "label": "아라시야마 치쿠린 노노미야 신사"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/07/05/dzoM/Q40gqLsbjb.jpeg",
+          "label": "은각사 철학의길"
+        }
+      ],
+      "officialPhotoSrc": "마이리얼트립 상품 페이지(판매처 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushimi%20Inari%20Taisha%2C%20Kyoto%2C%20Japan",
+      "mapsQuery": "Fushimi Inari Taisha, Kyoto, Japan"
     },
     {
       "id": "halong-bay-cruise",
@@ -2040,7 +3579,32 @@
       },
       "priceByNote": "럭셔리 VIP 투어는 7만원대",
       "url": "https://experiences.myrealtrip.com/products/3880867",
-      "pop": 88
+      "pop": 88,
+      "officialPhotos": [
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/40765/92860_original_1706359938.jpg?1706359938",
+          "label": "오전8시8시10분 - 호안끼엠 호수 주변"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/40765/92861_original_1534401041.jpg?1534401041",
+          "label": "하롱베이 뚜언차우항구 도착"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/40765/92862_original_1548217992.jpg?1548217992",
+          "label": "하롱베이 투어"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/40765/92863_original_1534401041.jpg?1534401041",
+          "label": "투언차우 항구 도착 차량탑승 후 하노이"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/PVUb/ASJYYeav8e.jpg",
+          "label": "상품 사진 1"
+        }
+      ],
+      "officialPhotoSrc": "마이리얼트립 상품 페이지(판매처 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Halong%20Bay%2C%20Quang%20Ninh%2C%20Vietnam",
+      "mapsQuery": "Halong Bay, Quang Ninh, Vietnam"
     },
     {
       "id": "mekong-delta-tour",
@@ -2067,7 +3631,32 @@
       },
       "priceByNote": "단독(프라이빗) 투어는 7만원대",
       "url": "https://experiences.myrealtrip.com/products/5541477",
-      "pop": 85
+      "pop": 85,
+      "officialPhotos": [
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/02/uDls/VjnHsFEkLa.jpg",
+          "label": "상품 사진 1"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/02/guWU/eEhCrGb4at.jpg",
+          "label": "상품 사진 2"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/02/M5wU/kK8RR1qyGu.jpg",
+          "label": "상품 사진 3"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/02/awjE/EhwNqhTn28.jpg",
+          "label": "상품 사진 4"
+        },
+        {
+          "url": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/02/cpId/KmD7w8lAXC.jpg",
+          "label": "상품 사진 5"
+        }
+      ],
+      "officialPhotoSrc": "마이리얼트립 상품 페이지(판매처 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=My%20Tho%2C%20Tien%20Giang%2C%20Vietnam",
+      "mapsQuery": "My Tho, Tien Giang, Vietnam"
     },
     {
       "id": "oslob-whaleshark-tour",
@@ -2092,7 +3681,32 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://experiences.myrealtrip.com/products/3886699",
-      "pop": 83
+      "pop": 83,
+      "officialPhotos": [
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/162689/256278_original_1727853793.jpg?1727853793",
+          "label": "오슬롭에서 든든한 투어를 시작하게 해주는"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/162689/256279_original_1727854156.jpg?1727854156",
+          "label": "오슬롭 고래상어 체험"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/162689/256280_original_1727854156.jpg?1727854156",
+          "label": "투말록 폭포 or 오슬롭 성당 투어"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/162689/256281_original_1727854156.jpg?1727854156",
+          "label": "수밀론 호핑"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/162689/256282_original_1727854157.jpg?1727854157",
+          "label": "중식(현지식)"
+        }
+      ],
+      "officialPhotoSrc": "마이리얼트립 상품 페이지(판매처 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Oslob%20Whale%20Shark%20Watching%2C%20Oslob%2C%20Cebu%2C%20Philippines",
+      "mapsQuery": "Oslob Whale Shark Watching, Oslob, Cebu, Philippines"
     },
     {
       "id": "uss-singapore",
@@ -2119,7 +3733,9 @@
       },
       "priceByNote": "익스프레스 97,500원부터 · 마이리얼트립 93,647원",
       "url": "https://www.klook.com/ko/activity/1729-universal-studios-singapore-ticket/",
-      "pop": 87
+      "pop": 87,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal%20Studios%20Singapore%2C%20Sentosa%2C%20Singapore",
+      "mapsQuery": "Universal Studios Singapore, Sentosa, Singapore"
     },
     {
       "id": "jamesbond-island-tour",
@@ -2146,7 +3762,32 @@
       },
       "priceByNote": "피피섬+카이섬 스피드보트 4.2점(260건) 상품도 있음",
       "url": "https://experiences.myrealtrip.com/products/3446488",
-      "pop": 84
+      "pop": 84,
+      "officialPhotos": [
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/111974/175794_original_1641104424.jpg?1641104424",
+          "label": "호텔 픽업 (확정시 바우처 내"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/111974/175795_original_1641104424.jpg?1641104424",
+          "label": "항구 앞에서 티 타임 가이드가 일정 소개"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/111974/175796_original_1641104441.jpg?1641104441",
+          "label": "스피드 보트를 타고 팡나 베이로 출발"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/111974/175797_original_1641104378.jpg?1641104378",
+          "label": "파낙 섬에 도착 후 석회암과 기암 괴석으"
+        },
+        {
+          "url": "https://d2ur7st6jjikze.cloudfront.net/offer_courses/111974/175798_original_1641104378.jpg?1641104378",
+          "label": "제임스 본드 섬을 방문합니다"
+        }
+      ],
+      "officialPhotoSrc": "마이리얼트립 상품 페이지(판매처 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=James%20Bond%20Island%2C%20Phang%20Nga%2C%20Thailand",
+      "mapsQuery": "James Bond Island, Phang Nga, Thailand"
     },
     {
       "id": "hongkong-disneyland",
@@ -2175,7 +3816,9 @@
       },
       "priceByNote": "2026-10-31 입장 기준 · 날짜별 1~4티어 요금",
       "url": "https://www.klook.com/ko/activity/1414-hong-kong-disneyland-ticket/",
-      "pop": 88
+      "pop": 88,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hong%20Kong%20Disneyland%2C%20Lantau%2C%20Hong%20Kong",
+      "mapsQuery": "Hong Kong Disneyland, Lantau, Hong Kong"
     },
     {
       "id": "colosseum-ticket",
@@ -2202,7 +3845,9 @@
       },
       "priceByNote": "아레나 바닥권 51,700원 · 공식 홈페이지 18유로(30일 전 오픈)",
       "url": "https://www.klook.com/ko/activity/1402-colosseum-roman-forum-palatine-hill-ticket/",
-      "pop": 85
+      "pop": 85,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Colosseum%2C%20Rome%2C%20Italy",
+      "mapsQuery": "Colosseum, Rome, Italy"
     },
     {
       "id": "shibuya-sky",
@@ -2229,7 +3874,9 @@
       },
       "priceByNote": "공식 2,700엔(15시 전)·3,400엔(15시 후)",
       "url": "https://www.klook.com/ko/activity/32310-shibuya-sky-observatory-ticket/",
-      "pop": 87
+      "pop": 87,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=SHIBUYA%20SKY%2C%20Tokyo%2C%20Japan",
+      "mapsQuery": "SHIBUYA SKY, Tokyo, Japan"
     },
     {
       "id": "dormy-nagoya-sakae",
@@ -2258,7 +3905,36 @@
       "priceBy": {},
       "priceByNote": "",
       "url": "https://www.agoda.com/ko-kr/dormy-inn-premium-nagoya-sakae-natural-hot-spring/hotel/nagoya-jp.html",
-      "pop": 87
+      "pop": 87,
+      "officialPhotos": [
+        {
+          "url": "https://pix8.agoda.net/hotelImages/782911/0/29b542b4507f5de81f5c5cf13570c33d.jpeg?va=1&ce=2&s=1024x768",
+          "label": "외관"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/782911/5459954/1de270dcaf55ba68fc66411816211b87.jpeg?va=1&ce=2&s=1024x768",
+          "label": "객실"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/782911/0/4149ee4c924f5b382cee1d400106fbc1.jpeg?va=1&ce=2&s=1024x768",
+          "label": "로비"
+        },
+        {
+          "url": "https://pix8.agoda.net/hotelImages/782911/0/aab0f094d0e2f8785051c59b8a9da5a0.jpeg?va=1&ce=2&s=1024x768",
+          "label": "레스토랑"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/47519065.jpg?k=7941476b50a6cdb9c087776fe65439f0ad05a1a5d9987d4fab31795f8b538ccd&o=",
+          "label": "스파"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/567227957.jpg?k=f2161a506f78fa63a23fa95b759e70f72b8f6d2d05c5937c7fa1a52d5b39f74f&o=",
+          "label": "온천"
+        }
+      ],
+      "officialPhotoSrc": "아고다 숙소 갤러리(숙소 제공 공식 사진)",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dormy%20Inn%20Premium%20Nagoya%20Sakae%20Natural%20Hot%20Spring%2C%202-20-1%20Nishiki%2C%20Naka-ku%2C%20Sakae%2C%20Nagoya%2C%20Japan%2C%20460-0003",
+      "mapsQuery": "Dormy Inn Premium Nagoya Sakae Natural Hot Spring, 2-20-1 Nishiki, Naka-ku, Sakae, Nagoya, Japan, 460-0003"
     },
     {
       "id": "louvre-ticket",
@@ -2283,7 +3959,10 @@
       "priceBy": {},
       "priceByNote": "한국어 가이드투어는 5.5만~12만원대 별도",
       "url": "https://www.klook.com/ko/activity/1356-louvre-museum-ticket/",
-      "pop": 86
+      "pop": 86,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Louvre%20Museum%2C%20Paris%2C%20France",
+      "mapsQuery": "Louvre Museum, Paris, France"
     }
-  ]
+  ],
+  "photoNote": "공식 사진은 아고다 숙소 갤러리(숙소 제공)와 마이리얼트립 상품 페이지에서 URL을 확인한 뒤, 2026-12-09에 실제로 열리는지(HTTP 200·이미지 응답) 하나씩 확인한 것입니다. 사진 저작권은 각 숙소·판매처에 있으니 블로그 게시 전 사용 조건을 확인하세요."
 }
