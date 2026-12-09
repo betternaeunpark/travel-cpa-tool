@@ -821,8 +821,8 @@ function renderToneCard(){
   let bar = '';
   if(st.endings){
     const segs=[['haeyo','#0e6b58'],['geodeunyo','#7aa88f'],['deoragoyo','#c2a25a'],['neyo','#bd8a5f'],['da','#8d8477']];
-    bar = `<div class="bar">${segs.map(([k,c])=>st.endings[k]?`<i style="width:${st.endings[k]}%;background:${c}" title="${k} ${st.endings[k]}%"></i>`:'').join('')}</div>
-      <div class="lg">${segs.map(([k])=> st.endings[k]!=null?`<span>${k} <b>${st.endings[k]}%</b></span>`:'').join('')}</div>`;
+    bar = `<div class="bar">${segs.map(([k,c])=>st.endings[k]?`<i style="width:${st.endings[k]}%;background:${c}" title="${KOEND[k]} ${st.endings[k]}%"></i>`:'').join('')}</div>
+      <div class="lg">${segs.map(([k])=> st.endings[k]!=null?`<span>${KOEND[k]} <b>${st.endings[k]}%</b></span>`:'').join('')}</div>`;
   }
   box.innerHTML = `<div class="row"><span class="nm">${esc(st.name)}</span><span class="st">${S.tonePreset==='learned'?'학습 저장됨':(S.tonePreset==='plain'?'프리셋':'프리셋')}</span></div>
     ${bar}
@@ -860,7 +860,7 @@ document.getElementById('toneSave').onclick = ()=>{
   const btn = document.querySelector('[data-toggle="useTone"]'); if(btn) btn.setAttribute('aria-pressed','true');
   document.getElementById('toneResult').innerHTML = `<div class="tonecard">
     <div class="row"><span class="nm">분석 완료 · 저장했어요</span><span class="st">${esc(prof.savedAt)}</span></div>
-    <div class="lg">제미 <b>${(prof.endings.haeyo||0)}%</b> · 거든요 <b>${prof.endings.geodeunyo||0}%</b> · 더라고요 <b>${prof.endings.deoragoyo||0}%</b> · 네요 <b>${prof.endings.neyo||0}%</b> · 다 <b>${prof.endings.da||0}%</b></div>
+    <div class="lg">해요체 <b>${(prof.endings.haeyo||0)}%</b> · 거든요 <b>${prof.endings.geodeunyo||0}%</b> · 더라고요 <b>${prof.endings.deoragoyo||0}%</b> · 네요 <b>${prof.endings.neyo||0}%</b> · ~다체 <b>${prof.endings.da||0}%</b></div>
     <div class="ex">평균 문장 ${prof.avgLen}자 · ${prof.shortLines?'짧은 줄바꿈':'문단형'} · 이모지 ${prof.emoji?('사용 '+prof.emojiList.join(' ')):'없음'}</div>
     ${prof.expressions.length?`<div class="ex">${prof.expressions.map(e=>`<span>${esc(e)}</span>`).join('')}</div>`:''}
   </div>`;
@@ -970,6 +970,7 @@ const PLAIN_TONE = {
   profileNote:'인사말 없음 · ~습니다체 · 문단형 · 장단점만 건조하게'
 };
 const ENDING_KEYS = [['해요','~해요'],['거든요','~거든요'],['더라고요','~더라고요'],['네요','~네요'],['습니다','~습니다'],['다','~다']];
+const KOEND = {haeyo:'해요체', geodeunyo:'거든요', deoragoyo:'더라고요', neyo:'네요', da:'~다체'};
 
 function cleanToneText(t){ return String(t||'').replace(/\r/g,'').replace(/\u00a0/g,' ').trim(); }
 function splitSentences(t){
