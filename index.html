@@ -101,6 +101,8 @@ input,textarea,select{font:inherit;color:inherit}
 .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 @media (prefers-color-scheme:dark){ .chip[aria-pressed="true"]{color:#0d201b} }
 .chip.mini{padding:5px 9px;font-size:11.5px}
+#regionChips{flex-wrap:wrap;overflow:visible;row-gap:5px}
+#regionChips .chip{font-size:12px;padding:6px 11px}
 .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:2px 0 8px}
 .tabs button{border:1px solid var(--line);background:var(--paper);border-radius:11px;padding:8px 4px;font-size:11.5px;font-weight:800;color:var(--muted);line-height:1.25}
 .tabs button[aria-pressed="true"]{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));color:var(--accent-2)}
