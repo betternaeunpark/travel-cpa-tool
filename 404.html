@@ -1443,6 +1443,7 @@ function compose(){
 }
 
 function gen(){
+  const wasEmpty = !S.article;
   const art = compose();
   if(!art){
     $('#outEmpty').style.display='block'; $('#outBody').style.display='none';
@@ -1452,7 +1453,7 @@ function gen(){
   S.article = art;
   S.titlePick = 0;
   renderOut();
-  goStep(3);
+  if(wasEmpty) goStep(3);
   LS.set('last_selection', S.sel.map(id=>{ const it=itemById(id); return {id, name:it.name, city:it.city, platform:it.platform, price:(bestPrice(it)||{}).v, url:it.url}; }));
 }
 $('#genBtn').onclick = gen;
