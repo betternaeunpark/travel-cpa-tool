@@ -70,7 +70,7 @@ input,textarea,select{font:inherit;color:inherit}
 .layout{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 @media (min-width:1024px){
   .layout{grid-template-columns:minmax(340px,392px) minmax(0,1fr);gap:22px;align-items:start}
-  .panes{display:grid;gap:20px;min-width:0}
+  .panes{display:grid;gap:20px;min-width:0;max-width:860px}
 }
 .pane{min-width:0;display:none}
 .pane.on{display:block}
@@ -117,8 +117,9 @@ input,textarea,select{font:inherit;color:inherit}
 .perf::before,.perf::after{content:"";position:absolute;top:-7px;width:13px;height:13px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
 .perf::before{left:-19px}
 .perf::after{right:-19px}
-.ticket .stub{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;padding:9px 12px 11px}
-.money{font-family:"JetBrains Mono",Pretendard,monospace;font-weight:700;font-size:16px;line-height:1.1;letter-spacing:-.03em}
+.ticket .stub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 8px;align-items:end;padding:9px 12px 11px}
+.ticket .stub .cmprow{grid-column:1/-1}
+.money{font-family:"JetBrains Mono",Pretendard,monospace;font-weight:700;font-size:16px;line-height:1.1;letter-spacing:-.03em;white-space:nowrap}
 .cmprow{font-size:10px;color:var(--muted);margin-top:3px;line-height:1.45}
 .cmprow b{color:var(--hot);font-weight:800}
 .money small{font-family:Pretendard,sans-serif;font-size:10.5px;font-weight:600;color:var(--faint);display:block;letter-spacing:0;margin-top:2px}
@@ -217,6 +218,8 @@ input,textarea,select{font:inherit;color:inherit}
 .sheet .foot{display:flex;gap:8px;margin-top:14px}
 
 .foot-note{font-size:10.5px;color:var(--faint);line-height:1.5;margin:14px 2px 0;text-align:center}
+.delegate{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.delegate .hint{margin-top:6px}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);border-radius:99px;padding:9px 16px;font-size:12.5px;font-weight:800;opacity:0;pointer-events:none;transition:.22s;z-index:60}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -508,7 +511,7 @@ function cardHTML(it){
   const lowest = bp && bp.where && bp.n>=2;
   const ratingTxt = it.rating==null
     ? `<span class="faint" style="color:var(--faint)">평점 미확인</span>`
-    : `<span class="r">★ ${it.rating}</span> <span>(${(it.reviews||0).toLocaleString('ko-KR')})</span>`;
+    : `<span class="r">★ ${it.rating}</span>${it.reviews? ` <span>(${it.reviews.toLocaleString('ko-KR')})</span>`:''}`;
   const scoreBars = Object.values(it.scores||{}).filter(v=>typeof v==='number').length
     ? `<div class="ratebarc">${['clean','service','value','location'].map(k=>`<i class="${typeof (it.scores||{})[k]==='number'?'on':''}" title="${k}"></i>`).join('')}</div>` : '';
   return `<article class="ticket${sel}" data-id="${it.id}">
@@ -1014,7 +1017,10 @@ function renderOut(){
     <button class="btn full" id="copyBody">본문만 복사</button>
   </div>
   <p class="hint">네이버 에디터에서 <b>Ctrl+V(붙여넣기)</b> 하면 문단이 그대로 들어갑니다. 사진은 에디터에서 <b>사진</b> 버튼으로 위 순서대로 올려 주세요.</p>
-  <a class="btn wide" style="margin-top:10px;justify-content:center;text-decoration:none" href="prompt:여행 CPA 작성기에서 고른 상품 최신 최저가·링크 확인해서 블로그 임시저장까지 해줘">루루에게 최신 최저가·임시저장 맡기기</a>`;
+  <div class="delegate">
+    <a class="btn wide ghost" style="justify-content:center;text-decoration:none" href="prompt:여행 CPA 작성기에서 고른 상품 최신 최저가·링크 확인해서 블로그 임시저장까지 해줘">루루에게 최신 최저가·임시저장 맡기기</a>
+    <p class="hint" style="text-align:center">이 버튼은 <b>피클 앱 안에서만</b> 열립니다. PC 웹에서는 위의 <b>전체 복사</b> 또는 <b>복사용 원고</b>를 쓰세요.</p>
+  </div>`;
 
   body.innerHTML = html;
 
