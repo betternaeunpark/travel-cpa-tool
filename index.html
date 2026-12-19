@@ -267,6 +267,74 @@ input,textarea,select{font:inherit;color:inherit}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);border-radius:99px;padding:9px 16px;font-size:12.5px;font-weight:800;opacity:0;pointer-events:none;transition:.22s;z-index:60}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ── detail card ── */
+.dwrap{display:grid;gap:10px}
+.dcard{border:1px solid var(--line);border-radius:13px;background:var(--paper);overflow:hidden}
+.dhead{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:11px 12px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,color-mix(in srgb,var(--accent-soft) 55%,var(--paper)),var(--paper))}
+.dname{font-family:Jua,sans-serif;font-size:15px;line-height:1.3;word-break:keep-all;overflow-wrap:anywhere;display:flex;gap:6px;align-items:flex-start}
+.dname .slot{font-family:Jua,sans-serif;font-size:11px;color:#fff;background:var(--accent);border-radius:6px;padding:1px 6px;flex:0 0 auto;margin-top:2px}
+@media (prefers-color-scheme:dark){ .dname .slot{color:#0d201b} }
+.dlocal{font-size:11px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}
+.dtags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.dtag{font-size:10px;font-weight:800;border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:2px 7px;color:var(--muted)}
+.dtag.on{color:var(--accent-2);border-color:color-mix(in srgb,var(--accent) 42%,transparent);background:var(--accent-soft)}
+.dtag.gold{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--gold) 10%,var(--paper))}
+.dscorebox{flex:0 0 auto;text-align:right;min-width:88px}
+.dscorebox .dbig{font-family:"JetBrains Mono",Pretendard,monospace;font-size:24px;font-weight:800;color:var(--accent-2);line-height:1}
+.dscorebox .dbig small{font-size:10px;color:var(--faint);font-weight:700;margin-left:1px}
+.dscorebox .dsub{font-size:10.5px;color:var(--muted);font-weight:700;margin-top:2px}
+.dscorebox .dnote{font-size:9.5px;color:var(--faint);margin-top:1px;line-height:1.35}
+.dgrid{display:grid;gap:0}
+@media (min-width:620px){ .dgrid{grid-template-columns:1fr 1fr} }
+.dsec{padding:10px 12px;border-bottom:1px solid var(--line2);min-width:0}
+@media (min-width:620px){ .dsec:nth-child(odd){border-right:1px solid var(--line2)} }
+.dsec h4{margin:0 0 6px;font-family:Jua,sans-serif;font-weight:400;font-size:12.5px;color:var(--accent-2);display:flex;align-items:center;justify-content:space-between;gap:6px}
+.dsec h4 .dmini{font-family:Pretendard,sans-serif;font-size:9.5px;color:var(--faint);font-weight:700}
+.dline{display:grid;grid-template-columns:66px minmax(0,1fr);gap:6px;font-size:11.5px;line-height:1.5;margin:0 0 4px}
+.dline b{color:var(--muted);font-weight:800;font-size:10.5px}
+.dline span{word-break:keep-all;overflow-wrap:anywhere}
+.dtext{font-size:11.5px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;color:var(--ink)}
+.dfaint{font-size:10px;color:var(--faint);line-height:1.45;margin-top:4px}
+.dchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.dchip{font-size:10px;font-weight:800;border:1px solid var(--line);border-radius:7px;padding:2px 6px;background:var(--sunken);color:var(--ink)}
+.dchip.photo{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 30%,transparent);color:var(--accent-2)}
+.dchip.pending{opacity:.62;border-style:dashed;font-weight:700}
+.dchip.ok{border-color:color-mix(in srgb,var(--accent) 45%,transparent);background:var(--accent-soft);color:var(--accent-2)}
+.dscore{margin:0 0 5px}
+.dscore .top{display:flex;justify-content:space-between;font-size:10.5px;font-weight:700;color:var(--muted);margin-bottom:2px}
+.dscore .top b{font-family:"JetBrains Mono",Pretendard,monospace;color:var(--ink);font-size:11px}
+.dsbar{height:5px;border-radius:99px;background:var(--sunken);border:1px solid var(--line2);overflow:hidden}
+.dsbar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.dsbar i.na{background:var(--line)}
+.dprice{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin-bottom:4px}
+.dprice b{font-family:"JetBrains Mono",Pretendard,monospace;font-size:17px;color:var(--ink);letter-spacing:-.03em}
+.dprice span{font-size:10px;color:var(--muted)}
+.dpb{width:100%;border-collapse:collapse;font-size:10.5px;margin:3px 0 2px}
+.dpb th,.dpb td{border:1px solid var(--line2);padding:3px 6px;text-align:left}
+.dpb th{background:var(--sunken);font-size:10px;color:var(--muted);font-weight:800}
+.dpb td:last-child{text-align:right;font-family:"JetBrains Mono",Pretendard,monospace;font-weight:700}
+.dpb tr.best td{color:var(--hot);font-weight:800}
+.dpb em{font-style:normal;font-size:8.5px;border:1px solid currentColor;border-radius:99px;padding:0 4px;margin-left:3px}
+.dweakbox{border:1px solid color-mix(in srgb,var(--hot) 28%,var(--line));background:var(--hot-soft);border-radius:9px;padding:7px 8px;font-size:11px;line-height:1.5;color:var(--hot);font-weight:700;word-break:keep-all;overflow-wrap:anywhere}
+.dweakbox.muted{background:var(--sunken);border-style:dashed;color:var(--faint);font-weight:600}
+.dgaps{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:8px 12px;background:var(--sunken);font-size:10px;color:var(--muted)}
+.dgaps b{font-size:10px;color:var(--ink);margin-right:2px}
+.dgaps .dgap{border:1px dashed var(--line);border-radius:6px;padding:1px 6px;background:var(--paper)}
+.dgaps .dgap.ok{border-color:color-mix(in srgb,var(--accent) 45%,transparent);color:var(--accent-2);border-style:solid;background:var(--accent-soft);font-weight:800}
+.dgaps .dgap-note{flex-basis:100%;font-size:9.5px;color:var(--faint);margin-top:1px}
+
+/* ── template picker + variant ── */
+.tplgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+@media (max-width:430px){ .tplgrid{grid-template-columns:1fr} }
+.tplopt{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:8px 10px;text-align:left;font-size:12px;font-weight:800;color:var(--ink);line-height:1.3}
+.tplopt small{display:block;font-size:10px;font-weight:600;color:var(--muted);margin-top:2px}
+.tplopt[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-2)}
+.tplopt[aria-pressed="true"] small{color:var(--accent-2);opacity:.85}
+.shufflerow{display:flex;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}
+.shufflerow .hint{margin:0}
+.outmeta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 10px;padding:8px 10px;border:1px dashed var(--line);border-radius:10px;background:var(--sunken);font-size:11px;color:var(--muted);font-weight:700}
+.outmeta b{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -319,11 +387,33 @@ input,textarea,select{font:inherit;color:inherit}
           <p class="hint" id="selHint">숙소는 1개, 투어는 A·B 2개를 고르면 비교 글이 만들어집니다.</p>
         </div>
 
+        <div class="card panel" id="detailPanel">
+          <div class="ph"><h2>상세 정보 카드 <span class="step-no">글감 팩트</span></h2></div>
+          <div class="dwrap" id="detailCard"></div>
+          <p class="hint">이 카드의 사실이 원고 본문에 그대로 들어갑니다. 비어 있는 항목은 매일 새벽 3시 자동 보강 대상이에요.</p>
+        </div>
+
         <div class="card panel">
           <div class="ph"><h2>글 설정</h2><span class="step-no" id="modeLabel">숙소 글</span></div>
 
           <div class="group">
-            <div class="glabel"><span class="num">01</span>글 톤</div>
+            <div class="glabel"><span class="num">01</span>📐 템플릿 스타일</div>
+            <div class="tplgrid" id="tplOpts">
+              <button class="tplopt" data-tpl="review" aria-pressed="true">① 솔직 후기·체크포인트형<small>경험담처럼 훑고 체크포인트 중심</small></button>
+              <button class="tplopt" data-tpl="spec" aria-pressed="false">② 핵심 비교표·스펙 정리형<small>표로 먼저, 사실 밀도 높게</small></button>
+              <button class="tplopt" data-tpl="family" aria-pressed="false">③ 가족·아이 동반 맞춤형<small>아이와 갈 때 볼 것 중심</small></button>
+              <button class="tplopt" data-tpl="budget" aria-pressed="false">④ 가성비·예약 꿀팁 집중형<small>최저가·추가 비용·예약 타이밍</small></button>
+              <button class="tplopt" data-tpl="qa" aria-pressed="false">⑤ Q&amp;A 고민 해결형<small>예상 질문에 답하는 형식</small></button>
+              <button class="tplopt" data-tpl="summary" aria-pressed="false">⑥ 1분 요약·일정 동선형<small>핵심 요약 + 예시 동선</small></button>
+            </div>
+            <div class="shufflerow">
+              <button class="btn solid sm" id="shuffleBtn" type="button">🎲 문구 새로 뽑기</button>
+              <span class="hint" id="variantNote">같은 템플릿도 도입부·소제목·마무리 문구가 매번 달라져요.</span>
+            </div>
+          </div>
+
+          <div class="group">
+            <div class="glabel"><span class="num">02</span>글 톤</div>
             <div class="opts" id="toneOpts">
               <button class="opt" data-tone="review" aria-pressed="true">후기형<small>내가 다녀온 경험으로</small></button>
               <button class="opt" data-tone="info" aria-pressed="false">정보형<small>안 가봤지만 알려주는 톤</small></button>
@@ -331,7 +421,7 @@ input,textarea,select{font:inherit;color:inherit}
           </div>
 
           <div class="group">
-            <div class="glabel"><span class="num">02</span>🗣️ 내 말투</div>
+            <div class="glabel"><span class="num">03</span>🗣️ 내 말투</div>
             <div class="sw" style="margin-bottom:7px">
               <div><div class="t">내 말투 적용</div><div class="d">고른 말투를 원고 문장·인사말에 반영합니다</div></div>
               <button class="toggle" data-toggle="useTone" aria-pressed="true" aria-label="내 말투 적용"></button>
@@ -349,13 +439,13 @@ input,textarea,select{font:inherit;color:inherit}
           </div>
 
           <div class="group">
-            <div class="glabel"><span class="num">03</span>📸 공식 사진 <span id="offCount" style="font-weight:700;color:var(--muted)">(0장)</span></div>
+            <div class="glabel"><span class="num">04</span>📸 공식 사진 <span id="offCount" style="font-weight:700;color:var(--muted)">(0장)</span></div>
             <div class="offgal" id="offGallery"></div>
             <p class="hint" id="offHint">사진을 누르면 본문에 넣을 수 있습니다. 넣은 사진은 원고에 <b>[공식사진1: 외관]</b> 처럼 자리가 잡힙니다.</p>
           </div>
 
           <div class="group">
-            <div class="glabel"><span class="num">04</span>가격 위치</div>
+            <div class="glabel"><span class="num">05</span>가격 위치</div>
             <div class="opts" id="pricePosOpts">
               <button class="opt" data-pos="flow" aria-pressed="true">글 흐름대로</button>
               <button class="opt" data-pos="intro" aria-pressed="false">서론</button>
@@ -366,7 +456,7 @@ input,textarea,select{font:inherit;color:inherit}
           </div>
 
           <div class="group">
-            <div class="glabel"><span class="num">05</span>링크 개수</div>
+            <div class="glabel"><span class="num">06</span>링크 개수</div>
             <div class="opts" id="linkOpts">
               <button class="opt" data-links="auto" aria-pressed="true">글 종류대로</button>
               <button class="opt" data-links="2" aria-pressed="false">2개</button>
@@ -381,7 +471,7 @@ input,textarea,select{font:inherit;color:inherit}
           </div>
 
           <div class="group">
-            <div class="glabel"><span class="num">06</span>문구·서식</div>
+            <div class="glabel"><span class="num">07</span>문구·서식</div>
             <div class="sw" style="margin-bottom:7px">
               <div><div class="t">대가성 문구 자동 포함</div><div class="d">수수료 안내 문장을 글 끝에 넣습니다</div></div>
               <button class="toggle" data-toggle="fee" aria-pressed="true" aria-label="대가성 문구"></button>
@@ -405,7 +495,7 @@ input,textarea,select{font:inherit;color:inherit}
           </div>
 
           <div class="group" style="margin-bottom:0">
-            <div class="glabel"><span class="num">07</span>내 사진 첨부 (폰·PC 모두)</div>
+            <div class="glabel"><span class="num">08</span>내 사진 첨부 (폰·PC 모두)</div>
             <div class="drop" id="drop">
               <div class="big">사진을 고르거나 여기로 끌어다 놓으세요</div>
               <div class="small">여러 장 한 번에 · JPG·PNG·HEIC · 순서는 아래에서 바꿀 수 있어요</div>
@@ -425,7 +515,7 @@ input,textarea,select{font:inherit;color:inherit}
 
       <section class="pane" id="pane3">
         <div class="card panel" id="outPanel">
-          <div class="ph"><h2>완성 원고 <span class="step-no">STEP 3</span></h2><button class="btn sm ghost" id="regen">↻ 다시 생성</button></div>
+          <div class="ph"><h2>완성 원고 <span class="step-no">STEP 3</span></h2><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><button class="btn sm" id="outShuffleBtn" type="button">🎲 문구 새로 뽑기</button><button class="btn sm ghost" id="regen">↻ 다시 생성</button></div></div>
           <div id="outEmpty" class="empty">왼쪽에서 글감을 고르고 <b>원고 생성</b>을 누르면 여기에 원고가 나옵니다.</div>
           <div id="outBody" style="display:none"></div>
         </div>
@@ -531,6 +621,8 @@ const S = {
   q: '',
   sel: LS.get('sel', []),
   tone: LS.get('tone','review'),
+  tpl: LS.get('tpl','review'),
+  seed: Number(LS.get('seed',0))||0,
   pos: LS.get('pos','flow'),
   links: LS.get('links','auto'),
   linkText: LS.get('linkText',''),
@@ -768,6 +860,198 @@ function renderSel(){
       ? 'A·B 두 투어로 <b>비교 글</b>을 만듭니다. 제목은 두 상품 + 비교 항목으로 나옵니다.'
       : (S.sel.length>=1 ? '두 번째 글감을 고르면 A/B 비교 글도 만들 수 있어요.' : '숙소는 1개, 투어는 A·B 2개를 고르면 비교 글이 만들어집니다.'));
   renderOfficialPhotos();
+  renderDetailCard();
+}
+
+/* ───────── 상세 정보 카드 ─────────
+   data.json의 모든 상세 필드를 100% 끌어와 글감별로 촘촘히 보여 줍니다.
+   `detail` 객체(체크인·조식·수영장·아이 동반·주변·팁 등)는 새벽 3시 보강 스케줄이
+   채워 넣으면 이 카드와 원고에 자동으로 나타납니다. */
+const SCORE_KEYS = [['clean','청결도'],['service','서비스'],['value','가성비'],['location','위치']];
+const DETAIL_SCHEMA = {
+  stay: [['checkIn','체크인'],['checkOut','체크아웃'],['transport','오시는 길·교통'],['breakfast','조식'],['pool','수영장·온천'],['kids','아이 동반'],['nearby','주변 볼거리'],['tips','이용 팁']],
+  tour: [['transport','집결·이동'],['kids','아이 동반'],['nearby','주변 볼거리'],['tips','이용 팁']],
+  gear: [['tips','구매 팁']]
+};
+const FACIL_RULES = [
+  ['조식', /조식|아침 식사|뷔페/],
+  ['온천·대욕장', /온천|대욕장|노천탕/],
+  ['수영장', /수영장|인피니티 풀|야외 풀|실내 풀|풀사이드/],
+  ['사우나·스파', /사우나|스파/],
+  ['피트니스', /피트니스|헬스장|체육관/],
+  ['키즈·놀이', /키즈|어린이 놀이|놀이방|놀이터|워터파크/],
+  ['주차', /주차/],
+  ['공항버스·셔틀', /셔틀|공항버스|리무진|픽업/],
+  ['Wi-Fi', /와이파이|Wi-Fi|무선 인터넷/i],
+  ['세탁', /세탁|빨래/],
+  ['식당·라운지', /레스토랑|라운지|바·|바 |뷔페/],
+  ['금연', /금연/],
+  ['반려동물', /반려동물|애완/]
+];
+function itemMode(it){ return it.region==='global' ? 'gear' : (it.type==='stay' ? 'stay' : 'tour'); }
+function scoresOf(it){
+  const s = it.scores || {};
+  return SCORE_KEYS.filter(([k])=>typeof s[k]==='number').map(([k,label])=>({k,label,v:s[k]}));
+}
+function priceByList(it){
+  return Object.entries(it.priceBy||{}).filter(([,v])=>v!=null && isFinite(Number(v)) && Number(v)>0)
+    .map(([p,v])=>({p, v:Number(v)})).sort((a,b)=>a.v-b.v);
+}
+function facilityTags(text){
+  const t = String(text||'');
+  return FACIL_RULES.filter(([,re])=>re.test(t)).map(([label])=>label);
+}
+function detailRows(it){
+  const d = it.detail || {};
+  return DETAIL_SCHEMA[itemMode(it)].map(([k,label])=>({k,label,v:String(d[k]||'').trim()}));
+}
+function detailGaps(it){
+  const out = [];
+  const mode = itemMode(it);
+  const sc = scoresOf(it);
+  const pb = priceByList(it);
+  const photos = it.officialPhotos || [];
+  if(mode === 'stay'){
+    if(sc.length < 4) out.push('세부 평점 4항목');
+    if(!clean(it.weak)) out.push('주의할 단점');
+    if(it.price == null) out.push('가격');
+    if(!pb.length) out.push('플랫폼 가격 비교');
+    if(!it.priceCheckedAt) out.push('가격 확인일');
+    if(photos.length < 5) out.push('공식 사진 5장');
+  } else if(mode === 'tour'){
+    if(!clean(it.weak)) out.push('주의할 단점');
+    if(it.price == null) out.push('가격');
+    if(!pb.length) out.push('플랫폼 가격 비교');
+    if(!it.priceCheckedAt) out.push('가격 확인일');
+    if(photos.length < 5) out.push('공식 사진 5장');
+    if(rating10(it) == null) out.push('평점');
+    if((it.kind === 'tour' || it.kind === 'package' || !it.kind) && !clean(it.duration)) out.push('소요 시간');
+    if((it.kind === 'tour' || it.kind === 'package') && !clean(it.includes)) out.push('포함 내역');
+  } else {
+    if(!clean(it.weak)) out.push('주의할 단점');
+    if(photos.length < 5) out.push('공식 사진 5장');
+  }
+  detailRows(it).forEach(r=>{ if(!r.v) out.push(r.label); });
+  return out;
+}
+function detailCardHTML(it, slot){
+  const mode = itemMode(it);
+  const rv = rating10(it), rnote = ratingNote(it);
+  const smap = it.scores || {};
+  const pb = priceByList(it);
+  const bp = bestPrice(it);
+  const tags = facilityTags((it.room||'')+' '+(it.facil||''));
+  const photos = it.officialPhotos || [];
+  const labels = [...new Set(photos.map(p=>p.label).filter(Boolean))];
+  const drows = detailRows(it);
+  const fillN = drows.filter(r=>r.v).length;
+  const gaps = detailGaps(it);
+  const head = `<div class="dhead">
+    <div style="min-width:0">
+      <div class="dname"><span class="slot">${slot}</span>${esc(it.name)}</div>
+      ${it.nameLocal?`<div class="dlocal">현지명 · ${esc(it.nameLocal)}</div>`:''}
+      <div class="dtags">
+        <span class="dtag on">${esc(it.platform)}</span>
+        <span class="dtag">${kindLabel(it)}</span>
+        <span class="dtag">${esc(REGION_NAME[it.region]||'')} · ${esc(it.city)}</span>
+        ${it.grade?`<span class="dtag gold">${esc(it.grade)}</span>`:''}
+        <span class="dtag">${it.priceCheckedAt?('가격 '+esc(it.priceCheckedAt)+' 확인'):'가격 확인일 없음'}</span>
+      </div>
+    </div>
+    <div class="dscorebox">
+      ${rv==null?`<div class="dbig">–</div><div class="dsub">평점 미확인</div>`:`<div class="dbig">${rv % 1 === 0 ? rv.toFixed(1) : rv}<small>/10</small></div><div class="dsub">리뷰 ${it.reviews?Number(it.reviews).toLocaleString('ko-KR')+'건':'수 미확인'}</div>`}
+      ${rnote?`<div class="dnote">${esc(rnote)}</div>`:''}
+    </div>
+  </div>`;
+  const secScores = mode === 'stay'
+    ? `<section class="dsec">
+        <h4>세부 평점 4항목</h4>
+        ${SCORE_KEYS.map(([k,label])=>{
+          const v = smap[k], ok = typeof v === 'number';
+          return `<div class="dscore"><div class="top"><span>${label}</span><b>${ok?v+'점':'미확인'}</b></div>
+            <div class="dsbar"><i class="${ok?'':'na'}" style="width:${ok?Math.max(0,Math.min(100,Math.round(v*10))):0}%"></i></div></div>`;
+        }).join('')}
+        ${it.ratingSrc?`<div class="dfaint">평점 출처: ${esc(it.ratingSrc)}</div>`:''}
+      </section>`
+    : `<section class="dsec">
+        <h4>평점·리뷰</h4>
+        <div class="dline"><b>평점</b><span>${rv==null?'미확인':rv+' / 10'+(rnote?' ('+esc(rnote)+')':'')}</span></div>
+        <div class="dline"><b>리뷰 수</b><span>${it.reviews?Number(it.reviews).toLocaleString('ko-KR')+'건':'미확인'}</span></div>
+        ${it.ratingSrc?`<div class="dline"><b>출처</b><span>${esc(it.ratingSrc)}</span></div>`:''}
+        <div class="dfaint">${rv==null?'평점 정보 없음 — 보강 대기':'리뷰 점수는 판매처 표기를 10점 만점으로 맞췄어요.'}</div>
+      </section>`;
+  const secLoc = mode === 'gear'
+    ? `<section class="dsec">
+        <h4>판매처·배송</h4>
+        <div class="dtext">${esc(clean(it.loc)||'배송 정보 없음')}</div>
+        <div class="dline" style="margin-top:5px"><b>판매처</b><span>${esc(it.platform||'')}${it.locShort?' · '+esc(it.locShort):''}</span></div>
+      </section>`
+    : `<section class="dsec">
+        <h4>위치·역 도보 거리</h4>
+        <div class="dline"><b>한눈에</b><span>${esc(clean(it.locShort)||'미확인')}</span></div>
+        <div class="dline"><b>상세</b><span>${esc(clean(it.loc)||'미확인')}</span></div>
+        ${it.mapsQuery?`<div class="dline"><b>검색어</b><span>${esc(it.mapsQuery)}</span></div>`:''}
+        <div class="dchips">${it.googleMapsUrl?`<a class="mapbtn" href="${esc(it.googleMapsUrl)}" target="_blank" rel="noopener">📍 구글 지도 열기</a>`:`<span class="mapbtn" style="opacity:.5;cursor:default">📍 위치 없음</span>`}</div>
+      </section>`;
+  const secRoom = mode === 'stay'
+    ? `<section class="dsec">
+        <h4>객실 면적·타입</h4>
+        <div class="dtext">${esc(clean(it.room)||'객실 정보 없음 — 보강 대기')}</div>
+        ${clean(it.room)?`<div class="dchips">${clean(it.room).split(/[·,/]/).map(x=>x.trim()).filter(x=>x.length>=2).slice(0,6).map(x=>`<span class="dchip">${esc(x)}</span>`).join('')}</div>`:''}
+      </section>`
+    : (mode === 'tour'
+      ? `<section class="dsec">
+          <h4>소요 시간·포함 내역</h4>
+          <div class="dline"><b>소요 시간</b><span>${esc(clean(it.duration)||'미확인 — 보강 대기')}</span></div>
+          <div class="dline"><b>포함 내역</b><span>${esc(clean(it.includes)||'미확인 — 보강 대기')}</span></div>
+        </section>`
+      : '');
+  const secFacil = `<section class="dsec">
+      <h4>${mode==='stay'?'부대시설·조식·온천/수영장':(mode==='gear'?'구성·특징':'시설·특징')}</h4>
+      <div class="dtext">${esc(clean(it.facil)||'시설 정보 없음 — 보강 대기')}</div>
+      ${tags.length?`<div class="dchips">${tags.map(t=>`<span class="dchip">${esc(t)}</span>`).join('')}</div>`:''}
+    </section>`;
+  const secPrice = `<section class="dsec">
+      <h4>가격 비교 <span class="dmini">${pb.length?pb.length+'곳 확인':''}</span></h4>
+      <div class="dprice"><b>${bp?money(bp.v):'가격 확인 필요'}</b><span>${esc(clean(it.priceNote)||'')}</span></div>
+      ${it.priceFrom!=null?`<div class="dline"><b>최저가 기록</b><span>${money(it.priceFrom)}</span></div>`:''}
+      ${pb.length
+        ? `<table class="dpb"><thead><tr><th>플랫폼</th><th>확인가</th></tr></thead><tbody>${pb.map((x,i)=>`<tr class="${i===0&&pb.length>=2?'best':''}"><td>${esc(x.p)}${i===0&&pb.length>=2?' <em>최저</em>':''}</td><td>${money(x.v)}</td></tr>`).join('')}</tbody></table>${it.priceByNote?`<div class="dfaint">${esc(it.priceByNote)}</div>`:''}`
+        : `<div class="dfaint">플랫폼별 가격 비교 정보 없음 — 보강 대기</div>`}
+      ${it.priceCheckedAt?`<div class="dfaint">가격 확인일 ${esc(it.priceCheckedAt)}${it.price==null?' · 현재 가격 확인 필요':''}</div>`:''}
+    </section>`;
+  const secWeak = `<section class="dsec">
+      <h4>주의할 단점</h4>
+      ${clean(it.weak)?`<div class="dweakbox">${esc(clean(it.weak))}</div>`:`<div class="dweakbox muted">단점 정보가 아직 없어요 — 보강 대기</div>`}
+    </section>`;
+  const secPhoto = `<section class="dsec">
+      <h4>공식 사진 ${photos.length}장</h4>
+      ${photos.length?`<div class="dchips">${labels.map(l=>`<span class="dchip photo">${esc(l)}</span>`).join('')}</div>`:`<div class="dfaint">공식 사진 없음 — 5장 보강 대기</div>`}
+      ${photos.length && photos.length<5?`<div class="dfaint">5장까지 ${5-photos.length}장 더 필요</div>`:''}
+      ${it.officialPhotoSrc?`<div class="dfaint">출처: ${esc(it.officialPhotoSrc)}</div>`:''}
+    </section>`;
+  const secDetail = `<section class="dsec">
+      <h4>추가 상세 정보 <span class="dmini">${fillN}/${drows.length} 채움</span></h4>
+      ${drows.map(r=> r.v
+        ? `<div class="dline"><b>${esc(r.label)}</b><span>${esc(r.v)}</span></div>`
+        : `<span class="dchip pending">${esc(r.label)} · 보강 대기</span> `).join('')}
+      ${it.detail && it.detail.updatedAt ? `<div class="dfaint">확인일 ${esc(it.detail.updatedAt)}${it.detail.source?' · '+esc(it.detail.source):''}</div>` : ''}
+    </section>`;
+  const secGaps = `<div class="dgaps"><b>보강 필요 ${gaps.length}개</b>${gaps.length?gaps.map(g=>`<span class="dgap">${esc(g)}</span>`).join(''):'<span class="dgap ok">상세 정보 모두 채워짐</span>'}<span class="dgap-note">비어 있는 항목은 매일 새벽 3시 자동 보강 대상이에요.</span></div>`;
+  const order = [secScores, secLoc];
+  if(secRoom) order.push(secRoom);
+  order.push(secFacil, secPrice, secWeak, secPhoto, secDetail);
+  return `<article class="dcard">${head}<div class="dgrid">${order.join('')}</div>${secGaps}</article>`;
+}
+function renderDetailCard(){
+  const box = document.getElementById('detailCard');
+  if(!box) return;
+  const picked = S.sel.map(itemById).filter(Boolean);
+  if(!picked.length){
+    box.innerHTML = `<div class="empty">글감을 고르면 세부 평점·객실·시설·가격 비교·주의할 단점·공식 사진 라벨까지 이 카드에 촘촘히 정리돼요.</div>`;
+    return;
+  }
+  box.innerHTML = picked.map((it,ix)=>detailCardHTML(it, ix===0?'A':'B')).join('');
 }
 $('#list').addEventListener('click', e=>{
   const w = e.target.closest('[data-write]');
@@ -869,6 +1153,8 @@ function bindOpts(sel, key, attr, cast){
   });
   $$(sel+' button').forEach(x=>x.setAttribute('aria-pressed', String(String(x.getAttribute(attr))===String(S[key]))));
 }
+bindOpts('#tplOpts','tpl','data-tpl');
+document.getElementById('tplOpts').addEventListener('click', ()=>{ updateVariantNote(); });
 bindOpts('#toneOpts','tone','data-tone');
 bindOpts('#tonePresetOpts','tonePreset','data-preset');
 document.getElementById('tonePresetOpts').addEventListener('click', ()=>renderToneCard());
@@ -1235,15 +1521,48 @@ const P = {
   ro: w => J(w,'으로','로')
 };
 
-function scorePairs(it){
-  const map = {clean:'청결도', service:'서비스', value:'가격 대비 만족도', location:'위치'};
-  const arr = Object.entries(it.scores||{}).filter(([k,v])=>typeof v==='number' && map[k]).map(([k,v])=>({k,label:map[k],v}));
-  if(arr.length<2) return null;
-  const top = arr.reduce((a,b)=>b.v>a.v?b:a);
-  const low = arr.reduce((a,b)=>b.v<a.v?b:a);
-  if(top.k===low.k) return null;
-  return {top, low};
+const TPL_KEYS = ['review','spec','family','budget','qa','summary'];
+const TPL_NAME = {
+  review:'① 솔직 후기·체크포인트형', spec:'② 핵심 비교표·스펙 정리형', family:'③ 가족·아이 동반 맞춤형',
+  budget:'④ 가성비·예약 꿀팁 집중형', qa:'⑤ Q&A 고민 해결형', summary:'⑥ 1분 요약·일정 동선형'
+};
+function tplKey(){ return TPL_KEYS.includes(S.tpl) ? S.tpl : 'review'; }
+
+/* ── 변주 엔진: (템플릿·상품·시드·문단) 조합마다 다른 문구를 고릅니다 ──
+   같은 템플릿이라도 도입부·소제목·연결 문구·장단점 서술·마무리가 매번 달라지고,
+   [문구 새로 뽑기]를 누르면 S.seed가 바뀌어 문구 조합 전체가 새로 뽑힙니다. */
+function hashStr(s){
+  const str = String(s); let h = 2166136261 >>> 0;
+  for(let i=0;i<str.length;i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
 }
+function makeRng(seed){
+  let a = (seed >>> 0) || 1;
+  return function(){
+    a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function pv(key, arr){
+  if(!arr || !arr.length) return '';
+  const sig = tplKey()+'|'+(S.sel||[]).join('+')+'|'+(Number(S.seed)||0)+'|'+key;
+  const r = makeRng(hashStr(sig))();
+  return arr[Math.floor(r*arr.length)];
+}
+function pvN(key, arr, n){
+  const out = arr.slice();
+  const rng = makeRng(hashStr(tplKey()+'|'+(S.sel||[]).join('+')+'|'+(Number(S.seed)||0)+'|'+key));
+  for(let i=out.length-1;i>0;i--){ const j = Math.floor(rng()*(i+1)); const t=out[i]; out[i]=out[j]; out[j]=t; }
+  return out.slice(0, Math.min(n, out.length));
+}
+function pickp(key, pool, F){
+  const p = pv(key, pool);
+  return typeof p === 'function' ? p(F) : String(p == null ? '' : p);
+}
+function clean(s){ return String(s||'').trim().replace(/[.。]\s*$/,''); }
+function em(txt, e){ return S.noemoji ? txt : (e? e+' '+txt : txt); }
 function linkLines(n, label){
   const urls = (S.linkText||'').split('\n').map(s=>s.trim()).filter(Boolean);
   const out = [];
@@ -1253,88 +1572,1697 @@ function linkLines(n, label){
   }
   return out;
 }
-function em(txt, e){ return S.noemoji ? txt : (e? e+' '+txt : txt); }
-function clean(s){ return String(s||'').trim().replace(/[.。]\s*$/,''); }
-
-function buildStay(it){
-  const p = scorePairs(it);
-  const reviewTone = S.tone==='review';
-  const bp = bestPrice(it);
-  const price = money(bp? bp.v : it.price);
-  const note = clean(it.priceNote);
-  const weakShort = clean((it.weak||'').split(/[,，]/)[0]) || '객실 크기';
-  const locAll = (it.locShort||'')+' '+(it.loc||'');
-  const hasWalk = /도보|걸어|분 거리|도보 \d/.test(locAll);
-  const hasStation = hasWalk || /역/.test(locAll);
-  const howFar = hasWalk ? '역에서 걸어서 몇 분이냐' : (/공항|리무진|공항버스/.test(locAll) ? '공항에서 얼마나 걸리냐' : '주요 지점까지 얼마나 걸리냐');
-  const titles = [
-    `${it.name} 후기 | ${it.locShort||it.city}, ${it.city} 여행 동선이 편했어요`,
-    `${it.name} 가격·위치 정리 | ${it.city} 숙소로 괜찮을까`,
-    `${it.name} 솔직 후기 — ${p? p.top.label+' 좋고 '+p.low.label+' 아쉬움' : '위치와 가격만 정리'}`
-  ];
-  const blocks = [];
-
-  // 서론
-  blocks.push({h:null, ps:[
-    reviewTone
-      ? `${it.city} 여행에서 숙소 고민이 제일 오래 걸리더라고요. 이번에는 ${it.locShort||it.loc} 쪽으로 잡아 봤는데, 결론부터 말하면 ${it.name} 쪽이 만족스러웠습니다.`
-      : `${it.city} 숙소를 알아보고 있다면 ${it.name}${P.eul(it.name)} 한 번 비교해 보세요. 직접 묵지 않아도 예약 전에 확인해야 할 위치·객실·조식·가격은 공개된 정보로 정리했습니다.`,
-    reviewTone
-      ? `숙소를 고를 때 결국 남는 기준은 위치와 조식이었어요. ${howFar}와 조식이 어디서 나오느냐, 이 두 가지만 짚어도 절반은 결정됩니다.`
-      : `처음 보는 숙소라면 사진보다 위치 설명을 먼저 보세요. 같은 "가깝다"도 출구와 동선에 따라 하루 일정이 달라집니다.`
-  ]});
-
-  // 위치
-  blocks.push({h:`위치 | ${it.locShort||''}`, ps:[
-    em(`${clean(it.loc)}.`, '📍'),
-    reviewTone
-      ? (hasWalk
-        ? `짐을 끌고 처음 찾아갈 때 이 거리가 생각보다 중요합니다. 역에서 나와 몇 분인지 알아 두면 도착 첫날 동선이 확실히 편해져요.`
-        : `이동 동선을 미리 그려 두면 도착 첫날이 편합니다. 공항이나 터미널에서 오는 방법과 주변에 무엇이 있는지 같이 봐 두세요.`)
-      : `예약 전에 지도 앱으로 ${hasStation? '역 출구에서 숙소까지' : '공항·터미널에서 숙소까지'} 한 번 찍어 보세요. 비슷한 거리라도 계단과 신호등에 따라 체감이 달라집니다.`,
-    `${it.city} 일정에서 이 위치의 장점은 하루를 짜기 쉽다는 거예요. 아침에 나서서 저녁에 돌아오는 동선이 짧고, 중간에 짐을 두고 쉬러 들어오기도 좋습니다.`
-  ]});
-
-  // 객실
-  blocks.push({h:'객실', ps:[
-    em(`${clean(it.room)}.`, '🛏'),
-    `요금에 따라 방 크기와 침대 구성이 달라지니, 예약 화면에서 객실 이름과 평수를 꼭 확인하세요. 같은 숙소에서도 등급 차이가 큽니다.`,
-    it.weak? `참고로 ${clean(it.weak)}. 이 부분은 미리 알고 가면 실망이 적어요.` : ''
-  ]});
-
-  // 조식·부대시설
-  blocks.push({h:'조식과 부대시설', ps:[
-    em(`${clean(it.facil)}.`, '🍳'),
-    `운영 시간과 요금은 시즌마다 바뀌니 체크인할 때 프런트에 한 번 더 물어보는 게 확실합니다. 특히 수영장·라운지는 휴장일이 있어요.`
-  ]});
-
-  // 가격
-  const hasPrice = (bp && bp.v != null) || it.price != null;
-  blocks.push({h:'가격', ps:[
-    hasPrice ? `1박 ${price} 정도입니다.${note? ' '+note+'.' : ''}` : `정확한 1박 요금은 날짜마다 달라서, 링크에서 날짜를 넣어 확인하는 게 가장 빠릅니다.${note? ' '+note+'.' : ''}`,
-    bp && bp.where && bp.n>=2
-      ? `같은 날짜로 ${bp.n}곳을 비교했을 때 ${bp.where}${P.i(bp.where)} 가장 낮았습니다. 플랫폼마다 프로모션이 달라서 결제 직전에 한 번 더 보는 게 좋아요.`
-      : `같은 방도 날짜에 따라 가격이 크게 달라집니다. 아래 링크에서 원하는 날짜를 넣고 확인하는 게 가장 정확해요.`,
-    `예약 전에 취소 조건과 조식 포함 여부를 같이 보세요. 조식이 빠진 요금이 싸 보여도 두 끼를 더하면 역전되는 경우가 많습니다.`
-  ]});
-
-  // 평점
-  blocks.push({h:'평점, 딱 두 가지만', ps:[
-    p
-      ? `비슷한 ${it.city} 숙소 평균과 견주면 ${p.top.label}${P.i(p.top.label)} ${p.top.v}점으로 가장 높았어요. 여기가 이 숙소의 강점입니다.`
-      : (rating10(it)!=null ? `평균 평점은 ${rating10(it)}점${it.reviews? `(${it.reviews.toLocaleString('ko-KR')}건)`:''}입니다${ratingNote(it)? ` (${ratingNote(it)} 기준)`:''}. 항목별 점수는 공개 정보에서 확인되지 않아 평균만 적었어요.` : `이 숙소의 항목별 평점은 확인하지 못했습니다. 링크에서 최신 후기를 보고 판단하시는 게 좋아요.`),
-    p? `반대로 ${p.low.label}${P.eun(p.low.label)} ${p.low.v}점으로 상대적으로 낮게 나옵니다. 이 정도면 미리 알고 가는 걸로 충분해요.` : '',
-    p? `숫자를 전부 나열하기보다, 강점 하나와 아쉬운 점 하나만 기억에 남기는 편이 낫습니다.` : ''
-  ]});
-
-  // 마무리
-  blocks.push({h:'이런 분께 맞아요', ps:[
-    `· ${it.locShort||it.city} 동선이 중요한 분\n· ${p? p.top.label + P.eul(p.top.label) + ' 우선으로 보는 분' : '가격과 위치를 같이 보는 분'}\n· ${reviewTone? '첫날 짐 풀고 바로 움직이고 싶은 분' : '예약 전에 정보를 꼼꼼히 비교하는 분'}`,
-    `${weakShort}${P.i(weakShort)} 신경 쓰인다면 같은 가격대의 다른 숙소와 한 번 비교해 보세요. 아래 링크에서 날짜별 요금을 바로 볼 수 있습니다.`
-  ]});
-  return {titles, blocks, priceBlockIdx:4};
+function scorePairs(it){
+  const sc = scoresOf(it);
+  if(sc.length<2) return null;
+  const top = sc.reduce((a,b)=>b.v>a.v?b:a);
+  const low = sc.reduce((a,b)=>b.v<a.v?b:a);
+  if(top.k===low.k) return null;
+  return {top, low};
 }
 
+/* ── 상세 팩트 묶음: data.json의 모든 상세 필드를 100% 끌어와 씁니다 ── */
+function buildFacts(it){
+  const bp = bestPrice(it);
+  const sc = scoresOf(it);
+  const pb = priceByList(it);
+  const photos = it.officialPhotos || [];
+  const labels = [...new Set(photos.map(p=>p.label).filter(Boolean))];
+  const rv = rating10(it);
+  const loc = clean(it.loc), locShort = clean(it.locShort);
+  const room = clean(it.room), facil = clean(it.facil), weak = clean(it.weak);
+  const walkText = [locShort, loc, it.name].join(' ');
+  return {
+    it, mode:itemMode(it), kw:kindWord(it), isStay:it.type==='stay',
+    bp, hasPrice: !!(bp && bp.v!=null), price: (bp && bp.v!=null) ? money(bp.v) : '가격 확인 필요',
+    priceNote: clean(it.priceNote), priceFrom: it.priceFrom!=null ? money(it.priceFrom) : '',
+    priceCheckedAt: clean(it.priceCheckedAt),
+    pb, priceByNote: clean(it.priceByNote),
+    rv, rnote: ratingNote(it), reviews: it.reviews ? Number(it.reviews).toLocaleString('ko-KR') : '',
+    ratingSrc: clean(it.ratingSrc), grade: clean(it.grade), nameLocal: clean(it.nameLocal),
+    sc, scMap: (it.scores || {}), scoreLine: sc.map(s=>`${s.label} ${s.v}점`).join(' · '),
+    top: sc.length ? sc.reduce((a,b)=>b.v>a.v?b:a) : null,
+    low: sc.length>1 ? sc.reduce((a,b)=>b.v<a.v?b:a) : null,
+    loc, locShort, room, facil, weak,
+    includes: clean(it.includes), duration: clean(it.duration),
+    hasWalk: /도보|걸어|분 거리/.test(walkText),
+    hasStation: /역|도보/.test(walkText),
+    tags: facilityTags(room+' '+facil),
+    photos, labels, photoN: photos.length, photoSrc: clean(it.officialPhotoSrc),
+    detail: detailRows(it).filter(r=>r.v), gaps: detailGaps(it),
+    maps: it.googleMapsUrl || '', mapsQ: clean(it.mapsQuery),
+    kind: it.kind || ''
+  };
+}
+function ratingTxt(F){
+  if(F.rv==null) return '평점 미확인';
+  let s = `${F.rv}점(10점 만점)`;
+  if(F.reviews) s += ` · 리뷰 ${F.reviews}건`;
+  if(F.rnote) s += ` (${F.rnote})`;
+  return s;
+}
+function priceByTxt(F){
+  if(!F.pb.length) return '';
+  if(F.pb.length===1) return `${F.pb[0].p} ${money(F.pb[0].v)}`;
+  const rest = F.pb.slice(1).map(x=>`${x.p} ${money(x.v)}`).join(', ');
+  return `${F.pb[0].p} ${money(F.pb[0].v)}${P.i(F.pb[0].p)} 가장 낮고 ${rest}`;
+}
+function detailBrief(F){
+  return F.detail.slice(0, 4).map(d=>`${d.label} ${d.v}`).join(' · ');
+}
+function tagTxt(F){
+  return F.tags.length ? F.tags.join(', ') : '';
+}
+function kvTable(head, rows){
+  const r = rows.filter(x=>Array.isArray(x) && x[1] != null && String(x[1]).trim() !== '' && String(x[1]).trim() !== '-');
+  return {head, rows:r};
+}
+function stars(F){
+  if(!F.sc.length) return [];
+  return F.sc.map(s=>s.label+' '+s.v+'점');
+}
+
+/* ═══════════════════════════════════════════════════════════
+   숙소 글 — 템플릿 6종
+   ═══════════════════════════════════════════════════════════ */
+const STAY_TPL = {};
+
+STAY_TPL.review = function(it, F){
+  const titles = pvN('stay.review.titles', [
+    F=>`${it.name} 솔직 후기 | ${F.locShort||it.city} 동선이 편했어요`,
+    F=>`${it.name} 가격·위치 정리 | ${it.city} 숙소로 괜찮을까`,
+    F=>`${it.name} 솔직 후기 — ${F.top? F.top.label+' 좋고 '+F.low.label+' 아쉬움' : '위치와 가격만 정리'}`,
+    F=>`${it.city} ${it.name} 체크포인트 5가지 (1박 ${F.price})`,
+    F=>`${it.name} 예약 전에 읽어 볼 것 | 위치·객실·가격`,
+    F=>`${it.name} 후기 대신 읽는 솔직 체크리스트`
+  ].map(fn=>fn(F)), 3);
+
+  const blocks = [];
+  const intro1 = pickp('stay.review.i1', [
+    F=>`${it.city} 여행에서 숙소 고민이 제일 오래 걸리더라고요. 이번에는 ${F.locShort||it.city} 쪽으로 잡아 봤는데, 결론부터 말하면 ${it.name} 쪽이 만족스러웠습니다.`,
+    F=>`${it.city}에서 하루 종일 돌아다니고 들어올 숙소를 찾다가 ${it.name}${P.eul(it.name)} 골랐어요. 찾아보고 비교한 내용을 그대로 적어 볼게요.`,
+    F=>`이번 ${it.city} 여행은 위치가 승부였어요. ${it.name}${P.eun(it.name)} ${F.locShort||it.city} 기준으로 움직이기 좋아서 첫 후보로 올려 둔 곳입니다.`,
+    F=>`${it.name}${P.eul(it.name)} 예약하기 전에 제가 꼭 본 것만 추려서 적어 둡니다. 다녀와서 보니 위치와 가격은 특히 만족스러웠어요.`
+  ], F);
+  const intro2 = pickp('stay.review.i2', [
+    F=>`숙소를 고를 때 결국 남는 기준은 위치와 조식이었어요. ${F.hasWalk? '역에서 걸어서 몇 분인지' : '공항·터미널에서 오는 동선이 어떤지'}와 조식이 어디서 나오느냐, 이 두 가지만 짚어도 절반은 결정됩니다.`,
+    F=>`처음 보는 숙소라면 사진보다 위치 설명을 먼저 보세요. 같은 "가깝다"도 출구와 동선에 따라 하루 일정이 달라집니다.`,
+    F=>`예약 전에 제가 먼저 본 건 화려한 사진이 아니라 최근 리뷰 수와 도보 거리였어요. ${ratingTxt(F)}이라 일단 믿고 볼 수 있었어요.`,
+    F=>`요즘 숙소는 같은 가격대도 위치에 따라 만족도가 확 갈리더라고요. ${it.name}${P.eun(it.name)} ${ratingTxt(F)}이라 눈에 들어왔습니다.`
+  ], F);
+  blocks.push({h:null, ps:[intro1, intro2]});
+
+  blocks.push({h: pickp('stay.review.h.loc', [
+    F=>`위치 | ${F.locShort||it.city}`,
+    F=>`위치·교통 — ${F.locShort||it.city}`,
+    F=>`어디에 있나요? ${F.locShort||it.city}`,
+    F=>`걸어서 얼마나 걸릴까요 — ${F.locShort||it.city}`
+  ], F), ps:[
+    em(`${F.loc}.`, '📍'),
+    pickp('stay.review.loc2', [
+      F=> F.hasWalk ? `짐을 끌고 처음 찾아갈 때 이 거리가 생각보다 중요합니다. 역에서 나와 몇 분인지 알아 두면 도착 첫날 동선이 확실히 편해져요.` : `이동 동선을 미리 그려 두면 도착 첫날이 편합니다. 공항이나 터미널에서 오는 방법과 주변에 무엇이 있는지 같이 봐 두세요.`,
+      F=> F.hasWalk ? `도보 거리라 짐이 무겁지 않다면 택시보다 걷는 편이 빠를 수 있어요. 다만 첫날 큰 캐리어가 있다면 출구 위치를 지도로 미리 확인해 두세요.` : `역에서 떨어져 있다면 셔틀이나 택시 동선을 미리 알아 두는 게 좋아요.`,
+      F=>`지도를 한 번 찍어 보면 감이 오는데, 같은 거리라도 계단과 신호등에 따라 체감이 꽤 다릅니다.`
+    ], F),
+    pickp('stay.review.loc3', [
+      F=>`${it.city} 일정에서 이 위치의 장점은 하루를 짜기 쉽다는 거예요. 아침에 나서서 저녁에 돌아오는 동선이 짧고, 중간에 짐을 두고 쉬러 들어오기도 좋습니다.`,
+      F=>`저녁에 어디까지 놀고 들어올지 정하기도 편해요. 숙소가 동선의 중심에 있으면 마지막 날 출발 전에도 시간을 아낄 수 있습니다.`,
+      F=>`주변을 다 돌고 들어와 잠깐 짐을 풀었다가 다시 나가기도 편한 위치예요.`
+    ], F)
+  ].filter(Boolean)});
+
+  const localLines = [];
+  if(F.grade) localLines.push(`등급 표기는 ${F.grade}이고, ${F.nameLocal? '현지 이름은 '+F.nameLocal+'입니다.' : '예약 화면에서 객실 등급을 한 번 더 확인하세요.'}`);
+  else if(F.nameLocal) localLines.push(`현지 이름은 ${F.nameLocal}입니다. 지도 앱에서 찾을 때 이 이름으로 검색하면 편해요.`);
+  blocks.push({h: pickp('stay.review.h.room', [
+    F=>`객실`, F=>`객실 크기와 침대`, F=>`방은 어떨까`, F=>`객실 체크`
+  ], F), ps:[
+    em(`${F.room}.`, '🛏'),
+    pickp('stay.review.room2', [
+      F=>`요금에 따라 방 크기와 침대 구성이 달라지니, 예약 화면에서 객실 이름과 평수를 꼭 확인하세요. 같은 숙소에서도 등급 차이가 큽니다.`,
+      F=>`같은 숙소라도 더블·트윈·디럭스에 따라 면적이 달라요. 사진보다 평수와 침대 폭을 먼저 보세요.`,
+      F=>`기준 객실은 위와 같고, 실제 배정되는 방은 요금제에 따라 달라질 수 있어요.`
+    ], F),
+    localLines.join(' '),
+    F.weak ? pickp('stay.review.weak1', [
+      F=>`참고로 ${F.weak}. 이 부분은 미리 알고 가면 실망이 적어요.`,
+      F=>`아쉬운 점도 솔직히 적으면, ${F.weak}. 알고 가는 것과 모르고 가는 건 차이가 커요.`,
+      F=>`한 가지 걸리는 점은 ${F.weak}이라는 겁니다. 미리 체크해 두세요.`
+    ], F) : ''
+  ].filter(Boolean)});
+
+  const hasPool = F.tags.some(t=>/수영장|온천|사우나/.test(t));
+  blocks.push({h: pickp('stay.review.h.fac', [
+    F=>`조식과 부대시설`, F=>`부대시설·조식 정리`, F=>`조식·온천·수영장은?`, F=>`시설 체크 포인트`
+  ], F), ps:[
+    em(`${F.facil}.`, '🍳'),
+    F.tags.length ? pickp('stay.review.fac2', [
+      F=>`한눈에 보면 ${tagTxt(F)} 쪽이 눈에 들어와요.`,
+      F=>`이 숙소에서 챙길 수 있는 건 ${tagTxt(F)}입니다.`,
+      F=>`시설 키워드는 ${tagTxt(F)}예요.`
+    ], F) : '',
+    hasPool ? pickp('stay.review.fac3', [
+      F=>`운영 시간과 요금은 시즌마다 바뀌니 체크인할 때 프런트에 한 번 더 물어보는 게 확실합니다. 특히 수영장·라운지는 휴장일이 있어요.`,
+      F=>`조식 시간과 수영장·온천 마감 시간은 계절마다 달라요. 체크인할 때 한 번 더 확인하세요.`,
+      F=>`온천이나 수영장은 정비일이 있을 수 있어 일정에 넣기 전에 운영 여부를 확인하는 게 안전합니다.`
+    ], F) : pickp('stay.review.fac3b', [
+      F=>`운영 시간과 이용 요금은 시즌마다 바뀌니 체크인할 때 프런트에 한 번 더 물어보는 게 확실합니다.`,
+      F=>`조식·시설 이용 시간은 계절마다 달라요. 체크인할 때 한 번 더 확인하세요.`,
+      F=>`시설에 따라 유료이거나 예약이 필요한 곳이 있으니 체크인할 때 확인하세요.`
+    ], F)
+  ].filter(Boolean)});
+
+  blocks.push({h: pickp('stay.review.h.price', [
+    F=>`가격`, F=>`가격·예약 전 체크`, F=>`얼마일까`, F=>`요금 정리`
+  ], F), ps:[
+    F.hasPrice ? pickp('stay.review.p1', [
+      F=>`1박 ${F.price} 정도입니다.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+      F=>`가격은 1박 ${F.price}부터 봤어요.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+      F=>`기준 가격은 1박 ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.' : ''}`
+    ], F) : `정확한 1박 요금은 날짜마다 달라서, 링크에서 날짜를 넣어 확인하는 게 가장 빠릅니다.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+    F.priceFrom ? pickp('stay.review.pf', [
+      F=>`확인된 최저가 기록은 ${F.priceFrom}이고, 이번에 확인한 값은 ${F.price}입니다.`,
+      F=>`참고로 최저가 기록은 ${F.priceFrom}였어요. 지금 표시가(${F.price})와 비교해 보세요.`
+    ], F) : '',
+    F.pb.length>=2 ? pickp('stay.review.pb2', [
+      F=>`같은 날짜로 ${F.pb.length}곳을 비교했을 때 ${F.pb[0].p}${P.i(F.pb[0].p)} ${money(F.pb[0].v)}로 가장 낮았습니다. ${F.priceByNote? F.priceByNote+'.' : ''}플랫폼마다 프로모션이 달라서 결제 직전에 한 번 더 보는 게 좋아요.`,
+      F=>`가격을 비교해 보면 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''} 최저가 플랫폼이 날마다 바뀌기도 하니 결제 전에 확인하세요.`
+    ], F) : (F.pb.length===1 ? pickp('stay.review.pb1', [
+      F=>`현재 확인된 판매처는 ${F.pb[0].p}이고 표시가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.' : ''}`,
+      F=>`확인된 가격은 ${F.pb[0].p} ${money(F.pb[0].v)} 기준이에요.${F.priceByNote? ' '+F.priceByNote+'.' : ''}`
+    ], F) : pickp('stay.review.pb0', [
+      F=>`같은 방도 날짜에 따라 가격이 크게 달라집니다. 아래 링크에서 원하는 날짜를 넣고 확인하는 게 가장 정확해요.`,
+      F=>`플랫폼별 비교 가격은 아직 확인되지 않았어요. 링크에서 날짜를 넣어 보는 게 가장 빠릅니다.`
+    ], F)),
+    F.priceCheckedAt ? `가격은 ${F.priceCheckedAt} 기준으로 확인한 값이에요.` : '',
+    pickp('stay.review.p3', [
+      F=>`예약 전에 취소 조건과 조식 포함 여부를 같이 보세요. 조식이 빠진 요금이 싸 보여도 두 끼를 더하면 역전되는 경우가 많습니다.`,
+      F=>`환불 규정과 조식 포함 여부는 꼭 같이 확인하세요. 특히 성수기에는 취소 불가 요금이 섞여 있어요.`,
+      F=>`결제 전에 세금·서비스 요금 포함 여부와 조식 조건을 한 번 더 보면 좋습니다.`
+    ], F)
+  ].filter(Boolean)});
+  const priceBlockIdx = blocks.length - 1;
+
+  blocks.push({h: pickp('stay.review.h.rate', [
+    F=>`평점, 딱 두 가지만`, F=>`평점·리뷰가 말해 주는 것`, F=>`점수 자세히 보기`, F=>`리뷰가 많은 이유`
+  ], F), ps:[
+    F.rv!=null ? pickp('stay.review.r1', [
+      F=>`평균 평점은 10점 만점에 ${F.rv}점${F.reviews? `(${F.reviews}건)` : ''}입니다.${F.rnote? ` (${F.rnote})` : ''}`,
+      F=>`리뷰 기준 평점은 ${F.rv}점(10점 만점)이고, 리뷰는 ${F.reviews?F.reviews+'건':'수 미확인'}입니다.${F.rnote? ` 기준은 ${F.rnote}예요.` : ''}`,
+      F=>`숫자로 먼저 보면 평점 ${F.rv}점${F.reviews? `, 리뷰 ${F.reviews}건` : ''}입니다.${F.rnote? ` (${F.rnote})` : ''}`
+    ], F) : pickp('stay.review.r0', [
+      F=>`이 숙소의 평점은 아직 확인하지 못했어요. 링크에서 최신 후기를 보고 판단하시는 게 좋아요.`,
+      F=>`평점 정보가 아직 없어서, 예약 전에 최근 리뷰부터 확인해 보세요.`
+    ], F),
+    F.sc.length ? pickp('stay.review.sc', [
+      F=>`세부 항목은 ${F.scoreLine}입니다. 그중 ${F.top.label}${P.i(F.top.label)} ${F.top.v}점으로 가장 높고, ${F.low? F.low.label+P.eun(F.low.label)+' '+F.low.v+'점으로 상대적으로 낮아요.' : '전체적으로 고른 점수예요.'}`,
+      F=>`항목별로 보면 ${F.scoreLine}. ${F.top.label}${P.i(F.top.label)} 강점이고${F.low? ', '+F.low.label+P.i(F.low.label)+' 조금 아쉬운 편' : ''}입니다.`,
+      F=>`점수를 풀어 보면 ${F.scoreLine}이에요. ${F.top.label} 점수가 높아 여행 만족도에 크게 기여합니다.`
+    ], F) : pickp('stay.review.sc0', [
+      F=>`세부 평점 4항목(청결도·서비스·가성비·위치)은 아직 확인되지 않았어요. 평균 점수만으로 판단해야 합니다.`,
+      F=>`항목별 점수는 공개 정보에 없어서 평균만 적었어요.`
+    ], F),
+    F.sc.length>=2 ? pickp('stay.review.sc2', [
+      F=>`숫자를 전부 나열하기보다, 강점 하나와 아쉬운 점 하나만 기억에 남기는 편이 낫습니다.`,
+      F=>`리뷰 수가 많을수록 점수가 안정적이에요. ${F.reviews? '리뷰 '+F.reviews+'건이면 어느 정도 검증된 셈입니다.' : ''}`,
+      F=>`평점과 리뷰 수를 같이 봐야 해요. 리뷰가 적으면 점수가 높아도 조금 보수적으로 보는 게 좋습니다.`
+    ], F) : ''
+  ].filter(Boolean)});
+
+  const weakShort = F.weak ? F.weak.split(/[,，;·]/)[0].trim() : '객실 크기';
+  blocks.push({h: pickp('stay.review.h.end', [
+    F=>`이런 분께 맞아요`, F=>`이 숙소가 맞는 사람`, F=>`예약 전 마지막 체크`, F=>`정리하면`
+  ], F), ps:[
+    pickp('stay.review.list', [
+      F=>`· ${F.locShort||it.city} 동선이 중요한 분\n· ${F.top? F.top.label+P.eul(F.top.label)+' 우선으로 보는 분' : '가격과 위치를 같이 보는 분'}\n· ${S.tone==='review' ? '첫날 짐 풀고 바로 움직이고 싶은 분' : '예약 전에 정보를 꼼꼼히 비교하는 분'}`,
+      F=>`· ${it.city}에서 이동이 많은 일정을 짜는 분\n· ${F.tags.includes('조식') ? '조식을 챙겨 먹고 싶은 분' : '시설보다 위치를 보는 분'}\n· ${F.rv!=null? '평점 '+F.rv+'점대 숙소를 찾는 분' : '가격을 먼저 보는 분'}`,
+      F=>`· ${F.grade? F.grade+' 호텔을 찾는 분' : it.city+' 숙소를 비교하는 분'}\n· ${F.top? F.top.label+' 점수가 높은 곳을 원하는 분' : '위치와 가격의 균형을 보는 분'}\n· ${F.weak? '단점을 미리 알고 가도 괜찮은 분' : '예약 전에 정보를 꼼꼼히 보는 분'}`,
+      F=>`· 하루 일정을 ${F.locShort||it.city} 중심으로 짜는 분\n· ${F.hasWalk? '역에서 걸어 다닐 수 있는 숙소를 찾는 분' : '공항·터미널 이동이 편한 곳을 찾는 분'}\n· ${F.hasPrice? '1박 '+F.price+' 정도를 예상하는 분' : '날짜별 요금을 비교해 보려는 분'}`
+    ], F),
+    F.weak ? pickp('stay.review.last1', [
+      F=>`${weakShort}${P.i(weakShort)} 신경 쓰인다면 같은 가격대의 다른 숙소와 한 번 비교해 보세요. 아래 링크에서 날짜별 요금을 바로 볼 수 있습니다.`,
+      F=>`단점은 ${F.weak}. 이 정도만 감안하면 ${it.name}${P.eun(it.name)} ${it.city}에서 괜찮은 선택이에요.`,
+      F=>`아쉬운 점(${F.weak})까지 알고 예약하면 실망이 훨씬 적을 거예요.`
+    ], F) : pickp('stay.review.last0', [
+      F=>`아래 링크에서 날짜별 요금과 빈 객실을 바로 확인할 수 있습니다.`,
+      F=>`링크에서 원하는 날짜를 넣고 최종 요금을 확인해 보세요.`
+    ], F)
+  ].filter(Boolean)});
+  return {titles, blocks, priceBlockIdx, tpl:'review'};
+};
+
+STAY_TPL.spec = function(it, F){
+  const titles = pvN('stay.spec.titles', [
+    F=>`${it.name} 스펙 정리 | 위치·객실·시설·가격 한눈에`,
+    F=>`${it.name} 예약 전 비교표 — ${it.city} 숙소 기본 정보`,
+    F=>`${it.name} 가격·평점·객실 총정리 (${F.locShort||it.city})`,
+    F=>`${it.city} ${it.name}, 숫자로 보는 숙소 정보`,
+    F=>`${it.name} 한 장 정리 | ${F.rv!=null?F.rv+'점':''} ${F.price}`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    pickp('stay.spec.i', [
+      F=>`${it.name}${P.eun(it.name)} 어떤 숙소인지 위치·객실·시설·가격·평점을 한 장 정리처럼 정리했습니다. 숫자와 표를 먼저 보고 판단하실 분을 위해 사실만 담았어요.`,
+      F=>`${it.city} 숙소 ${it.name}${P.eul(it.name)} 검색하고 있다면, 예약 전에 확인할 스펙을 표로 먼저 정리했어요.`,
+      F=>`${it.name}의 기본 정보부터 세부 평점, 플랫폼별 가격까지 한 번에 정리했습니다. 표부터 훑고 궁금한 항목만 읽어도 됩니다.`,
+      F=>`${it.name}${P.eul(it.name)} 비교용으로 정리한 스펙표입니다. 확인된 값만 적었고, 비어 있는 항목은 표시해 두었어요.`
+    ], F)
+  ]});
+
+  const specRows = [
+    ['현지 이름', F.nameLocal],
+    ['등급', F.grade],
+    ['종류', `${kindLabel(it)} · ${it.platform}`],
+    ['평점', F.rv!=null ? `${F.rv}/10${F.reviews? ' · 리뷰 '+F.reviews+'건':''}${F.rnote? ' ('+F.rnote+')':''}` : '미확인'],
+    ['위치', `${F.locShort||''}${F.loc? ' · '+F.loc : ''}`],
+    ['객실', F.room],
+    ['부대시설', F.facil],
+    ['가격', `${F.price}${F.priceNote? ' · '+F.priceNote:''}`],
+    ['최저가 기록', F.priceFrom],
+    ['가격 확인일', F.priceCheckedAt],
+    ['플랫폼 비교', F.pb.length? priceByTxt(F) : ''],
+    ['공식 사진', F.photoN? `${F.photoN}장${F.labels.length? ' ('+F.labels.join(', ')+')':''}` : '없음'],
+    ['주의할 단점', F.weak]
+  ].concat(F.detail.map(d=>[d.label, d.v]));
+  blocks.push({h: pickp('stay.spec.h.table', [
+    F=>`한눈에 보는 ${it.name} 스펙`,
+    F=>`기본 정보 표`,
+    F=>`예약 전 한 장 정리`,
+    F=>`${it.name} 핵심 스펙`
+  ], F), ps:[
+    pickp('stay.spec.tintro', [
+      F=>`표부터 보세요. 아래 본문에서 항목별로 조금 더 풀어 설명합니다.`,
+      F=>`먼저 표로 전체를 잡고, 궁금한 줄만 아래 설명을 이어서 보면 됩니다.`,
+      F=>`숫자만 빠르게 확인하고 싶다면 이 표 하나로 충분합니다.`
+    ], F)
+  ], table: kvTable(['항목','내용'], specRows)});
+
+  blocks.push({h: pickp('stay.spec.h.score', [
+    F=>`세부 평점 4항목`, F=>`항목별 점수`, F=>`점수 풀어 보기`, F=>`평점·리뷰 상세`
+  ], F), ps:[
+    F.rv!=null ? `평균 평점은 10점 만점에 ${F.rv}점${F.reviews? `, 리뷰 ${F.reviews}건` : ''}입니다.${F.rnote? ` 기준은 ${F.rnote}입니다.` : ''}` : `평점은 아직 확인되지 않았습니다.`,
+    F.sc.length ? `항목별로는 ${F.scoreLine}입니다. 가장 높은 항목은 ${F.top.label}(${F.top.v}점)${F.low? ', 가장 낮은 항목은 '+F.low.label+'('+F.low.v+'점)':''}입니다.` : `세부 평점 4항목(청결도·서비스·가성비·위치)은 공개 정보에서 확인되지 않았습니다.`,
+    F.ratingSrc ? `평점 출처는 ${F.ratingSrc}입니다.` : ''
+  ].filter(Boolean)});
+
+  blocks.push({h: pickp('stay.spec.h.loc', [
+    F=>`위치·교통`, F=>`위치와 도보 거리`, F=>`어디에 있나요`, F=>`찾아가는 길`
+  ], F), ps:[
+    `${F.locShort? F.locShort+'. ' : ''}${F.loc}.`,
+    F.hasWalk ? `도보 가능한 거리로 표기되어 있습니다. 큰 짐이 있다면 출구와 계단 위치를 지도로 미리 확인하세요.` : `역이나 터미널에서 떨어져 있을 수 있으니 이동 수단을 미리 정해 두세요.`,
+    F.mapsQ ? `지도 검색어는 "${F.mapsQ}"입니다.` : ''
+  ].filter(Boolean)});
+
+  blocks.push({h: pickp('stay.spec.h.room', [
+    F=>`객실 스펙`, F=>`객실 면적·타입`, F=>`방 정보`, F=>`객실 정리`
+  ], F), ps:[
+    `${F.room}.`,
+    F.grade||F.nameLocal ? `${F.grade? '등급 표기는 '+F.grade+'입니다. ' : ''}${F.nameLocal? '현지 이름은 '+F.nameLocal+'입니다.' : ''}` : '',
+    `요금제에 따라 객실 타입과 면적이 달라지니 예약 화면에서 평수와 침대 구성을 확인하세요.`
+  ].filter(Boolean)});
+
+  blocks.push({h: pickp('stay.spec.h.fac', [
+    F=>`부대시설·조식`, F=>`시설 스펙`, F=>`조식·온천·수영장`, F=>`편의시설 정리`
+  ], F), ps:[
+    `${F.facil}.`,
+    F.tags.length ? `확인된 시설 키워드는 ${tagTxt(F)}입니다.` : '',
+    `운영 시간과 추가 요금은 시즌마다 다르니 체크인 시 프런트에서 확인하세요.`
+  ].filter(Boolean)});
+
+  const pbRows = F.pb.map(x=>[x.p, money(x.v)]);
+  blocks.push({h: pickp('stay.spec.h.price', [
+    F=>`가격·플랫폼 비교`, F=>`가격 스펙`, F=>`요금 정리`, F=>`얼마인가요`
+  ], F), ps:[
+    F.hasPrice ? `기준 가격은 1박 ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.' : ''}` : `정확한 요금은 날짜를 넣어 확인해야 합니다.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+    F.pb.length>=2 ? `${F.pb.length}곳을 비교하면 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : (F.pb.length===1 ? `${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : `플랫폼별 가격 비교 정보는 아직 없습니다.`),
+    F.priceFrom ? `확인된 최저가 기록은 ${F.priceFrom}입니다.` : '',
+    F.priceCheckedAt ? `가격 확인일은 ${F.priceCheckedAt}입니다.` : ''
+  ].filter(Boolean), table: pbRows.length ? kvTable(['플랫폼','확인가'], pbRows) : null});
+  const priceBlockIdx = blocks.length - 1;
+
+  blocks.push({h: pickp('stay.spec.h.check', [
+    F=>`예약 전 체크리스트`, F=>`주의할 점`, F=>`체크할 것`, F=>`아쉬운 점`
+  ], F), ps:[
+    F.weak ? `· 단점: ${F.weak}` : `· 단점 정보는 아직 확인되지 않았습니다.`,
+    `· 취소·환불 규정과 조식 포함 여부 확인`,
+    `· 공식 사진 ${F.photoN}장 확인${F.photoSrc? ' (출처: '+F.photoSrc+')':''}`,
+    `· 가격은 ${F.priceCheckedAt||'확인일 미상'} 기준 참고가`
+  ]});
+  blocks.push({h: pickp('stay.spec.h.end', [
+    F=>`정리`, F=>`한 줄 결론`, F=>`이런 분께`, F=>`마무리`
+  ], F), ps:[
+    pickp('stay.spec.end', [
+      F=>`정리하면 ${F.locShort||it.city} 동선을 우선하고 ${F.top? F.top.label+P.eul(F.top.label)+' 중요하게 보는 분' : '위치와 가격을 같이 보는 분'}에게 맞는 숙소입니다.`,
+      F=>`${F.rv!=null? '평점 '+F.rv+'점, ':''}${F.priceNote?F.priceNote+', ':''}${F.weak? '단점은 '+F.weak+'.' : ''} 이 조건을 감안하면 고려해 볼 만합니다.`,
+      F=>`${it.city}에서 위치·가격·평점을 함께 비교하고 있다면 후보에 올려 둘 만한 숙소입니다.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx, tpl:'spec'};
+};
+
+STAY_TPL.family = function(it, F){
+  const titles = pvN('stay.family.titles', [
+    F=>`${it.city} 아이와 함께 ${it.name} — 가족 숙소 체크`,
+    F=>`${it.name} 가족 후기 | 아이와 묵기 전에 볼 것`,
+    F=>`초등 아이와 ${it.city} 여행, ${it.name} 괜찮을까?`,
+    F=>`${it.name} 가족 숙소 정리 — 객실·조식·수영장·위치`,
+    F=>`아이 동반 ${it.city} 숙소 ${it.name} 솔직 체크`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  blocks.push({h: pickp('stay.family.h.intro', [
+    F=>`아이와 가면 먼저 볼 것`,
+    F=>`가족 기준으로 고른 이유`,
+    F=>`아이 동반 숙소로 어떨까요?`
+  ], F), ps:[
+    pickp('stay.family.i', [
+      F=>`${it.city}에 아이와 함께 간다면 숙소에서 챙겨야 할 게 몇 가지 있어요. ${it.name}${P.eun(it.name)} 아이 동반 기준으로 봤을 때 어떤 점이 좋고 어떤 점을 조심해야 하는지 정리했습니다.`,
+      F=>`아이 데리고 ${it.city} 여행 갈 때 제일 신경 쓰이는 건 위치와 방 크기, 그리고 조식이에요. ${it.name}${P.eun(it.name)} 그 기준으로 보면 어떨지 정리해 볼게요.`,
+      F=>`${it.name}${P.eul(it.name)} 아이와 묵을 숙소로 비교하고 있다면, 부모가 먼저 확인해야 할 것부터 적어 둡니다.`
+    ], F),
+    `${ratingTxt(F)}${F.grade? ' · '+F.grade : ''}${F.nameLocal? ' · 현지명 '+F.nameLocal : ''}입니다.`
+  ]});
+
+  blocks.push({h: pickp('stay.family.h.room', [
+    F=>`아이와 묶을 객실 체크`,
+    F=>`객실 크기·침대 구성`,
+    F=>`방은 아이와 쓰기 괜찮을까요?`
+  ], F), ps:[
+    em(`${F.room}.`, '🛏'),
+    pickp('stay.family.room2', [
+      F=>`아이와 함께면 방 크기와 침대 폭이 제일 중요해요. 예약 화면에서 트윈·온돌·소파베드 등 침대 구성을 꼭 확인하세요.`,
+      F=>`같은 숙소라도 객실 타입에 따라 면적이 달라집니다. 아이가 뛰어놀 공간까지 생각한다면 한 등급 위 객실도 비교해 보세요.`,
+      F=>`기준 객실 정보는 위와 같아요. 유아 침대나 추가 침대는 현장 요청이 필요할 수 있으니 예약 전에 문의하세요.`
+    ], F),
+    F.weak ? `참고로 ${F.weak}. 아이와 함께라면 이 부분은 미리 확인해 두세요.` : ''
+  ].filter(Boolean)});
+
+  blocks.push({h: pickp('stay.family.h.fac', [
+    F=>`조식·수영장·온천, 아이와 쓸 수 있나요?`,
+    F=>`아이와 이용할 시설`,
+    F=>`조식과 부대시설 체크`
+  ], F), ps:[
+    em(`${F.facil}.`, '🍳'),
+    F.tags.length ? `이 숙소에서 눈에 띄는 시설은 ${tagTxt(F)}입니다.` : `시설 정보는 위가 전부예요. 추가 시설은 예약 전에 숙소에 문의하세요.`,
+    F.tags.some(t=>/수영장|온천/.test(t)) ? `수영장·온천은 운영 시간과 아이 입장 가능 연령이 따로 있을 수 있어요. 체크인할 때 꼭 물어보세요.` : `조식 시간과 이용 가능한 시설은 체크인할 때 한 번 더 확인하세요.`
+  ].filter(Boolean)});
+
+  blocks.push({h: pickp('stay.family.h.loc', [
+    F=>`유모차·도보 동선은 어떨까요`,
+    F=>`아이와 다니기 편한 위치인가요`,
+    F=>`위치·도보 거리`
+  ], F), ps:[
+    em(`${F.loc}.`, '📍'),
+    F.locShort ? `한 줄로는 ${F.locShort}입니다.` : '',
+    F.hasWalk ? `도보 거리로 표기되어 있어 유모차나 아이와 걸어 다니기 편해 보입니다. 다만 오르막·계단·신호등에 따라 체감이 달라요.` : `역·터미널에서 떨어져 있을 수 있으니 유모차가 있다면 이동 수단을 미리 정해 두세요.`,
+    pickp('stay.family.loc3', [
+      F=>`아이 컨디션이 나빠지면 숙소로 먼저 돌아오는 게 제일 편해요. 위치가 동선 가운데 있으면 일정을 줄여 잡기 쉬워집니다.`,
+      F=>`점심 후 아이가 낮잠을 자야 한다면 숙소 왕복 거리를 먼저 생각해 두세요.`
+    ], F)
+  ].filter(Boolean)});
+
+  blocks.push({h: pickp('stay.family.h.price', [
+    F=>`가족 기준 가격`,
+    F=>`아이와 함께면 얼마일까요`,
+    F=>`요금·조식 포함 여부`
+  ], F), ps:[
+    F.hasPrice ? `기준 요금은 1박 ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.' : ''}` : `정확한 요금은 날짜를 넣어 확인해야 합니다.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+    F.pb.length>=2 ? `${F.pb.length}곳 비교 시 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : (F.pb.length===1 ? `${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : `플랫폼 비교 가격은 아직 확인되지 않았어요.`),
+    F.priceFrom ? `확인된 최저가 기록은 ${F.priceFrom}입니다.` : '',
+    `아이 요금·조식 포함 여부는 판매처마다 달라요. 예약 화면에서 인원과 나이를 넣고 최종 요금을 확인하세요.`
+  ].filter(Boolean)});
+  const priceBlockIdx = blocks.length - 1;
+
+  blocks.push({h: pickp('stay.family.h.weak', [
+    F=>`부모가 아쉬웠던 점`,
+    F=>`아이와 갈 때 조심할 점`,
+    F=>`단점도 솔직하게`
+  ], F), ps:[
+    F.weak ? `${F.weak}.` : `단점 정보는 아직 충분하지 않아요. 최신 리뷰에서 아이 동반 후기를 찾아보세요.`,
+    F.sc.length ? `점수로 보면 ${F.scoreLine}입니다.${F.low? ' '+F.low.label+P.i(F.low.label)+' 상대적으로 낮으니 아이와 함께라면 이 부분을 우선 확인하세요.' : ''}` : `세부 평점은 아직 확인되지 않았어요.`
+  ]});
+
+  blocks.push({h: pickp('stay.family.h.end', [
+    F=>`가족 여행 한 줄 정리`,
+    F=>`이런 가족에게 맞아요`,
+    F=>`정리`
+  ], F), ps:[
+    pickp('stay.family.list', [
+      F=>`· ${F.locShort||it.city} 중심으로 짧게 다니는 가족\n· ${F.tags.includes('조식')? '아침 조식 챙기기 쉬운 숙소를 찾는 가족' : '이동 거리를 줄이고 싶은 가족'}\n· ${F.top? F.top.label+' 점수를 중요하게 보는 가족' : '위치와 가격을 같이 보는 가족'}`,
+      F=>`· 아이와 도보 이동을 많이 할 계획인 가족\n· ${F.tags.some(t=>/수영장|온천/.test(t))? '숙소 수영장·온천을 활용하고 싶은 가족' : '조식과 위치를 먼저 보는 가족'}\n· ${F.weak? '아쉬운 점을 미리 알고 예약하려는 가족' : '예약 전에 꼼꼼히 비교하는 가족'}`
+    ], F),
+    F.weak ? `단점은 ${F.weak}. 이 정도만 감안하면 아이와 함께 묵기 괜찮은 선택이에요.` : `아래 링크에서 날짜별 요금과 객실 타입을 확인해 보세요.`
+  ]});
+  return {titles, blocks, priceBlockIdx, tpl:'family'};
+};
+
+STAY_TPL.budget = function(it, F){
+  const titles = pvN('stay.budget.titles', [
+    F=>`${it.name} 가격 정리 | 1박 ${F.price}, 어디가 제일 쌀까`,
+    F=>`${it.name} 가성비 후기 — 예약 전에 아낄 수 있는 것`,
+    F=>`${it.name} 최저가·예약 꿀팁 총정리`,
+    F=>`${it.city} ${it.name} 가격 비교표 + 숨은 비용 체크`,
+    F=>`${it.name} 1박 ${F.price}부터 · 가성비 체크`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  blocks.push({h: pickp('stay.budget.h.intro', [
+    F=>`가격부터 결론`,
+    F=>`얼마면 묵을 수 있나요`,
+    F=>`가격 한눈에 보기`
+  ], F), ps:[
+    F.hasPrice ? pickp('stay.budget.i', [
+      F=>`${it.name}${P.eun(it.name)} 확인된 가격이 1박 ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.' : ''} 가격을 기준으로 어디가 싼지, 숨은 비용은 없는지부터 정리했어요.`,
+      F=>`가격부터 말하면 1박 ${F.price}부터 봤어요.${F.priceNote? ' '+F.priceNote+'.' : ''} 같은 가격대 숙소를 비교한다면 아래 항목을 먼저 보세요.`,
+      F=>`${it.city}에서 가성비를 따진다면 ${it.name}. 기준 가격은 1박 ${F.price}이고${F.priceNote? ' '+F.priceNote : ''}, 아래에서 추가 비용까지 볼게요.`
+    ], F) : pickp('stay.budget.i0', [
+      F=>`${it.name}의 확정 가격은 아직 나오지 않았어요. 대신 가격을 비교할 때 볼 항목과 추가 비용을 정리했습니다.`,
+      F=>`${it.city} 숙소 ${it.name}${P.eun(it.name)} 날짜별로 요금 차이가 커요. 이 글에서는 가격 변동 요인과 추가 비용을 먼저 정리합니다.`
+    ], F)
+  ]});
+
+  blocks.push({h: pickp('stay.budget.h.pb', [
+    F=>`플랫폼별 최저가 비교`,
+    F=>`어디서 예약하는 게 쌀까`,
+    F=>`가격 비교표`
+  ], F), ps:[
+    F.pb.length>=2 ? `${F.pb.length}곳을 비교해 보면 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : (F.pb.length===1 ? `현재 확인된 판매처는 ${F.pb[0].p}, 표시가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : `플랫폼별 비교 가격은 아직 확인되지 않았어요.`),
+    F.priceFrom ? `확인된 최저가 기록은 ${F.priceFrom}입니다. 지금 가격과 비교해 보세요.` : '',
+    F.priceCheckedAt ? `가격 확인일은 ${F.priceCheckedAt}입니다. 플랫폼 표시가는 수시로 바뀌니 결제 직전에 한 번 더 보세요.` : `플랫폼 표시가는 수시로 바뀌니 결제 직전에 한 번 더 확인하세요.`
+  ].filter(Boolean), table: F.pb.length ? kvTable(['플랫폼','확인가'], F.pb.map(x=>[x.p, money(x.v)])) : null});
+
+  blocks.push({h: pickp('stay.budget.h.incl', [
+    F=>`이 가격에 뭐가 포함돼 있나요`,
+    F=>`포함 내역·객실·시설`,
+    F=>`싼 가격에 뭐가 빠져 있나`
+  ], F), ps:[
+    em(`${F.room}.`, '🛏'),
+    (F.nameLocal||F.grade||F.locShort) ? `${F.nameLocal? '현지 이름은 '+F.nameLocal+'. ' : ''}${F.grade? '등급 표기는 '+F.grade+'. ':''}${F.locShort? F.locShort+'. ':''}`.trim() : '',
+    F.loc ? `위치는 ${F.loc}.` : '',
+    `${F.facil}.`,
+    F.tags.length ? `챙길 수 있는 시설은 ${tagTxt(F)}입니다.` : '',
+    `예약 화면에서 조식 포함 여부와 세금 포함 여부를 꼭 확인하세요. 표시가가 세금 별도일 수 있습니다.`
+  ].filter(Boolean)});
+
+  blocks.push({h: pickp('stay.budget.h.add', [
+    F=>`숨은 추가 비용 체크`,
+    F=>`싸 보여도 더 나오는 돈`,
+    F=>`예약 전에 확인할 비용`
+  ], F), ps:[
+    F.weak ? `확인된 주의점은 ${F.weak}입니다. 표시가 외에 추가 비용이 생길 수 있는 부분이에요.` : `아쉬운 점 정보는 아직 부족해요. 예약 전에 최신 리뷰를 확인하세요.`,
+    `조식·주차·온천·셔틀 등은 별도 요금인 경우가 있으니 체크인 때 확인하세요.`,
+    F.hasWalk ? `도보 가능한 위치라 택시비를 아낄 수 있어요.` : `역·터미널에서 떨어져 있다면 왕복 교통비까지 같이 계산해 보세요.`
+  ]});
+
+  blocks.push({h: pickp('stay.budget.h.value', [
+    F=>`가성비 점수로 보기`,
+    F=>`평점·리뷰 가성비`,
+    F=>`돈값을 하는 숙소일까`
+  ], F), ps:[
+    F.rv!=null ? `평점은 ${F.rv}점(10점 만점)${F.reviews? ', 리뷰 '+F.reviews+'건':''}입니다.${F.rnote? ' ('+F.rnote+')' : ''}` : `평점은 아직 확인되지 않았어요.`,
+    F.sc.length ? `항목별 점수는 ${F.scoreLine}입니다.${F.scMap && F.scMap.value!=null ? ' 가성비 점수는 '+F.scMap.value+'점이에요.' : ''}` : `세부 평점 4항목은 아직 확인되지 않았어요.`
+  ]});
+
+  blocks.push({h: pickp('stay.budget.h.tip', [
+    F=>`예약 꿀팁`,
+    F=>`조금이라도 아끼는 방법`,
+    F=>`예약 타이밍`
+  ], F), ps:[
+    pickp('stay.budget.tip', [
+      F=>`· 날짜를 하루라도 옮겨 보면 같은 방도 가격이 달라져요.\n· 조식 포함·취소 불가 요금을 나란히 비교해 보세요.\n· 확인일(${F.priceCheckedAt||'미상'}) 기준 가격이라 결제 직전에 다시 확인하세요.`,
+      F=>`· 최저가 기록(${F.priceFrom||'미확인'})과 현재 표시가를 비교해 보세요.\n· 성수기엔 미리 잡고, 비수기엔 날짜를 유연하게 보세요.\n· 플랫폼 쿠폰·카드 할인을 적용한 최종 금액을 비교하세요.`,
+      F=>`· 같은 숙소라도 판매처에 따라 가격이 달라요. 비교표를 보고 고르세요.\n· 세금·서비스 요금 포함 여부를 결제 화면에서 확인하세요.\n· 무료 취소 요금이면 일단 잡아 두고 가격을 지켜보는 것도 방법이에요.`
+    ], F)
+  ]});
+
+  blocks.push({h: pickp('stay.budget.h.end', [
+    F=>`정리하면`,
+    F=>`한 줄 결론`,
+    F=>`이런 분께 추천`
+  ], F), ps:[
+    pickp('stay.budget.end', [
+      F=>`정리하면 ${it.name}${P.eun(it.name)} ${F.priceNote?F.priceNote+' 기준 ':''}${F.price}${F.weak? '이고, '+F.weak+P.eun(F.weak)+' 감안해야 해요' : '으로 가격 대비 무난한 숙소입니다'}.`,
+      F=>`${F.rv!=null? '평점 '+F.rv+'점, ':''}${F.price}${F.pb.length>=2? ', 최저가 '+F.pb[0].p : ''}. ${F.weak? '단점은 '+F.weak+'.' : ''} 아래 링크에서 날짜별 최종 금액을 확인하세요.`,
+      F=>`가격만 보면 ${F.price}. 여기에 위치·평점까지 따져보고 예약 전에 한 번 더 비교해 보세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx:1, tpl:'budget'};
+};
+
+STAY_TPL.qa = function(it, F){
+  const titles = pvN('stay.qa.titles', [
+    F=>`${it.name} Q&A | ${it.city} 숙소 고민 한 번에 해결`,
+    F=>`${it.name} 괜찮을까? 자주 묻는 질문 7가지`,
+    F=>`${it.city} ${it.name}, 질문으로 정리한 숙소 정보`,
+    F=>`${it.name} 예약 전 Q&A — 위치·객실·가격·단점`,
+    F=>`${it.name} 어떤 숙소인가요? 질문으로 푸는 후기`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  blocks.push({h: pickp('stay.qa.h0', [
+    F=>`Q. ${it.name}, 어떤 숙소인가요?`,
+    F=>`Q. ${it.city} ${it.name}는 어떤 곳이에요?`,
+    F=>`Q. 한 줄로 소개하면요?`
+  ], F), ps:[
+    pickp('stay.qa.a0', [
+      F=>`A. ${it.city}의 ${F.locShort||it.city} 쪽에 있는 ${F.grade? F.grade+' 숙소' : '숙소'}입니다. ${ratingTxt(F)}이고, ${F.hasPrice? '1박 '+F.price+'부터 봤어요.' : '가격은 날짜에 따라 달라요.'}`,
+      F=>`A. ${F.locShort||it.city}에 자리한 ${it.name}입니다. ${F.nameLocal? '현지 이름은 '+F.nameLocal+'이고, ' : ''}${ratingTxt(F)}이에요.`,
+      F=>`A. ${F.grade? F.grade+'으로 표기된 ' : ''}${it.city} 숙소 ${it.name}입니다. ${ratingTxt(F)}이고 ${F.hasPrice? '기준 요금은 1박 '+F.price+'입니다.' : '요금은 날짜별로 확인해야 해요.'}`
+    ], F)
+  ]});
+  blocks.push({h: pickp('stay.qa.h1', [
+    F=>`Q. 위치는 편한가요?`,
+    F=>`Q. 역에서 얼마나 걸려요?`,
+    F=>`Q. 주변 이동은 편한가요?`
+  ], F), ps:[
+    `A. ${F.locShort? F.locShort+'. ' : ''}${F.loc}.`,
+    F.hasWalk ? `A. 도보 거리로 표기되어 있어 움직이기 편해요. 큰 짐이 있다면 출구를 미리 확인하세요.` : `A. 역·터미널에서 떨어져 있을 수 있어 이동 수단을 미리 정해 두세요.`
+  ]});
+  blocks.push({h: pickp('stay.qa.h2', [
+    F=>`Q. 객실은 넓고 깨끗한가요?`,
+    F=>`Q. 방은 어떤 타입인가요?`,
+    F=>`Q. 객실 상태는 어때요?`
+  ], F), ps:[
+    `A. ${F.room}.`,
+    F.sc.length ? `A. 청결도 점수는 ${F.scMap.clean!=null? F.scMap.clean+'점':'미확인'}입니다. 전체 항목은 ${F.scoreLine}.` : `A. 세부 평점은 아직 확인되지 않았어요. 최신 리뷰에서 객실 상태를 확인해 보세요.`,
+    F.weak ? `A. 참고로 ${F.weak}.` : ''
+  ].filter(Boolean)});
+  blocks.push({h: pickp('stay.qa.h3', [
+    F=>`Q. 조식·수영장·온천이 있나요?`,
+    F=>`Q. 부대시설은 어떤 게 있어요?`,
+    F=>`Q. 조식은 나오나요?`
+  ], F), ps:[
+    `A. ${F.facil}.`,
+    F.tags.length ? `A. 확인된 키워드는 ${tagTxt(F)}입니다.` : '',
+    `A. 운영 시간·요금은 체크인할 때 확인하세요.`
+  ].filter(Boolean)});
+  blocks.push({h: pickp('stay.qa.h4', [
+    F=>`Q. 가격은 얼마나 하나요?`,
+    F=>`Q. 어디서 예약하는 게 저렴한가요?`,
+    F=>`Q. 1박 요금은요?`
+  ], F), ps:[
+    F.hasPrice ? `A. 기준 1박 ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.' : ''}` : `A. 정확한 요금은 날짜를 넣어 확인해야 합니다.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+    F.pb.length>=2 ? `A. ${F.pb.length}곳 비교 시 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : (F.pb.length===1 ? `A. ${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : `A. 플랫폼 비교 가격은 아직 없어요.`),
+    F.priceFrom ? `A. 확인된 최저가 기록은 ${F.priceFrom}입니다.` : '',
+    F.priceCheckedAt ? `A. ${F.priceCheckedAt} 기준으로 확인한 값이에요.` : ''
+  ].filter(Boolean)});
+  const priceBlockIdx = blocks.length - 1;
+  blocks.push({h: pickp('stay.qa.h5', [
+    F=>`Q. 아쉬운 점은 없나요?`,
+    F=>`Q. 단점은요?`,
+    F=>`Q. 미리 알아야 할 점이 있나요?`
+  ], F), ps:[
+    F.weak ? `A. ${F.weak}.` : `A. 단점 정보는 아직 충분하지 않아요. 최신 리뷰를 확인해 보세요.`,
+    F.low ? `A. 점수로 보면 ${F.low.label}이 ${F.low.v}점으로 상대적으로 낮아요.` : ''
+  ].filter(Boolean)});
+  blocks.push({h: pickp('stay.qa.h6', [
+    F=>`Q. 예약 전에 꼭 확인할 것은요?`,
+    F=>`Q. 최종 체크리스트`,
+    F=>`Q. 그래서 묵을 만한가요?`
+  ], F), ps:[
+    pickp('stay.qa.a6', [
+      F=>`A. 취소·환불 규정, 조식 포함 여부, 세금 포함 여부를 확인하세요. ${F.weak? '그리고 '+F.weak+'도 감안하세요.' : ''}`,
+      F=>`A. ${F.locShort||it.city} 동선과 ${F.priceNote?F.priceNote+' 요금 조건, ':''}그리고 공식 사진 ${F.photoN}장을 보고 판단하세요.`,
+      F=>`A. 정리하면 ${F.top? F.top.label+' 강점, ':''}${F.weak? F.weak+P.eun(F.weak)+' 주의' : '위치와 가격이 균형 잡힌 숙소'}입니다. 링크에서 날짜별 요금을 확인하세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx, tpl:'qa'};
+};
+
+STAY_TPL.summary = function(it, F){
+  const titles = pvN('stay.summary.titles', [
+    F=>`${it.name} 1분 요약 | ${it.city} 숙소 한눈에`,
+    F=>`${it.name} 핵심만 1분 정리 (${F.locShort||it.city})`,
+    F=>`${it.city} 여행 동선으로 본 ${it.name}`,
+    F=>`${it.name} 3줄 요약 + 일정 동선`,
+    F=>`시간 없을 때 보는 ${it.name} 요약`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  const sumLines = [
+    F=>`· 위치: ${F.locShort||it.city}${F.loc? ' — '+F.loc : ''}`,
+    F=>`· 평점: ${F.rv!=null? F.rv+'/10' : '미확인'}${F.reviews? ' (리뷰 '+F.reviews+'건)' : ''}${F.rnote? ' ('+F.rnote+')' : ''}`,
+    F=> F.sc.length ? `· 세부 평점: ${F.scoreLine}` : '',
+    F=>`· 가격: 1박 ${F.price}${F.priceNote? ' ('+F.priceNote+')' : ''}${F.priceFrom? ' · 최저가 기록 '+F.priceFrom : ''}`,
+    F=> F.pb.length ? `· 가격 비교: ${F.pb.map(x=>x.p+' '+money(x.v)).join(' / ')}${F.priceByNote? ' ('+F.priceByNote+')' : ''}` : '',
+    F=>`· 객실: ${F.room}`,
+    F=>`· 시설: ${F.facil}`,
+    F=> (F.nameLocal||F.grade) ? `· 현지명·등급: ${[F.nameLocal, F.grade].filter(Boolean).join(' · ')}` : '',
+    F=>`· 주의: ${F.weak||'미확인'}`
+  ].map(fn=>fn(F)).filter(Boolean).join('\n');
+  blocks.push({h: pickp('stay.summary.h1', [
+    F=>`1분 요약`, F=>`3줄 핵심 요약`, F=>`먼저 요약부터`
+  ], F), ps:[sumLines, pickp('stay.summary.verdict', [
+    F=>`한 줄 결론: ${F.locShort||it.city} 동선이면 ${P.eun(F.top? F.top.label+' 점수가 높은 '+it.name : it.name)} 무난한 선택이에요.`,
+    F=>`한 줄 결론: ${F.weak? F.weak+P.eun(F.weak)+' 감안하고, ' : ''}${F.hasPrice? F.price+' 가격대에서 '+(F.top? F.top.label+P.eul(F.top.label)+' 우선한다면' : '위치를 우선한다면') : '날짜를 정해 가격을 비교해 보세요'}.`,
+    F=>`한 줄 결론: ${F.rv!=null? '평점 '+F.rv+'점, ':''}${F.locShort||it.city} 중심 일정이라면 후보로 충분해요.`
+  ], F)]});
+  blocks.push({h: pickp('stay.summary.h2', [
+    F=>`이렇게 움직이면 편해요 (예시 동선)`,
+    F=>`하루 동선 예시`,
+    F=>`일정에 넣는다면`
+  ], F), ps:[
+    pickp('stay.summary.route', [
+      F=>`· 아침: 숙소에서 출발 준비${F.tags.includes('조식')? ' (조식 가능)' : ''}\n· 오전: ${it.city} 주요 일정\n· 점심: 숙소 근처에서 식사 후 잠깐 짐 풀기\n· 오후: ${it.city} 나머지 일정\n· 저녁: ${F.locShort||it.city} 쪽으로 복귀`,
+      F=>`· 아침: ${F.locShort||it.city}에서 출발\n· 오전: 가까운 명소부터 돌기\n· 점심: 숙소 쪽으로 돌아와 식사·휴식\n· 오후: 이동이 적은 일정으로 마무리\n· 저녁: 숙소 근처에서 저녁 후 복귀`
+    ], F)
+  ]});
+  blocks.push({h: pickp('stay.summary.h3', [
+    F=>`예약 전 체크리스트`,
+    F=>`빠진 것 없는지 체크`,
+    F=>`마지막 체크`
+  ], F), ps:[
+    `· 객실: ${F.room}`,
+    F.tags.length ? `· 시설: ${tagTxt(F)}` : `· 시설: ${F.facil}`,
+    F.weak ? `· 단점: ${F.weak}` : `· 단점: 미확인 — 최신 리뷰 확인`,
+    F.pb.length ? `· 가격: ${priceByTxt(F)}${F.priceByNote? ' ('+F.priceByNote+')' : ''}` : (F.priceCheckedAt ? `· 가격 확인일: ${F.priceCheckedAt}` : '')
+  ].filter(Boolean)});
+  blocks.push({h: pickp('stay.summary.h4', [
+    F=>`한 줄 정리`, F=>`그래서 추천?`, F=>`마무리`
+  ], F), ps:[
+    pickp('stay.summary.end', [
+      F=>`${it.city}에서 ${F.locShort||it.city} 동선을 짠다면 ${it.name}${P.eul(it.name)} 후보에 올려 두고 날짜별 요금만 비교해 보세요.`,
+      F=>`${F.weak? F.weak+P.eun(F.weak)+' 미리 알고, ' : ''}${F.hasPrice? F.price+' 가격 확인 후 예약하세요.' : '링크에서 날짜를 넣어 요금을 확인하세요.'}`,
+      F=>`정리하면 위치와 ${F.top?F.top.label:'평점'}이 강점이고, ${F.weak? '단점은 '+F.weak+'.' : '무난한 선택이에요.'}`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx:0, tpl:'summary'};
+};
+
+/* ═══════════════════════════════════════════════════════════
+   단일 투어·입장권·패키지 글 — 템플릿 6종
+   ═══════════════════════════════════════════════════════════ */
+const TOUR_TPL = {};
+
+TOUR_TPL.review = function(it, F){
+  const kw = F.kw;
+  const titles = pvN('tour.review.titles', [
+    F=>`${it.name} 예약 전 정리 | 가격·포함·소요시간`,
+    F=>`${it.name}, ${F.price}부터 — ${it.city}에서 쓸 만할까`,
+    F=>`${it.name} 후기 대신 읽는 체크리스트 4가지`,
+    F=>`${it.city} ${kw} ${it.name} 솔직 정리 — 가격·포함 내역`,
+    F=>`${it.name} 예약 전에 볼 것 | ${F.locShort||it.city}`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    pickp('tour.review.i1', [
+      F=>`${it.city}에서 ${kw}${P.eul(kw)} 고민하고 있다면, 예약 전에 볼 것은 네 가지입니다. 가격, 포함 내역, 소요 시간, 픽업 여부예요. ${it.name}${P.eun(it.name)} 여기서 하나씩 정리해 드릴게요.`,
+      F=>`${it.city} 일정에 ${it.name}${P.eul(it.name)} 넣을지 고민 중이라면, ${kw} 고를 때 제가 먼저 보는 기준부터 정리했습니다.`,
+      F=>`${it.name}${P.eul(it.name)} 찾아보고 있다면 이 글 하나로 정리해 드릴게요. 가격부터 포함 내역, 소요 시간, 주의할 점까지 순서대로 봅니다.`,
+      F=>`${it.city}에서 ${kw} 하나 고를 때 이름만 보고 고르면 나중에 아쉬울 수 있어요. ${it.name}${P.eun(it.name)} ${F.locShort||it.city} 기준으로 움직이기 좋은지부터 볼게요.`
+    ], F),
+    pickp('tour.review.i2', [
+      F=>`결론부터 말하면 ${F.locShort||it.loc} 기준으로 움직이면 하루 일정이 깔끔하게 정리됩니다.`,
+      F=>`핵심은 가격과 포함 내역이에요. 같은 코스라도 무엇이 포함되는지에 따라 체감 가격이 달라집니다.`,
+      F=>`아래에서 가격·포함·소요 시간·주의점을 하나씩 짚어 볼게요.`
+    ], F)
+  ]});
+
+  blocks.push({h: pickp('tour.review.h.price', [
+    F=>`가격과 포함 내역`, F=>`얼마고 뭐가 포함되나요`, F=>`가격·포함 정리`, F=>`비용 체크`
+  ], F), ps:[
+    F.hasPrice ? `1인 ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.' : ''}` : `가격은 아직 확인되지 않았어요.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+    F.includes ? `포함: ${F.includes}.` : '',
+    F.facil ? `${F.facil}.` : '',
+    F.tags.length ? `키워드로 보면 ${tagTxt(F)}입니다.` : '',
+    F.priceFrom ? `확인된 최저가 기록은 ${F.priceFrom}입니다.` : '',
+    F.pb.length>=2 ? `${F.pb.length}곳 비교 시 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : (F.pb.length===1 ? `${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : ''),
+    F.priceCheckedAt ? `가격은 ${F.priceCheckedAt} 기준으로 확인한 값이에요.` : ''
+  ].filter(Boolean)});
+  const priceBlockIdx = blocks.length - 1;
+
+  blocks.push({h: pickp('tour.review.h.time', [
+    F=>`소요 시간과 픽업`, F=>`일정과 만나는 곳`, F=>`진행 방식`, F=>`어디서 만나나요`
+  ], F), ps:[
+    F.duration ? `소요 시간은 ${F.duration}입니다.` : `소요 시간은 상품 페이지에서 확인하세요.`,
+    F.loc ? `집결·픽업은 ${F.loc}.` : `집결 장소는 상품 페이지에서 확인하세요.`,
+    F.locShort ? `한 줄로 보면 ${F.locShort}입니다.` : ''
+  ].filter(Boolean)});
+
+  blocks.push({h: pickp('tour.review.h.rate', [
+    F=>`평점과 리뷰`, F=>`다녀온 사람들 평가`, F=>`리뷰 체크`
+  ], F), ps:[
+    F.rv!=null ? `평점은 ${F.rv}점(10점 만점)${F.reviews? ', 리뷰 '+F.reviews+'건':''}입니다.${F.rnote? ' ('+F.rnote+')' : ''}` : `평점은 아직 확인되지 않았어요. 상품 페이지의 최신 후기를 보세요.`,
+    F.reviews ? `리뷰가 ${F.reviews}건이면 어느 정도 검증된 상품으로 봐도 됩니다.` : `리뷰 수가 적으면 후기 내용을 꼼꼼히 읽어 보세요.`
+  ]});
+
+  blocks.push({h: pickp('tour.review.h.check', [
+    F=>`예약 전 체크`, F=>`놓치기 쉬운 주의점`, F=>`이런 점은 조심하세요`, F=>`예약 전 확인`
+  ], F), ps:[
+    F.weak ? pickp('tour.review.weak', [
+      F=>`${F.weak}.`,
+      F=>`주의할 점은 ${F.weak}이라는 겁니다.`,
+      F=>`예약 전에 알아 두면 좋은 건 ${F.weak}입니다.`
+    ], F) : `취소 규정과 최소 인원을 확인하세요.`,
+    `취소 규정과 최소 인원은 예약 전에 꼭 확인하세요. 모객 인원이 안 차면 취소되는 상품도 있습니다.`,
+    `성수기에는 마감이 빠르니 날짜가 정해졌다면 먼저 잡아 두는 편이 좋습니다.`
+  ]});
+
+  blocks.push({h: pickp('tour.review.h.end', [
+    F=>`이런 분께 맞아요`, F=>`이 상품이 맞는 사람`, F=>`정리하면`
+  ], F), ps:[
+    pickp('tour.review.list', [
+      F=>`· ${it.city}에서 ${kw}를 고민하는 분\n· ${F.locShort||it.city} 동선으로 움직일 분\n· ${F.includes? '포함 내역을 꼼꼼히 비교하는 분' : '가격을 먼저 보는 분'}`,
+      F=>`· ${tourTag(it)}\n· ${F.duration? F.duration+' 일정으로 계획 중인 분' : '반나절·하루 일정을 찾는 분'}\n· ${F.rv!=null? '평점 '+F.rv+'점 상품을 찾는 분' : '리뷰를 보고 고르는 분'}`
+    ], F),
+    F.weak ? `${F.weak} 부분만 감안하면 ${it.name}${P.eun(it.name)} ${it.city}에서 충분히 비교해 볼 만해요.` : `아래 링크에서 날짜와 옵션을 넣어 최종 가격을 확인하세요.`
+  ]});
+  return {titles, blocks, priceBlockIdx, tpl:'review'};
+};
+
+TOUR_TPL.spec = function(it, F){
+  const kw = F.kw;
+  const titles = pvN('tour.spec.titles', [
+    F=>`${it.name} 스펙 정리 | 가격·포함·소요시간 한눈에`,
+    F=>`${it.name} 비교표 — ${it.city} ${kw} 기본 정보`,
+    F=>`${it.city} ${kw} ${it.name}, 숫자로 보기`,
+    F=>`${it.name} 한 장 정리 (${F.price})`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    pickp('tour.spec.i', [
+      F=>`${it.name}${P.eul(it.name)} 검색하고 있다면, 예약 전에 확인할 스펙을 표로 정리했습니다.`,
+      F=>`${it.city} ${kw} ${it.name}의 가격·포함 내역·소요 시간·평점을 한 번에 정리했어요.`,
+      F=>`${it.name}${P.eun(it.name)} 어떤 ${kw}인지 사실만 뽑아 표로 먼저 보여 드립니다.`
+    ], F)
+  ]});
+  const rows = [
+    ['종류', `${kindLabel(it)} · ${it.platform}`],
+    ['가격', F.hasPrice ? `${F.price}${F.priceNote? ' · '+F.priceNote:''}` : '가격 확인 필요'],
+    ['포함 내역', F.includes],
+    ['소요 시간', F.duration],
+    ['집결·픽업', [F.locShort, F.loc].filter(Boolean).join(' · ')],
+    ['특징·시설', F.facil],
+    ['평점', F.rv!=null ? `${F.rv}/10${F.reviews? ' · 리뷰 '+F.reviews+'건':''}${F.rnote? ' ('+F.rnote+')':''}` : '미확인'],
+    ['플랫폼 비교', F.pb.length ? priceByTxt(F) : ''],
+    ['최저가 기록', F.priceFrom],
+    ['가격 확인일', F.priceCheckedAt],
+    ['공식 사진', F.photoN ? `${F.photoN}장${F.labels.length? ' ('+F.labels.join(', ')+')':''}` : '없음'],
+    ['주의할 단점', F.weak]
+  ].concat(F.detail.map(d=>[d.label, d.v]));
+  blocks.push({h: pickp('tour.spec.h1', [
+    F=>`한눈에 보는 스펙`, F=>`기본 정보 표`, F=>`예약 전 한 장 정리`
+  ], F), ps:[pickp('tour.spec.tintro', [
+    F=>`표부터 훑고 궁금한 항목만 아래 설명을 이어서 보세요.`,
+    F=>`확인된 값만 적었고, 비어 있는 항목은 표시해 두었습니다.`
+  ], F)], table: kvTable(['항목','내용'], rows)});
+  blocks.push({h: pickp('tour.spec.h2', [
+    F=>`가격·포함 내역 상세`, F=>`비용과 포함 내역`, F=>`얼마고 뭐가 들어 있나요`
+  ], F), ps:[
+    F.hasPrice ? `1인 ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.' : ''}` : `가격은 상품 페이지에서 확인하세요.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+    F.includes ? `포함 내역은 ${F.includes}.` : '',
+    F.pb.length>=2 ? `${F.pb.length}곳 비교 시 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : (F.pb.length===1 ? `${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : ''),
+    F.priceCheckedAt ? `가격 확인일은 ${F.priceCheckedAt}입니다.` : ''
+  ].filter(Boolean), table: F.pb.length ? kvTable(['플랫폼','확인가'], F.pb.map(x=>[x.p, money(x.v)])) : null});
+  const priceBlockIdx = blocks.length - 1;
+  blocks.push({h: pickp('tour.spec.h3', [
+    F=>`일정·소요 시간`, F=>`진행 정보`, F=>`시간과 장소`
+  ], F), ps:[
+    `소요 시간은 ${F.duration||'상품 페이지 확인'}.`,
+    `집결·픽업은 ${F.loc||'상품 페이지 확인'}.`,
+    F.facil ? `특징: ${F.facil}.` : ''
+  ].filter(Boolean)});
+  blocks.push({h: pickp('tour.spec.h4', [
+    F=>`평점·리뷰`, F=>`리뷰 요약`, F=>`평가`
+  ], F), ps:[
+    F.rv!=null ? `평점은 ${F.rv}점(10점 만점)${F.reviews? ', 리뷰 '+F.reviews+'건':''}입니다.${F.rnote? ' ('+F.rnote+')' : ''}` : `평점은 아직 확인되지 않았습니다.`
+  ]});
+  blocks.push({h: pickp('tour.spec.h5', [
+    F=>`예약 전 체크리스트`, F=>`주의할 점`, F=>`체크할 것`
+  ], F), ps:[
+    F.weak ? `· 주의: ${F.weak}` : `· 주의: 단점 정보는 아직 확인되지 않았습니다.`,
+    `· 취소·환불 규정, 최소 인원 확인`,
+    `· 공식 사진 ${F.photoN}장${F.photoSrc? ' (출처: '+F.photoSrc+')':''}`
+  ]});
+  blocks.push({h: pickp('tour.spec.h6', [F=>`한 줄 결론`, F=>`정리`, F=>`이런 분께`], F), ps:[
+    pickp('tour.spec.end', [
+      F=>`정리하면 ${it.city}에서 ${F.locShort||it.city} 기준으로 움직이고 ${F.includes? '포함 내역을 중시하는 분' : '가격을 중시하는 분'}에게 맞는 ${kw}입니다.`,
+      F=>`${F.rv!=null? '평점 '+F.rv+'점, ':''}${F.price}${F.weak? ', 단점은 '+F.weak:''}. 이 조건을 감안하고 비교해 보세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx, tpl:'spec'};
+};
+
+TOUR_TPL.family = function(it, F){
+  const kw = F.kw;
+  const titles = pvN('tour.family.titles', [
+    F=>`${it.city} 아이와 함께 ${it.name} — 가족 ${kw} 체크`,
+    F=>`${it.name} 가족 후기 | 아이와 가기 전에 볼 것`,
+    F=>`아이 동반 ${it.city} ${kw} ${it.name} 괜찮을까?`,
+    F=>`${it.name} 가족 체크 — 소요시간·집결·주의점`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  blocks.push({h: pickp('tour.family.h1', [
+    F=>`아이와 함께 가도 될까요?`, F=>`가족 기준으로 본 첫인상`, F=>`아이 동반 ${kw} 체크`
+  ], F), ps:[
+    pickp('tour.family.i', [
+      F=>`${it.city}에 아이와 함께 간다면 ${kw}는 이동 시간과 집결 장소가 제일 중요해요. ${it.name}${P.eul(it.name)} 가족 기준으로 정리해 봤습니다.`,
+      F=>`아이와 함께 ${it.city}에서 ${kw}${P.eul(kw)} 찾고 있다면, ${it.name}${P.eun(it.name)} 어떤지 아이 동반 기준으로 볼게요.`,
+      F=>`${it.name}${P.eul(it.name)} 아이와 함께 이용할 수 있을지 궁금하다면 아래 항목을 먼저 확인하세요.`
+    ], F),
+    `${ratingTxt(F)}입니다.`
+  ]});
+  blocks.push({h: pickp('tour.family.h2', [
+    F=>`아이와 하루 일정, 시간은 괜찮을까요?`, F=>`소요 시간·집결지`, F=>`이동 시간 체크`
+  ], F), ps:[
+    F.duration ? `소요 시간은 ${F.duration}입니다. 아이 컨디션에 따라 긴 일정일 수 있으니 중간 휴식 여부를 확인하세요.` : `소요 시간은 상품 페이지에서 확인하세요.`,
+    F.loc ? `집결·픽업은 ${F.loc}.` : `집결 장소는 상품 페이지에서 확인하세요.`,
+    F.locShort ? `한 줄로 보면 ${F.locShort}입니다.` : '',
+    F.weak ? `아이 동반 시 주의할 점은 ${F.weak}.` : ''
+  ].filter(Boolean)});
+  blocks.push({h: pickp('tour.family.h3', [
+    F=>`뭐가 포함돼 있나요?`, F=>`식사·입장료 포함 여부`, F=>`포함 내역`
+  ], F), ps:[
+    F.includes ? `포함 내역은 ${F.includes}.` : '',
+    F.facil ? `${F.facil}.` : '',
+    F.tags.length ? `키워드는 ${tagTxt(F)}입니다.` : '',
+    `아이 식사·유아 요금·유모차 동반 가능 여부는 예약 전에 문의하세요.`
+  ].filter(Boolean)});
+  blocks.push({h: pickp('tour.family.h4', [
+    F=>`가족 기준 가격`, F=>`가격은 얼마인가요`, F=>`요금 정리`
+  ], F), ps:[
+    F.hasPrice ? `1인 ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.' : ''}` : `가격은 날짜·옵션에 따라 달라집니다.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+    F.priceFrom ? `확인된 최저가 기록은 ${F.priceFrom}입니다.` : '',
+    F.pb.length>=2 ? `${F.pb.length}곳 비교 시 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : (F.pb.length===1 ? `${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : ''),
+    `아이 요금은 나이·키 기준으로 다를 수 있어요. 예약 화면에서 인원을 넣고 확인하세요.`
+  ].filter(Boolean)});
+  const priceBlockIdx = blocks.length - 1;
+  blocks.push({h: pickp('tour.family.h5', [
+    F=>`부모가 챙길 포인트`, F=>`이런 점은 조심하세요`, F=>`예약 전 체크`
+  ], F), ps:[
+    F.weak ? `· ${F.weak}` : `· 단점 정보는 아직 부족해요. 최신 리뷰를 확인하세요.`,
+    `· 취소 규정·최소 인원 확인`,
+    F.locShort ? `· ${F.locShort} 기준으로 전날 이동 동선 짜기` : ''
+  ].filter(Boolean)});
+  blocks.push({h: pickp('tour.family.h6', [
+    F=>`가족 여행 한 줄 정리`, F=>`이런 가족에게 맞아요`, F=>`정리`
+  ], F), ps:[
+    pickp('tour.family.end', [
+      F=>`정리하면 ${it.name}${P.eun(it.name)} ${F.duration? F.duration+' 일정으로 아이와 움직여 볼 수 있는 '+kw : '아이와 함께 고려해 볼 만한 '+kw}입니다. ${F.weak? F.weak+' 부분은 미리 챙기세요.' : ''}`,
+      F=>`· ${it.city}에서 아이와 짧게 다닐 가족\n· ${F.includes? '포함 내역이 많은 상품을 원하는 가족' : '가격과 시간을 같이 보는 가족'}\n· ${F.rv!=null? '평점 '+F.rv+'점 상품을 찾는 가족' : '리뷰를 보고 고르는 가족'}`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx, tpl:'family'};
+};
+
+TOUR_TPL.budget = function(it, F){
+  const kw = F.kw;
+  const titles = pvN('tour.budget.titles', [
+    F=>`${it.name} 가격 정리 | ${F.price}, 포함 내역까지`,
+    F=>`${it.name} 가성비 체크 — 예약 전에 아낄 것`,
+    F=>`${it.city} ${kw} ${it.name} 최저가·꿀팁`,
+    F=>`${it.name} 1인 ${F.price}부터 · 숨은 비용 체크`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  blocks.push({h: pickp('tour.budget.h1', [
+    F=>`가격부터 결론`, F=>`얼마면 이용할 수 있나요`, F=>`가격 한눈에`
+  ], F), ps:[
+    F.hasPrice ? pickp('tour.budget.i', [
+      F=>`${it.name}${P.eun(it.name)} 1인 ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.' : ''} 가격과 포함 내역, 추가 비용을 차례로 볼게요.`,
+      F=>`가격부터 말하면 1인 ${F.price}부터 봤어요.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+      F=>`${it.city}에서 가성비를 따진다면 ${it.name}. 기준 가격은 ${F.price}이고${F.priceNote? ' '+F.priceNote : ''}, 포함 내역을 같이 보겠습니다.`
+    ], F) : pickp('tour.budget.i0', [
+      F=>`${it.name}의 확정 가격은 아직 나오지 않았어요. 추가 비용과 포함 내역을 먼저 정리했습니다.`,
+      F=>`${it.city} ${kw} ${it.name}${P.eun(it.name)} 옵션·날짜별로 가격이 달라요. 이 글에서는 가격 변동 요인을 정리합니다.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('tour.budget.h2', [
+    F=>`플랫폼별 최저가 비교`, F=>`어디서 예약하는 게 쌀까`, F=>`가격 비교표`
+  ], F), ps:[
+    F.pb.length>=2 ? `${F.pb.length}곳을 비교하면 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : (F.pb.length===1 ? `${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : `플랫폼별 비교 가격은 아직 없습니다.`),
+    F.priceFrom ? `확인된 최저가 기록은 ${F.priceFrom}입니다.` : '',
+    F.priceCheckedAt ? `가격 확인일은 ${F.priceCheckedAt}입니다. 표시가는 수시로 바뀌니 결제 직전에 확인하세요.` : `표시가는 수시로 바뀌니 결제 직전에 확인하세요.`
+  ].filter(Boolean), table: F.pb.length ? kvTable(['플랫폼','확인가'], F.pb.map(x=>[x.p, money(x.v)])) : null});
+  blocks.push({h: pickp('tour.budget.h3', [
+    F=>`이 가격에 뭐가 포함돼 있나요`, F=>`포함 내역`, F=>`포함과 불포함`
+  ], F), ps:[
+    F.includes ? `포함 내역은 ${F.includes}.` : '',
+    F.facil ? `${F.facil}.` : '',
+    F.duration ? `소요 시간은 ${F.duration}입니다.` : '',
+    F.locShort ? `집결은 ${F.locShort}${F.loc? ' — '+F.loc : ''}입니다.` : (F.loc ? `집결은 ${F.loc}입니다.` : ''),
+    F.tags.length ? `키워드는 ${tagTxt(F)}입니다.` : '',
+    `옵션·날짜에 따라 포함 내역이 달라질 수 있어요. 예약 화면에서 확인하세요.`
+  ].filter(Boolean)});
+  blocks.push({h: pickp('tour.budget.h4', [
+    F=>`숨은 추가 비용 체크`, F=>`싸 보여도 더 나오는 돈`, F=>`예약 전에 확인할 비용`
+  ], F), ps:[
+    F.weak ? `확인된 주의점은 ${F.weak}입니다.` : `주의점 정보는 아직 부족해요. 최신 리뷰를 확인하세요.`,
+    `개인 경비·팁·음료 등이 별도인 경우가 있으니 상품 페이지에서 확인하세요.`,
+    `취소 규정과 최소 인원도 함께 확인하세요.`
+  ]});
+  blocks.push({h: pickp('tour.budget.h5', [
+    F=>`평점·리뷰로 본 가성비`, F=>`리뷰 체크`, F=>`돈값을 할까`
+  ], F), ps:[
+    F.rv!=null ? `평점은 ${F.rv}점(10점 만점)${F.reviews? ', 리뷰 '+F.reviews+'건':''}입니다.${F.rnote? ' ('+F.rnote+')' : ''}` : `평점은 아직 확인되지 않았어요.`
+  ]});
+  blocks.push({h: pickp('tour.budget.h6', [
+    F=>`예약 꿀팁`, F=>`조금이라도 아끼는 방법`, F=>`예약 타이밍`
+  ], F), ps:[
+    pickp('tour.budget.tip', [
+      F=>`· 날짜를 하루라도 옮겨 보면 같은 상품도 가격이 달라져요.\n· 취소 가능 옵션과 최저가 옵션을 나란히 비교해 보세요.\n· 확인일(${F.priceCheckedAt||'미상'}) 기준 가격이라 결제 직전에 다시 확인하세요.`,
+      F=>`· 최저가 기록(${F.priceFrom||'미확인'})과 현재 표시가를 비교해 보세요.\n· 성수기는 미리, 비수기는 유연하게 날짜를 보세요.\n· 판매처 쿠폰을 적용한 최종 금액을 비교하세요.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('tour.budget.h7', [
+    F=>`정리하면`, F=>`한 줄 결론`, F=>`이런 분께 추천`
+  ], F), ps:[
+    pickp('tour.budget.end', [
+      F=>`정리하면 ${it.name}${P.eun(it.name)} ${F.price}${F.includes? ', 포함 내역은 '+F.includes : ''}${F.weak? ', 주의점은 '+F.weak : ''}인 ${kw}입니다.`,
+      F=>`가격만 보면 ${F.price}. ${F.rv!=null? '평점 '+F.rv+'점, ':''}${F.weak? '단점은 '+F.weak+'.' : ''} 아래 링크에서 날짜별 최종 금액을 확인하세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx:1, tpl:'budget'};
+};
+
+TOUR_TPL.qa = function(it, F){
+  const kw = F.kw;
+  const titles = pvN('tour.qa.titles', [
+    F=>`${it.name} Q&A | ${it.city} ${kw} 고민 한 번에 해결`,
+    F=>`${it.name} 괜찮을까? 자주 묻는 질문 정리`,
+    F=>`${it.city} ${kw} ${it.name}, 질문으로 정리`,
+    F=>`${it.name} 예약 전 Q&A — 가격·포함·소요시간`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  blocks.push({h: pickp('tour.qa.h0', [
+    F=>`Q. ${it.name}, 어떤 ${kw}인가요?`, F=>`Q. 한 줄로 소개하면요?`, F=>`Q. ${it.city}에서 어떤 ${kw}인가요?`
+  ], F), ps:[
+    pickp('tour.qa.a0', [
+      F=>`A. ${it.city}의 ${kw}입니다. ${F.duration? '소요 시간은 '+F.duration+'이고, ':''}${ratingTxt(F)}이에요.`,
+      F=>`A. ${F.locShort||it.loc} 기준으로 움직이는 ${kw}입니다. ${ratingTxt(F)}이고 ${F.hasPrice? '1인 '+F.price+'입니다.' : '가격은 날짜별로 달라요.'}`,
+      F=>`A. ${it.name}${P.eun(it.name)} ${F.includes? F.includes+' 등이 포함된 '+kw : it.city+' '+kw}입니다.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('tour.qa.h1', [
+    F=>`Q. 가격은 얼마고 뭐가 포함되나요?`, F=>`Q. 얼마예요?`, F=>`Q. 포함 내역은요?`
+  ], F), ps:[
+    F.hasPrice ? `A. 1인 ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.' : ''}` : `A. 가격은 상품 페이지에서 확인하세요.${F.priceNote? ' '+F.priceNote+'.' : ''}`,
+    F.includes ? `A. 포함: ${F.includes}.` : '',
+    F.facil ? `A. ${F.facil}.` : '',
+    F.pb.length>=2 ? `A. ${F.pb.length}곳 비교 시 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : (F.pb.length===1 ? `A. ${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : ''),
+    F.priceFrom ? `A. 확인된 최저가 기록은 ${F.priceFrom}입니다.` : '',
+    F.priceCheckedAt ? `A. ${F.priceCheckedAt} 기준으로 확인한 값이에요.` : ''
+  ].filter(Boolean)});
+  const priceBlockIdx = blocks.length - 1;
+  blocks.push({h: pickp('tour.qa.h2', [
+    F=>`Q. 몇 시간 걸리고 어디서 만나나요?`, F=>`Q. 소요 시간과 집결 장소는요?`, F=>`Q. 어디서 출발하나요?`
+  ], F), ps:[
+    F.duration ? `A. 소요 시간은 ${F.duration}입니다.` : `A. 소요 시간은 상품 페이지에서 확인하세요.`,
+    F.loc ? `A. 집결·픽업은 ${F.loc}.` : `A. 집결 장소는 상품 페이지에서 확인하세요.`,
+    F.locShort ? `A. 한 줄로 보면 ${F.locShort}입니다.` : ''
+  ].filter(Boolean)});
+  blocks.push({h: pickp('tour.qa.h3', [
+    F=>`Q. 아이와 함께 가도 되나요?`, F=>`Q. 가족이랑 가도 괜찮을까요?`, F=>`Q. 아이 동반은요?`
+  ], F), ps:[
+    `A. ${tourTag(it)==='아이와 함께라면' ? '아이·가족 동반에 맞는 상품으로 소개되어 있어요. 아이 연령·요금은 예약 전에 확인하세요.' : '아이 동반 가능 여부와 연령·요금은 예약 전에 상품 페이지에서 확인하세요.'}`,
+    F.weak ? `A. 참고로 ${F.weak}.` : `A. 단점 정보는 아직 부족해요. 최신 리뷰를 확인하세요.`
+  ]});
+  blocks.push({h: pickp('tour.qa.h4', [
+    F=>`Q. 예약 전에 주의할 점은요?`, F=>`Q. 아쉬운 점은 없나요?`, F=>`Q. 꼭 확인할 것은요?`
+  ], F), ps:[
+    F.weak ? `A. ${F.weak}.` : `A. 주의점 정보는 아직 충분하지 않아요.`,
+    `A. 취소·환불 규정과 최소 인원을 확인하세요.`
+  ]});
+  blocks.push({h: pickp('tour.qa.h5', [
+    F=>`Q. 그래서 예약할 만한가요?`, F=>`Q. 최종 체크리스트`, F=>`Q. 정리하면요?`
+  ], F), ps:[
+    pickp('tour.qa.a5', [
+      F=>`A. ${F.locShort||it.city} 동선과 ${F.includes? '포함 내역, ':''}${F.weak? F.weak+'을 감안' : '가격'}하면 비교해 볼 만합니다.`,
+      F=>`A. 정리하면 ${F.rv!=null? '평점 '+F.rv+'점, ':''}${F.price}${F.weak? ', 주의점은 '+F.weak:''}입니다. 링크에서 날짜를 넣어 확인하세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx, tpl:'qa'};
+};
+
+TOUR_TPL.summary = function(it, F){
+  const kw = F.kw;
+  const titles = pvN('tour.summary.titles', [
+    F=>`${it.name} 1분 요약 | ${it.city} ${kw} 한눈에`,
+    F=>`${it.name} 핵심만 1분 정리`,
+    F=>`${it.city} 일정으로 본 ${it.name}`,
+    F=>`${it.name} 3줄 요약 + 예시 일정`
+  ].map(fn=>fn(F)), 3);
+  const blocks = [];
+  blocks.push({h: pickp('tour.summary.h1', [F=>`1분 요약`, F=>`3줄 핵심 요약`, F=>`먼저 요약부터`], F), ps:[
+    [
+      `· 종류: ${kindLabel(it)} (${it.platform})`,
+      `· 가격: 1인 ${F.price}${F.priceNote? ' ('+F.priceNote+')' : ''}${F.priceFrom? ' · 최저가 기록 '+F.priceFrom : ''}`,
+      F.pb.length ? `· 가격 비교: ${F.pb.map(x=>x.p+' '+money(x.v)).join(' / ')}${F.priceByNote? ' ('+F.priceByNote+')' : ''}` : '',
+      `· 포함: ${F.includes||F.facil||'상품 페이지 확인'}`,
+      `· 특징·시설: ${F.facil||'상품 페이지 확인'}`,
+      `· 소요 시간: ${F.duration||'상품 페이지 확인'}`,
+      `· 집결: ${F.locShort? F.locShort+' — ':''}${F.loc||'상품 페이지 확인'}`,
+      `· 평점: ${F.rv!=null? F.rv+'/10' : '미확인'}${F.reviews? ' (리뷰 '+F.reviews+'건)' : ''}${F.rnote? ' ('+F.rnote+')' : ''}`,
+      `· 주의: ${F.weak||'미확인'}`
+    ].filter(Boolean).join('\n'),
+    pickp('tour.summary.verdict', [
+      F=>`한 줄 결론: ${F.locShort||it.city} 동선으로 움직인다면 ${it.name}${P.i(it.name)} 무난한 선택이에요.`,
+      F=>`한 줄 결론: ${F.weak? F.weak+P.eun(F.weak)+' 감안하고, ' : ''}${F.hasPrice? F.price+' 가격대에서 '+((F.includes?'포함 내역이':it.city+' 일정이')+' 맞는다면') : '날짜를 정해 가격을 비교해 보세요'}.`,
+      F=>`한 줄 결론: ${F.rv!=null? '평점 '+F.rv+'점, ':''}${F.duration? F.duration+' 일정이라면 ' : ''}후보로 충분해요.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('tour.summary.h2', [
+    F=>`이렇게 움직이면 편해요 (예시 일정)`, F=>`하루 일정 예시`, F=>`일정에 넣는다면`
+  ], F), ps:[
+    pickp('tour.summary.route', [
+      F=>`· 출발: ${F.locShort||it.city}에서 집결\n· 진행: ${F.duration||'상품 페이지의 소요 시간대로'} 진행\n· 복귀: 일정 종료 후 ${it.city}로 복귀해 저녁 일정`,
+      F=>`· 오전: 집결 장소로 이동\n· 낮: ${it.name} 진행\n· 저녁: 복귀 후 ${it.city} 저녁 일정`
+    ], F)
+  ]});
+  blocks.push({h: pickp('tour.summary.h3', [
+    F=>`예약 전 체크리스트`, F=>`빠진 것 없는지 체크`, F=>`마지막 체크`
+  ], F), ps:[
+    `· 포함 내역: ${F.includes||F.facil||'상품 페이지 확인'}`,
+    F.weak ? `· 주의: ${F.weak}` : `· 주의: 미확인 — 최신 리뷰 확인`,
+    F.pb.length ? `· 가격: ${priceByTxt(F)}${F.priceByNote? ' ('+F.priceByNote+')' : ''}` : (F.priceCheckedAt ? `· 가격 확인일: ${F.priceCheckedAt}` : '')
+  ].filter(Boolean)});
+  blocks.push({h: pickp('tour.summary.h4', [F=>`한 줄 정리`, F=>`그래서 추천?`, F=>`마무리`], F), ps:[
+    pickp('tour.summary.end', [
+      F=>`${it.city}에서 ${F.locShort||it.city} 동선을 짠다면 ${it.name}${P.eul(it.name)} 후보에 올려 두고 날짜별 가격만 비교해 보세요.`,
+      F=>`${F.weak? F.weak+P.eun(F.weak)+' 미리 알고, ' : ''}${F.hasPrice? F.price+' 가격 확인 후 예약하세요.' : '링크에서 날짜를 넣어 가격을 확인하세요.'}`,
+      F=>`정리하면 ${F.duration? F.duration+' 일정, ':''}${F.includes? F.includes+', ':''}${F.weak? '단점은 '+F.weak+'.' : '무난한 선택이에요.'}`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx:0, tpl:'summary'};
+};
+
+/* ═══════════════════════════════════════════════════════════
+   A·B 비교 글 — 템플릿 6종
+   ═══════════════════════════════════════════════════════════ */
+const PAIR_TPL = {};
+
+function pairCommon(a, b){
+  const FA = buildFacts(a), FB = buildFacts(b);
+  const va = FA.hasPrice ? FA.bp.v : null, vb = FB.hasPrice ? FB.bp.v : null;
+  const cheaper = (va!=null && vb!=null) ? (va<=vb ? a : b) : null;
+  const diff = (va!=null && vb!=null) ? Math.abs(va-vb) : null;
+  const kw = FA.kw === FB.kw ? FA.kw : '상품';
+  const kids = [a,b].some(x=>tourTag(x)==='아이와 함께라면');
+  return {FA, FB, va, vb, cheaper, diff, kw, kids};
+}
+function pairTable(a, b, rowsExtra){
+  const {FA, FB} = pairCommon(a,b);
+  const c = (x)=>x || '-';
+  const rows = [
+    ['가격', `${FA.price}${FA.priceNote?` (${FA.priceNote})`:''}`, `${FB.price}${FB.priceNote?` (${FB.priceNote})`:''}`],
+    ['평점', FA.rv!=null? `${FA.rv}/10${FA.reviews?` (리뷰 ${FA.reviews})`:''}${FA.rnote?` (${FA.rnote})`:''}` : '-', FB.rv!=null? `${FB.rv}/10${FB.reviews?` (리뷰 ${FB.reviews})`:''}${FB.rnote?` (${FB.rnote})`:''}` : '-'],
+    ['포함', c(FA.includes||FA.facil), c(FB.includes||FB.facil)],
+    ['소요시간', c(FA.duration), c(FB.duration)],
+    ['집결·픽업', c([FA.locShort, FA.loc].filter(Boolean).join(' · ')), c([FB.locShort, FB.loc].filter(Boolean).join(' · '))],
+    ['주의할 점', c(FA.weak), c(FB.weak)]
+  ];
+  if(rowsExtra) rowsExtra.forEach(r=>rows.push(r));
+  return {head:['구분', a.name, b.name], rows};
+}
+function pairAB(a, FA, b, FB, key, tpl){
+  const lead = pickp('pair.'+tpl+'.lead.'+key, [
+    F=>`가격은 ${FA.price}${FA.priceNote? ' ('+FA.priceNote+')':''}, 평점은 ${FA.rv!=null? FA.rv+'/10':'미확인'}${FA.reviews? ' (리뷰 '+FA.reviews+'건)':''}입니다.`,
+    F=>`${FA.price}${FA.priceNote? ' ('+FA.priceNote+')':''} · ${FA.duration||'소요 시간 미확인'} · 평점 ${FA.rv!=null? FA.rv+'점':'미확인'}입니다.`,
+    F=>`${FA.includes? '포함 내역은 '+FA.includes+'. ' : ''}평점은 ${FA.rv!=null? FA.rv+'점':'미확인'}${FA.reviews? ', 리뷰 '+FA.reviews+'건':''}입니다.`
+  ], {});
+  return [
+    lead,
+    FA.includes ? `포함 내역: ${FA.includes}.` : (FA.facil ? `${FA.facil}.` : `포함 내역은 상품 페이지에서 확인하세요.`),
+    `소요 시간은 ${FA.duration||'상품 페이지 확인'}, 집결은 ${FA.loc||'상품 페이지 확인'}.`,
+    FA.facil ? `특징·시설: ${FA.facil}.` : '',
+    FA.weak ? `주의할 점은 ${FA.weak}.` : ''
+  ].filter(Boolean);
+}
+
+PAIR_TPL.review = function(a, b){
+  const {FA, FB, cheaper, diff, kw, kids} = pairCommon(a, b);
+  const F = {};
+  const titles = pvN('pair.review.titles', [
+    `${a.name} vs ${b.name}, 가격·포함내역 비교`,
+    `${a.city} ${kw} 고민 끝 — ${a.name} vs ${b.name} 한눈에 정리`,
+    `${a.name} vs ${b.name} 뭐가 다를까? 가격·소요시간·픽업 비교`,
+    `${a.name} vs ${b.name} — ${diff? money(diff)+' 차이':'가격·구성'} 비교`,
+    `${a.name} vs ${b.name} — 어느 쪽이 나에게 맞을까`
+  ], 3);
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    pickp('pair.review.i1', [
+      F=>`${a.city}에서 ${kw}를 고를 때 가장 많이 비교하는 두 개가 ${a.name}${P.wa(a.name)} ${b.name}입니다. 결론부터 말하면 ${cheaper? `가격은 ${cheaper.name}${P.i(cheaper.name)} ${money(diff)} 더 낮고, ` : ''}${kids? '아이와 함께라면 키즈·가족 상품, 어른끼리라면 액티비티가 많은 쪽입니다' : '포함 내역에서 갈립니다'}.`,
+      F=>`${a.name}${P.wa(a.name)} ${b.name}, 이름만 보면 비슷해 보이지만 가격과 포함 내역이 꽤 다릅니다. 둘을 나란히 놓고 비교해 봤어요.`,
+      F=>`${a.city} ${kw} 두 개를 놓고 고민 중이라면, ${a.name} vs ${b.name} 차이를 항목별로 정리했습니다.`,
+      F=>`${a.name}${P.wa(a.name)} ${b.name}${P.eul(b.name)} 같은 날짜 기준으로 놓고 비교했습니다. 고르기 전에 한 번 훑어보세요.`
+    ], F),
+    pickp('pair.review.i2', [
+      F=>`같은 곳을 다녀와도 포함된 것이 다릅니다. 아래 표로 먼저 보고, 자세한 건 본문에서 이어서 확인하세요.`,
+      F=>`표부터 보시면 차이가 한눈에 들어옵니다. 그 아래에서 A와 B를 같은 순서로 풀어 드려요.`,
+      F=>`먼저 비교표로 핵심만 잡고, 각 상품의 자세한 내용을 이어서 읽어 보세요.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('pair.review.h.table', [F=>`한눈에 비교`, F=>`비교표 먼저 보기`, F=>`A vs B 요약표`], F), table: pairTable(a,b)});
+  blocks.push({h:`${a.name} — ${pickp('pair.review.h.a', [F=>`가격부터 포함까지`, F=>`먼저 A 상품`, F=>`A 상품 체크`], F)}`, ps: pairAB(a, FA, '', null, 'a', 'review')});
+  blocks.push({h:`${b.name} — ${pickp('pair.review.h.b', [F=>`같은 순서로`, F=>`이번엔 B 상품`, F=>`B 상품 체크`], F)}`, ps: pairAB(b, FB, '', null, 'b', 'review')});
+  blocks.push({h: pickp('pair.review.h.end', [F=>`결론`, F=>`어떤 걸 고를까`, F=>`취향별 결론`], F), ps:[
+    pickp('pair.review.c1', [
+      F=>`정리하면 이래요. ${cheaper? `가격만 보면 ${cheaper.name}입니다. 차이는 ${diff?money(diff):'크지 않습니다'}.` : `두 상품 가격은 날짜별로 달라서 상품 페이지에서 확인하세요.`}`,
+      F=>`결론부터 말하면 ${cheaper? `가격은 ${cheaper.name}${P.i(cheaper.name)} ${diff?money(diff)+' 더 낮고, ':''}` : ''}${kids? '아이와 함께라면 가족 친화 상품이 편합니다.' : '포함 내역과 소요 시간에서 갈립니다.'}`,
+      F=>`둘 다 장단점이 분명해요. ${cheaper? `가격만 보면 ${cheaper.name}. ` : ''}시간과 포함 내역을 더 중요하게 보신다면 아래 체크리스트로 골라 보세요.`
+    ], F),
+    `「${tourTag(a)} ${a.name}, ${tourTag(b)} ${b.name}」`,
+    pickp('pair.review.c2', [
+      F=>`예약 전에 취소 규정과 최소 인원은 꼭 확인하세요. 모객 인원이 안 차면 취소되는 상품도 있습니다.`,
+      F=>`취소·환불 규정과 최소 인원, 옵션별 가격 차이를 확인하고 결제하세요.`,
+      F=>`두 상품 모두 날짜·옵션에 따라 가격이 달라지니 결제 직전에 한 번 더 확인하세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx:2, tpl:'review'};
+};
+
+PAIR_TPL.spec = function(a, b){
+  const {FA, FB, cheaper, diff, kw} = pairCommon(a,b);
+  const titles = pvN('pair.spec.titles', [
+    `${a.name} vs ${b.name} — 스펙 비교표`,
+    `${kw} 비교표 | ${a.name} vs ${b.name}`,
+    `${a.name} vs ${b.name}, 항목별 비교 정리`,
+    `${a.name} vs ${b.name} 가격·평점·포함 한눈에`,
+    `${a.name} vs ${b.name} 한 장 비교표`
+  ], 3);
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    pickp('pair.spec.i', [
+      F=>`${a.name}${P.wa(a.name)} ${b.name}${P.eul(b.name)} 같은 표에 놓고 비교했습니다. 확인된 값만 적었어요.`,
+      F=>`${a.city} ${kw} 두 개를 항목별 표로 정리했습니다. 가격부터 평점·포함 내역·주의점까지 한 번에 보세요.`,
+      F=>`예약 전에 비교할 항목을 표 하나로 묶었습니다. 숫자가 다른 칸만 눈여겨보세요.`,
+      F=>`${a.name} vs ${b.name}, 표로 먼저 비교하고 각 상품의 상세만 아래에서 확인하세요.`
+    ], {})
+  ]});
+  const extraRows = [
+    ['부대시설·특징', (FA.facil||'').slice(0,90), (FB.facil||'').slice(0,90)],
+    ['가격 비교', FA.pb.length>1? priceByTxt(FA) : (FA.pb.length===1? FA.pb[0].p+' '+money(FA.pb[0].v):'-'), FB.pb.length>1? priceByTxt(FB) : (FB.pb.length===1? FB.pb[0].p+' '+money(FB.pb[0].v):'-')]
+  ];
+  blocks.push({h: pickp('pair.spec.h1', [F=>`항목별 비교표`, F=>`한눈에 보는 비교표`, F=>`스펙 비교표`], {}), ps:[
+    pickp('pair.spec.t1', [
+      F=>`${cheaper? `가격 차이는 ${diff? money(diff) : '크지 않음'}입니다.` : `가격은 날짜별로 달라서 상품 페이지에서 확인하세요.`} 아래 개별 정리도 이어서 보세요.`,
+      F=>`표에서 다른 칸만 먼저 보세요. ${cheaper? `가격은 ${cheaper.name}${P.i(cheaper.name)} 낮습니다.` : ''}`,
+      F=>`가격·평점·포함 내역을 나란히 놓았습니다. 각 상품의 자세한 설명은 아래에 이어집니다.`
+    ], {})
+  ], table: pairTable(a, b, extraRows)});
+  blocks.push({h:`${a.name} — ${pickp('pair.spec.ha', [F=>`상세 스펙`, F=>`A 상품 상세`, F=>`한눈에 정리`], {})}`, ps: pairAB(a, FA, '', null, 'a', 'spec')});
+  blocks.push({h:`${b.name} — ${pickp('pair.spec.hb', [F=>`상세 스펙`, F=>`B 상품 상세`, F=>`같은 항목으로 정리`], {})}`, ps: pairAB(b, FB, '', null, 'b', 'spec')});
+  blocks.push({h: pickp('pair.spec.h2', [F=>`한 줄 결론`, F=>`정리`, F=>`예약 전 체크`], {}), ps:[
+    pickp('pair.spec.end', [
+      F=>`정리하면 ${cheaper? `가격은 ${cheaper.name}.` : '가격은 날짜별로 확인하세요.'} 포함 내역과 소요 시간을 표에서 비교해 고르면 됩니다.`,
+      F=>`${a.name}${P.eun(a.name)} ${FA.weak? FA.weak+P.eun(FA.weak)+' 주의, ' : ''}${b.name}${P.eun(b.name)} ${FB.weak? FB.weak+P.eun(FB.weak)+' 주의' : '무난함'}. 표를 보고 우선순위에 맞게 고르세요.`,
+      F=>`취소·환불 규정과 최소 인원은 예약 전에 꼭 확인하세요.`
+    ], {})
+  ]});
+  return {titles, blocks, priceBlockIdx:1, tpl:'spec'};
+};
+
+PAIR_TPL.family = function(a, b){
+  const {FA, FB, cheaper, diff, kw, kids} = pairCommon(a,b);
+  const titles = pvN('pair.family.titles', [
+    `아이와 함께 ${a.name} vs ${b.name} — 가족 기준 비교`,
+    `${a.name} vs ${b.name}, 아이 동반은 어느 쪽?`,
+    `가족 ${kw} 비교 | ${a.name} vs ${b.name}`,
+    `${a.city} 아이와 함께 ${a.name} vs ${b.name} 체크`,
+    `아이 동반 ${a.name} vs ${b.name} — 시간·집결·주의점`
+  ], 3);
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    pickp('pair.family.i', [
+      F=>`${a.name}${P.wa(a.name)} ${b.name}${P.eul(b.name)} 아이와 함께 간다면 무엇을 보고 골라야 할까요. 소요 시간, 집결 장소, 주의점 위주로 비교했습니다.`,
+      F=>`아이와 함께 ${a.city}에서 ${kw}를 고른다면 두 상품 중 어느 쪽이 편할지 정리해 봤어요.`,
+      F=>`가족 여행 기준으로 ${a.name}${P.wa(a.name)} ${b.name}${P.eul(b.name)} 비교했습니다. 아이가 힘들어할 만한 부분부터 보세요.`,
+      F=>`${a.city}에 아이와 함께 간다면 ${a.name} vs ${b.name} 중 어떤 게 나을까요? 가족 기준으로 따져 봤습니다.`
+    ], {})
+  ]});
+  blocks.push({h: pickp('pair.family.h1', [F=>`가족 기준 비교표`, F=>`아이 동반 비교표`, F=>`한눈에 보는 가족 기준`], {}), ps:[
+    pickp('pair.family.t1', [
+      F=>`아이 동반 가능 여부, 소요 시간, 주의점을 먼저 보세요.`,
+      F=>`표에서 ${kids? '아이 동반 가능 쪽' : '시간과 주의점'}을 먼저 확인하세요.`,
+      F=>`가족이면 이동 시간과 집결 장소가 제일 중요해요. 표로 먼저 비교합니다.`
+    ], {})
+  ], table: pairTable(a, b, [
+    ['아이 동반', tourTag(a), tourTag(b)],
+    ['시간 여유', FA.duration||'-', FB.duration||'-']
+  ])});
+  blocks.push({h:`${a.name} — ${pickp('pair.family.ha', [F=>`아이와 함께라면`, F=>`A 상품 가족 체크`, F=>`A 상품 살펴보기`], {})}`, ps: [
+    pickp('pair.family.la', [
+      F=>`${FA.duration? '소요 시간은 '+FA.duration+'입니다. ' : ''}${FA.locShort? FA.locShort+' 기준으로 움직입니다.' : ''}`,
+      F=>`${FA.duration? FA.duration+' 일정이에요. ' : ''}집결은 ${FA.loc||'상품 페이지 확인'}입니다.`
+    ], {}),
+    FA.includes? `포함: ${FA.includes}.`:'', FA.facil? `특징: ${FA.facil}.`:'',
+    FA.rv!=null? `평점은 ${FA.rv}점${FA.reviews? ' (리뷰 '+FA.reviews+'건)':''}.${FA.rnote? ' ('+FA.rnote+')':''}`:'',
+    FA.weak? `주의: ${FA.weak}.`:''
+  ].filter(Boolean)});
+  blocks.push({h:`${b.name} — ${pickp('pair.family.hb', [F=>`아이와 함께라면`, F=>`B 상품 가족 체크`, F=>`B 상품 살펴보기`], {})}`, ps: [
+    pickp('pair.family.lb', [
+      F=>`${FB.duration? '소요 시간은 '+FB.duration+'입니다. ' : ''}${FB.locShort? FB.locShort+' 기준으로 움직입니다.' : ''}`,
+      F=>`${FB.duration? FB.duration+' 일정이에요. ' : ''}집결은 ${FB.loc||'상품 페이지 확인'}입니다.`
+    ], {}),
+    FB.includes? `포함: ${FB.includes}.`:'', FB.facil? `특징: ${FB.facil}.`:'',
+    FB.rv!=null? `평점은 ${FB.rv}점${FB.reviews? ' (리뷰 '+FB.reviews+'건)':''}.${FB.rnote? ' ('+FB.rnote+')':''}`:'',
+    FB.weak? `주의: ${FB.weak}.`:''
+  ].filter(Boolean)});
+  blocks.push({h: pickp('pair.family.h2', [F=>`${a.name} vs ${b.name} 가족 결론`, F=>`가족 여행 선택 가이드`, F=>`어느 쪽을 고를까`], {}), ps:[
+    pickp('pair.family.end', [
+      F=>`정리하면 ${kids? '아이 동반 태그가 붙은 쪽을 우선 보세요. 아이 연령에 맞춰 고르면 됩니다.' : '두 상품 모두 아이 동반 정보는 예약 전에 확인하세요.'} ${cheaper? `가격은 ${cheaper.name}${P.i(cheaper.name)} ${diff?money(diff)+' 더 낮습니다.':''}` : ''}`,
+      F=>`가족 기준으로는 ${FA.duration? FA.duration+' '+a.name : a.name} vs ${FB.duration? FB.duration+' '+b.name : b.name}. 이동 시간이 짧고 주의점이 적은 쪽을 고르세요.`,
+      F=>`아이 컨디션을 생각하면 이동이 짧고 주의점이 적은 쪽이 낫습니다. 취소 규정도 함께 확인하세요.`
+    ], {})
+  ]});
+  return {titles, blocks, priceBlockIdx:2, tpl:'family'};
+};
+
+PAIR_TPL.budget = function(a, b){
+  const {FA, FB, cheaper, diff, kw} = pairCommon(a,b);
+  const titles = pvN('pair.budget.titles', [
+    `${a.name} vs ${b.name} 가격 비교 | 어디가 쌀까`,
+    `${a.name} vs ${b.name} 가성비 대결`,
+    `${a.name} vs ${b.name}, ${diff?money(diff)+' 차이':'가격·포함'} 비교`,
+    `${a.name} vs ${b.name} 최저가·포함 내역 비교`,
+    `${a.name} vs ${b.name} 돈값 비교`
+  ], 3);
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    pickp('pair.budget.i', [
+      F=>`가격부터 비교해 보면 ${cheaper? `${cheaper.name}${P.i(cheaper.name)} ${diff?money(diff)+' 더 낮아요.' : '같은 가격대예요.'}` : '두 상품 모두 날짜별 가격이 달라요.'} 다만 포함 내역과 추가 비용까지 봐야 진짜 가성비가 나옵니다.`,
+      F=>`${a.name} vs ${b.name}, 싼 것만 고르면 나중에 추가 비용이 붙을 수 있어요. 가격과 포함 내역을 같이 비교했습니다.`,
+      F=>`가격 차이부터 보고, 포함 내역과 숨은 비용까지 따져 봤습니다.`,
+      F=>`${a.city} ${kw} 두 개, 어디가 더 가성비인지 가격표부터 펼쳐 볼게요.`
+    ], {})
+  ]});
+  blocks.push({h: pickp('pair.budget.h1', [F=>`가격·포함 비교표`, F=>`가격 비교표`, F=>`얼마 차이일까`], {}), ps:[
+    pickp('pair.budget.t1', [
+      F=>`${cheaper? `가격 차이는 ${diff?money(diff):'크지 않음'}. ` : ''}같은 칸끼리 비교해 보세요.`,
+      F=>`표시가와 포함 내역을 나란히 놓았습니다.`,
+      F=>`가격만이 아니라 포함 내역과 주의점도 같이 보세요.`
+    ], {})
+  ], table: pairTable(a, b, [
+    ['가격 비교', FA.pb.length? priceByTxt(FA)+(FA.priceByNote? ' ('+FA.priceByNote+')':''):'-', FB.pb.length? priceByTxt(FB)+(FB.priceByNote? ' ('+FB.priceByNote+')':''):'-']
+  ])});
+  blocks.push({h:`${a.name} — ${pickp('pair.budget.ha', [F=>`가성비 체크`, F=>`A 상품 비용`, F=>`A 상품 가성비`], {})}`, ps:[
+    pickp('pair.budget.la', [
+      F=>`1인 ${FA.price}${FA.priceNote? ' ('+FA.priceNote+')':''}. ${FA.includes? '포함: '+FA.includes+'.':''}`,
+      F=>`${FA.price} · ${FA.includes? FA.includes+'.' : (FA.facil? FA.facil+'.':'')}`
+    ], {}),
+    FA.priceFrom? `최저가 기록은 ${FA.priceFrom}입니다.`:'',
+    FA.pb.length? `판매처 비교: ${priceByTxt(FA)}.${FA.priceByNote? ' '+FA.priceByNote+'.':''}`:'',
+    FA.weak? `추가 비용·주의: ${FA.weak}.`:''
+  ].filter(Boolean)});
+  blocks.push({h:`${b.name} — ${pickp('pair.budget.hb', [F=>`가성비 체크`, F=>`B 상품 비용`, F=>`B 상품 가성비`], {})}`, ps:[
+    pickp('pair.budget.lb', [
+      F=>`1인 ${FB.price}${FB.priceNote? ' ('+FB.priceNote+')':''}. ${FB.includes? '포함: '+FB.includes+'.':''}`,
+      F=>`${FB.price} · ${FB.includes? FB.includes+'.' : (FB.facil? FB.facil+'.':'')}`
+    ], {}),
+    FB.priceFrom? `최저가 기록은 ${FB.priceFrom}입니다.`:'',
+    FB.pb.length? `판매처 비교: ${priceByTxt(FB)}.${FB.priceByNote? ' '+FB.priceByNote+'.':''}`:'',
+    FB.weak? `추가 비용·주의: ${FB.weak}.`:''
+  ].filter(Boolean)});
+  blocks.push({h: pickp('pair.budget.h2', [F=>`예약 꿀팁과 결론`, F=>`예약 타이밍`, F=>`정리하면`], {}), ps:[
+    pickp('pair.budget.end', [
+      F=>`가격만 보면 ${cheaper? cheaper.name : '날짜별로 확인'}. ${cheaper? `차이는 ${diff?money(diff):'크지 않음'}. `:''}포함 내역과 추가 비용을 합쳐 비교한 뒤 결정하세요.`,
+      F=>`정리하면 ${cheaper? `${cheaper.name}${P.i(cheaper.name)} 가격은 낮고, ` : ''}${FA.weak&&FB.weak? '주의점까지 감안해 고르세요.' : '포함 내역을 확인하고 고르세요.'}`,
+      F=>`날짜를 바꿔 가격을 한 번 더 보고, 취소 가능 옵션과 최저가 옵션을 비교해 결정하세요.`
+    ], {})
+  ]});
+  return {titles, blocks, priceBlockIdx:1, tpl:'budget'};
+};
+
+PAIR_TPL.qa = function(a, b){
+  const {FA, FB, cheaper, diff, kw} = pairCommon(a,b);
+  const titles = pvN('pair.qa.titles', [
+    `${a.name} vs ${b.name} Q&A | 어느 걸 골라야 할까`,
+    `${a.name} vs ${b.name}, 질문으로 정리한 비교`,
+    `${a.name} vs ${b.name} 고민 해결 — 자주 묻는 질문`,
+    `${a.name} vs ${b.name} 뭐가 달라요? Q&A`,
+    `${a.name} vs ${b.name} 선택 가이드 Q&A`
+  ], 3);
+  const blocks = [];
+  blocks.push({h: pickp('pair.qa.q0', [F=>`Q. ${a.name}${P.wa(a.name)} ${b.name}, 뭐가 달라요?`, F=>`Q. 두 상품 차이가 뭔가요?`, F=>`Q. 한 줄로 비교하면요?`], {}), ps:[
+    pickp('pair.qa.a0', [
+      F=>`A. 가격·포함 내역·소요 시간에서 갈립니다. ${cheaper? `가격만 보면 ${cheaper.name}${P.i(cheaper.name)} ${diff?money(diff)+' 더 낮아요.' : '낮아요.'}` : '가격은 날짜별로 달라요.'} 아래 표로 먼저 비교해 보세요.`,
+      F=>`A. ${cheaper? `가격은 ${cheaper.name} 쪽이 낮고, ` : ''}포함 내역과 소요 시간은 표에서 비교하면 한눈에 보입니다.`,
+      F=>`A. 둘 다 ${a.city} ${kw}인데 가격·평점·포함 내역이 다릅니다. 아래 비교표를 먼저 보세요.`
+    ], {})
+  ]});
+  blocks.push({h: pickp('pair.qa.q1', [F=>`Q. 한눈에 비교표`, F=>`Q. 표로 비교하면요?`, F=>`Q. 항목별 비교표`], {}), table: pairTable(a,b)});
+  blocks.push({h: pickp('pair.qa.qa', [F=>`Q. ${a.name}${P.eun(a.name)} 어떤가요?`, F=>`Q. A 상품은 어때요?`, F=>`Q. ${a.name} 자세히 알려 주세요`], {}), ps:[
+    pickp('pair.qa.aa', [
+      F=>`A. ${FA.price}${FA.priceNote? ' ('+FA.priceNote+')':''}, ${FA.includes? '포함 '+FA.includes+'.' : (FA.facil? FA.facil+'.':'')} 소요 시간 ${FA.duration||'상품 페이지 확인'}, 집결 ${FA.loc||'상품 페이지 확인'}. ${FA.weak? '주의점은 '+FA.weak+'.':''}`,
+      F=>`A. ${FA.locShort||it_city(a)} 기준 ${FA.price}. ${FA.duration? FA.duration+' 일정이고, ':''}${FA.weak? '주의점은 '+FA.weak+'.':'특징은 '+FA.facil+'.'}`
+    ], {}),
+    FA.rv!=null? `평점은 ${FA.rv}점${FA.reviews? ' (리뷰 '+FA.reviews+'건)':''}입니다.${FA.rnote? ' ('+FA.rnote+')':''}`:'',
+    FA.pb.length? `가격 비교: ${priceByTxt(FA)}.${FA.priceByNote? ' '+FA.priceByNote+'.':''}`:''
+  ].filter(Boolean)});
+  blocks.push({h: pickp('pair.qa.qb', [F=>`Q. ${b.name}${P.eun(b.name)} 어떤가요?`, F=>`Q. B 상품은 어때요?`, F=>`Q. ${b.name} 자세히 알려 주세요`], {}), ps:[
+    pickp('pair.qa.ab', [
+      F=>`A. ${FB.price}${FB.priceNote? ' ('+FB.priceNote+')':''}, ${FB.includes? '포함 '+FB.includes+'.' : (FB.facil? FB.facil+'.':'')} 소요 시간 ${FB.duration||'상품 페이지 확인'}, 집결 ${FB.loc||'상품 페이지 확인'}. ${FB.weak? '주의점은 '+FB.weak+'.':''}`,
+      F=>`A. ${FB.locShort||it_city(b)} 기준 ${FB.price}. ${FB.duration? FB.duration+' 일정이고, ':''}${FB.weak? '주의점은 '+FB.weak+'.':'특징은 '+FB.facil+'.'}`
+    ], {}),
+    FB.rv!=null? `평점은 ${FB.rv}점${FB.reviews? ' (리뷰 '+FB.reviews+'건)':''}입니다.${FB.rnote? ' ('+FB.rnote+')':''}`:'',
+    FB.pb.length? `가격 비교: ${priceByTxt(FB)}.${FB.priceByNote? ' '+FB.priceByNote+'.':''}`:''
+  ].filter(Boolean)});
+  blocks.push({h: pickp('pair.qa.q2', [F=>`Q. 그래서 어떤 걸 골라야 하나요?`, F=>`Q. 결론은요?`, F=>`Q. 최종 선택 가이드`], {}), ps:[
+    pickp('pair.qa.a2', [
+      F=>`A. ${cheaper? `가격이 우선이면 ${cheaper.name}, ` : ''}포함 내역과 시간을 우선하면 표에서 우세한 쪽을 고르세요.`,
+      F=>`A. ${FA.weak? a.name+P.eun(a.name)+' '+FA.weak+'. ' : ''}${FB.weak? b.name+P.eun(b.name)+' '+FB.weak+'. ' : ''}주의점을 감안하면 결정하기 쉬워집니다.`,
+      F=>`A. 취소 규정과 최소 인원까지 확인한 뒤 고르세요. 두 상품 모두 날짜별 가격이 다릅니다.`
+    ], {})
+  ]});
+  return {titles, blocks, priceBlockIdx:2, tpl:'qa'};
+};
+function it_city(it){ return it.city||''; }
+
+PAIR_TPL.summary = function(a, b){
+  const {FA, FB, cheaper, diff, kw} = pairCommon(a,b);
+  const titles = pvN('pair.summary.titles', [
+    `${a.name} vs ${b.name} 1분 요약`,
+    `${a.name} vs ${b.name} — 3줄로 끝내는 비교`,
+    `${a.name} vs ${b.name} 핵심 요약 + 선택 가이드`,
+    `${a.name} vs ${b.name} 빠른 비교 요약`,
+    `${a.name} vs ${b.name} 한눈에 요약`
+  ], 3);
+  const blocks = [];
+  blocks.push({h: pickp('pair.summary.h1', [F=>`1분 요약`, F=>`3줄 핵심 요약`, F=>`먼저 요약부터`], {}), ps:[
+    pickp('pair.summary.l1', [
+      F=>`${a.name}: ${FA.price} · ${FA.duration||'소요 시간 미확인'} · ${FA.includes||FA.facil||'포함 내역 확인'}\n${b.name}: ${FB.price} · ${FB.duration||'소요 시간 미확인'} · ${FB.includes||FB.facil||'포함 내역 확인'}\n→ ${cheaper? `가격은 ${cheaper.name}${P.i(cheaper.name)} ${diff?money(diff)+' 낮음':''}` : '가격은 날짜별로 확인'}`,
+      F=>`· ${a.name}: ${FA.price}${FA.rv!=null? ' · 평점 '+FA.rv:''}\n· ${b.name}: ${FB.price}${FB.rv!=null? ' · 평점 '+FB.rv:''}\n· 가격 차이: ${diff?money(diff):'날짜별 확인'}${cheaper? ' ('+cheaper.name+' 쪽이 낮음)':''}`
+    ], {})
+  ]});
+  blocks.push({h: pickp('pair.summary.h2', [F=>`한눈에 비교표`, F=>`비교표 요약`, F=>`항목별 요약`], {}), table: pairTable(a,b)});
+  blocks.push({h: pickp('pair.summary.h3', [F=>`선택 가이드`, F=>`이렇게 고르세요`, F=>`상황별 추천`], {}), ps:[
+    pickp('pair.summary.l3', [
+      F=>`· 가격 우선: ${cheaper? cheaper.name : '날짜별 비교 후 결정'}\n· 포함 내역 우선: ${FA.includes&&FB.includes? '표에서 더 많이 포함된 쪽' : '상품 페이지 비교'}\n· 시간 우선: ${FA.duration&&FB.duration? (FA.duration===FB.duration? '둘 다 동일': '더 짧은 쪽') : '상품 페이지 확인'}`,
+      F=>`· 짧은 일정: ${FA.duration&&FB.duration? (FA.duration.length<=FB.duration.length? a.name : b.name) : '소요 시간이 짧은 쪽'}\n· 비용 절약: ${cheaper? cheaper.name : '날짜별 비교'}\n· 아이 동반 힌트: ${tourTag(a)} / ${tourTag(b)}`
+    ], {})
+  ]});
+  blocks.push({h: pickp('pair.summary.h4', [F=>`한 줄 정리`, F=>`마무리`, F=>`그래서 추천?`], {}), ps:[
+    pickp('pair.summary.end', [
+      F=>`${a.name}${P.wa(a.name)} ${b.name} 사이 고민이라면 ${cheaper? '가격은 '+cheaper.name+', ' : ''}포함 내역 표를 보고 마지막 결정을 하세요.`,
+      F=>`정리하면 ${cheaper? cheaper.name+P.i(cheaper.name)+' 가격 메리트, ':''}${FA.weak||FB.weak? '주의점까지 확인하고 고르세요.' : '둘 다 비교해 볼 만합니다.'}`,
+      F=>`취소 규정까지 확인한 뒤 표에서 우선순위에 맞는 쪽을 고르세요.`
+    ], {})
+  ]});
+  return {titles, blocks, priceBlockIdx:1, tpl:'summary'};
+};
+
+/* ═══════════════════════════════════════════════════════════
+   여행 준비물(지역 공통·쇼핑커넥트) 구매 글 — 템플릿 6종
+   ═══════════════════════════════════════════════════════════ */
+const GEAR_TPL = {};
+function gearName(it){
+  const n = String(it.name||'');
+  return n.length > 44 ? n.slice(0,44).replace(/\s+\S*$/,'') + '…' : n;
+}
+
+GEAR_TPL.review = function(it, F){
+  const nm = gearName(it);
+  const titles = pvN('gear.review.titles', [
+    `${nm} — 여행 준비물로 살 만할까? 가격·구성 정리`,
+    `출발 전 체크, ${nm} 후기 대신 보는 구매 포인트`,
+    `${nm} ${F.hasPrice? F.price+'부터':'가격 확인 필요'} · 챙길까 말까`,
+    `여행 준비물 ${nm} 솔직 체크 — 구성·가격·아쉬운 점`,
+    `${nm} — 여행 준비물 구매 전 체크`
+  ], 3);
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    pickp('gear.review.i', [
+      F=>`여행 준비물은 현지에서 급하게 사면 비싸거나 원하는 게 없습니다. 이번에 비교해 둔 상품은 ${nm}입니다. 가격, 구성, 배송과 아쉬운 점 순서로 정리했습니다.`,
+      F=>`출발 전에 미리 챙겨 두면 좋은 여행 준비물을 찾다가 ${nm}${P.eul(it.name)} 봤어요. 가격과 구성이 괜찮은지 정리해 둡니다.`,
+      F=>`${nm}${P.eun(nm)} 여행 준비물로 살 만한지 확인해 봤어요. 광고 문구보다 구성과 가격, 아쉬운 점을 봤습니다.`,
+      F=>`여행 준비물 하나 고를 때도 가격과 구성, 배송을 같이 봐야 해요. ${nm}${P.eul(it.name)} 정리해 봤습니다.`
+    ], F),
+    pickp('gear.review.i2', [
+      F=>`광고 문구보다 중요한 건 내 여행 스타일에 맞는지입니다. 아래 내용을 보고 링크에서 옵션과 배송일을 확인하세요.`,
+      F=>`아래에서 가격·구성·배송·아쉬운 점을 순서대로 확인해 보세요.`,
+      F=>`구매 전에 확인할 것만 추렸습니다. 표시가와 배송일은 결제 화면에서 한 번 더 보세요.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('gear.review.h.price', [
+    F=>`가격과 구성`, F=>`얼마고 뭐가 들어 있나요`, F=>`가격·구성 정리`, F=>`뭐가 포함돼 있나요`
+  ], F), ps:[
+    F.hasPrice ? `${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.':''}` : `가격은 옵션·시즌에 따라 달라집니다.${F.priceNote? ' '+F.priceNote+'.':''}`,
+    F.facil ? `${F.facil}.` : '',
+    F.priceFrom ? `확인된 최저가 기록은 ${F.priceFrom}입니다.` : '',
+    F.pb.length>=2 ? `${F.pb.length}곳 비교 시 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.':''}` : (F.pb.length===1 ? `${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.':''}` : ''),
+    `색상·사이즈 같은 옵션에 따라 가격이 달라질 수 있으니 결제 화면에서 한 번 더 확인하세요.`
+  ].filter(Boolean)});
+  const priceBlockIdx = blocks.length - 1;
+  blocks.push({h: pickp('gear.review.h.ship', [F=>`배송과 구입`, F=>`배송은 어떻게 되나요`, F=>`어디서 사나요`], F), ps:[
+    F.loc || `배송 정보는 상품 페이지에서 확인하세요.`,
+    F.locShort ? `주문 채널은 ${F.locShort}입니다.` : '',
+    `출발일이 정해졌다면 배송 기간을 먼저 보고, 늦을 것 같으면 여유 있게 주문하세요.`
+  ].filter(Boolean)});
+  blocks.push({h: pickp('gear.review.h.weak', [F=>`아쉬운 점`, F=>`단점도 솔직하게`, F=>`구매 전 체크`], F), ps:[
+    F.weak ? `${F.weak}.` : `사이즈와 마감은 후기 사진을 보고 판단하세요.`,
+    `평점은 ${F.rv!=null? F.rv+'점(10점 만점 환산)':'확인하지 못했습니다'}${F.reviews? `, 리뷰 ${F.reviews}건`:''}${F.rnote? ' ('+F.rnote+')':''}입니다.`
+  ]});
+  blocks.push({h: pickp('gear.review.h.end', [F=>`이런 분께 맞아요`, F=>`이런 분께 추천`, F=>`정리하면`], F), ps:[
+    pickp('gear.review.list', [
+      F=>`· 여행 준비물을 미리 한 번에 사 두고 싶은 분\n· 가격과 실제 후기를 같이 보는 분\n· 출발 전에 짐을 미리 싸 두는 분`,
+      F=>`· ${it.city==='공통'? '출발 전에 준비물을 챙기려는 분' : it.city+' 여행을 준비하는 분'}\n· ${F.rv!=null? '평점 '+F.rv+'점 상품을 찾는 분' : '리뷰를 보고 고르는 분'}\n· 배송 기간을 여유 있게 두고 주문하려는 분`,
+      F=>`· 여행 준비물을 가격 비교해 사려는 분\n· ${F.weak? '단점을 미리 알고 주문하려는 분' : '구성과 배송을 같이 보는 분'}\n· 출발 전에 미리 챙겨 두려는 분`
+    ], F),
+    F.weak ? `아쉬운 점(${F.weak})까지 보고 괜찮다면 아래 구매 링크에서 옵션과 배송일을 확인하세요.` : `아래 구매 링크에서 옵션과 배송일을 확인하세요.`
+  ]});
+  return {titles, blocks, priceBlockIdx, gear:true, tpl:'review'};
+};
+
+GEAR_TPL.spec = function(it, F){
+  const nm = gearName(it);
+  const titles = pvN('gear.spec.titles', [
+    `${nm} 스펙 정리 | 여행 준비물 구매 전 체크`,
+    `${nm} — 가격·구성·평점 한눈에`,
+    `여행 준비물 ${nm} 비교표`,
+    `${nm} 한 장 정리 | 여행 준비물 스펙`
+  ], 3);
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    pickp('gear.spec.i', [
+      F=>`여행 준비물 ${nm}${P.eul(it.name)} 구매하기 전에 확인할 스펙을 표로 정리했습니다.`,
+      F=>`${nm}${P.eul(it.name)} 여행 준비물로 살지 말지, 표로 먼저 볼게요.`,
+      F=>`${nm}의 가격·구성·평점·배송을 한 장 표로 정리했습니다.`
+    ], F)
+  ]});
+  const rows = [
+    ['종류', `여행 준비물 · ${it.platform}`],
+    ['가격', `${F.price}${F.priceNote? ' · '+F.priceNote:''}`],
+    ['최저가 기록', F.priceFrom],
+    ['가격 비교', F.pb.length? priceByTxt(F)+(F.priceByNote? ' ('+F.priceByNote+')':'') : ''],
+    ['구성·특징', F.facil],
+    ['평점', F.rv!=null? `${F.rv}/10${F.reviews? ' · 리뷰 '+F.reviews+'건':''}${F.rnote? ' ('+F.rnote+')':''}`:'미확인'],
+    ['판매·배송', [F.locShort, F.loc].filter(Boolean).join(' · ')],
+    ['주의할 단점', F.weak],
+    ['공식 사진', F.photoN? `${F.photoN}장${F.labels.length? ' ('+F.labels.join(', ')+')':''}`:'없음']
+  ].concat(F.detail.map(d=>[d.label, d.v]));
+  blocks.push({h: pickp('gear.spec.h1', [F=>`한눈에 보는 스펙`, F=>`기본 정보 표`, F=>`예약 전 한 장 정리`], F), ps:[
+    pickp('gear.spec.t1', [
+      F=>`표부터 보고 궁금한 항목만 아래 설명을 보세요.`,
+      F=>`확인된 값만 표로 정리했습니다.`,
+      F=>`가격·평점·배송을 표에서 먼저 확인하세요.`
+    ], F)
+  ], table: kvTable(['항목','내용'], rows)});
+  blocks.push({h: pickp('gear.spec.h2', [F=>`가격·구성 상세`, F=>`가격과 구성`, F=>`얼마고 뭐가 들어 있나요`], F), ps:[
+    pickp('gear.spec.l2', [
+      F=> F.hasPrice ? `${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.':''}` : `가격은 상품 페이지에서 확인하세요.`,
+      F=> F.hasPrice ? `표시가는 ${F.price}${F.priceNote? ' ('+F.priceNote+')':''}입니다.` : `가격은 상품 페이지에서 확인하세요.`
+    ], F),
+    F.facil ? `구성: ${F.facil}.`:'',
+    F.priceFrom ? `확인된 최저가 기록은 ${F.priceFrom}입니다.`:'',
+    F.pb.length ? `가격 비교: ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.' : ''}` : '',
+    `옵션에 따라 가격이 달라질 수 있습니다.`
+  ].filter(Boolean)});
+  const priceBlockIdx = blocks.length - 1;
+  blocks.push({h: pickp('gear.spec.h3', [F=>`배송·구입`, F=>`배송은 어떻게 되나요`, F=>`어디서 사나요`], F), ps:[
+    F.loc || `배송 정보는 상품 페이지에서 확인하세요.`,
+    F.locShort ? `주문 채널은 ${F.locShort}입니다.` : '',
+    `출발일이 정해졌다면 배송 기간을 먼저 확인하세요.`
+  ].filter(Boolean)});
+  blocks.push({h: pickp('gear.spec.h4', [F=>`주의·평점`, F=>`아쉬운 점과 평점`, F=>`구매 전 체크`], F), ps:[
+    F.weak ? `주의할 점은 ${F.weak}.`:`단점 정보는 아직 부족해요.`,
+    `평점은 ${F.rv!=null? F.rv+'점(10점 만점)':'미확인'}${F.reviews? ', 리뷰 '+F.reviews+'건':''}${F.rnote? ' ('+F.rnote+')':''}입니다.`
+  ]});
+  blocks.push({h: pickp('gear.spec.h5', [F=>`한 줄 결론`, F=>`정리`, F=>`이런 분께`], F), ps:[
+    pickp('gear.spec.end', [
+      F=>`여행 준비물 ${nm}: ${F.price}${F.weak? ', 주의점은 '+F.weak:''}. 아래 구매 링크에서 옵션과 배송일을 확인하세요.`,
+      F=>`정리하면 ${F.price}${F.rv!=null? ', 평점 '+F.rv+'점':''}${F.weak? ', 단점은 '+F.weak:''}인 여행 준비물입니다. 아래 구매 링크에서 확인하세요.`,
+      F=>`${nm}${P.eun(nm)} 여행 준비물로 비교해 볼 만합니다. 아래 구매 링크에서 옵션과 배송일을 확인하세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx, gear:true, tpl:'spec'};
+};
+
+GEAR_TPL.family = function(it, F){
+  const nm = gearName(it);
+  const titles = pvN('gear.family.titles', [
+    `가족 여행 준비물 ${nm} — 챙길 만할까?`,
+    `아이와 여행 전 챙기는 ${nm} 체크`,
+    `여행 준비물 ${nm} 가족 기준 체크`,
+    `가족 여행 준비물 ${nm} — 구성·배송·주의점`
+  ], 3);
+  const blocks = [];
+  blocks.push({h:null, ps:[
+    pickp('gear.family.i', [
+      F=>`가족 여행 준비물로 ${nm}${P.eul(it.name)} 골라 봤어요. 아이와 함께 출발하기 전에 챙길 만한지 정리했습니다.`,
+      F=>`아이와 함께 여행 간다면 준비물을 미리 챙겨 두는 게 편해요. ${nm}${P.eul(it.name)} 가족 기준으로 봤습니다.`,
+      F=>`${nm}${P.eun(nm)} 가족 여행 준비물로 괜찮은지 구성과 배송, 주의점을 정리했습니다.`
+    ], F),
+    F.facil ? `${F.facil}.`:``
+  ].filter(Boolean)});
+  blocks.push({h: pickp('gear.family.h1', [F=>`가족이면 먼저 볼 것`, F=>`챙기기 전 체크`, F=>`아이와 여행 전 체크`], F), ps:[
+    pickp('gear.family.l1', [
+      F=> F.weak ? `주의할 점: ${F.weak}.`:`단점 정보는 아직 부족해요.`,
+      F=> F.weak ? `아쉬운 점은 ${F.weak}입니다.`:`단점 정보는 아직 부족해요. 최신 리뷰를 확인하세요.`
+    ], F),
+    `평점은 ${F.rv!=null? F.rv+'점':'미확인'}${F.reviews? ', 리뷰 '+F.reviews+'건':''}${F.rnote? ' ('+F.rnote+')':''}.`,
+    F.pb.length ? `가격 비교: ${priceByTxt(F)}${F.priceByNote? ' ('+F.priceByNote+')':''}.` : '',
+    F.loc ? `배송: ${F.loc}${F.locShort? ' ('+F.locShort+')':''}.`:`배송 정보는 상품 페이지에서 확인하세요.`
+  ].filter(Boolean)});
+  blocks.push({h: pickp('gear.family.h2', [F=>`가격·구성`, F=>`얼마고 뭐가 들어 있나요`, F=>`가격과 구성 체크`], F), ps:[
+    F.hasPrice? `${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.':''}`:`가격은 상품 페이지에서 확인하세요.`,
+    F.facil? `${F.facil}.`:'',
+    F.priceFrom ? `확인된 최저가 기록은 ${F.priceFrom}입니다.` : '',
+    `옵션·사이즈는 결제 화면에서 확인하세요.`
+  ].filter(Boolean)});
+  const priceBlockIdx = blocks.length - 1;
+  blocks.push({h: pickp('gear.family.h3', [F=>`가족 여행 한 줄 정리`, F=>`정리`, F=>`이런 가족에게`], F), ps:[
+    pickp('gear.family.end', [
+      F=>`여행 준비물 ${nm}${P.eun(nm)} ${F.weak? F.weak+P.eun(F.weak)+' 감안하고, ':''}출발 전 여유 있게 배송 받아 챙기기 좋은 품목이에요. 아래 구매 링크에서 확인하세요.`,
+      F=>`정리하면 ${F.price}${F.rv!=null? ', 평점 '+F.rv+'점':''}인 여행 준비물이에요. 출발 전에 여유 있게 주문하세요.`,
+      F=>`가족 여행 전에 챙겨 둘 만한 품목입니다. 아래 구매 링크에서 옵션과 배송일을 확인하세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx, gear:true, tpl:'family'};
+};
+
+GEAR_TPL.budget = function(it, F){
+  const nm = gearName(it);
+  const titles = pvN('gear.budget.titles', [
+    `${nm} 최저가 정리 | 여행 준비물 살까 말까`,
+    `여행 준비물 ${nm} ${F.price} · 가성비 체크`,
+    `${nm} 가격·할인·배송 꿀팁`,
+    `${nm} 여행 준비물 최저가 비교`
+  ], 3);
+  const blocks = [];
+  blocks.push({h: pickp('gear.budget.h1', [F=>`가격부터 결론`, F=>`얼마면 살 수 있나요`, F=>`가격 한눈에`], F), ps:[
+    pickp('gear.budget.i', [
+      F=>`여행 준비물 ${nm}${P.eun(nm)} ${F.hasPrice? F.price+'부터 봤어요.' : '가격은 상품 페이지에서 확인해야 해요.'}${F.priceNote? ' '+F.priceNote+'.':''} 추가 비용과 배송 조건을 같이 볼게요.`,
+      F=>`가격부터 말하면 ${nm}${P.eun(nm)} ${F.hasPrice? F.price : '가격 확인 필요'}입니다. 배송비와 옵션 가격까지 같이 볼게요.`,
+      F=>`${nm}${P.eul(it.name)} 최저가 기준으로 정리했습니다. ${F.hasPrice? F.price+'부터':'가격은 상품 페이지 확인'}입니다.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('gear.budget.h2', [F=>`가격 비교`, F=>`어디서 사는 게 쌀까`, F=>`판매처 비교`], F), ps:[
+    pickp('gear.budget.l2', [
+      F=> F.pb.length>=2? `${F.pb.length}곳 비교 시 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.':''}`:(F.pb.length===1? `${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.':''}`:`플랫폼 비교 가격은 아직 없어요.`),
+      F=> F.pb.length? `${priceByTxt(F)} 기준입니다.${F.priceByNote? ' '+F.priceByNote+'.':''}`:`플랫폼 비교 가격은 아직 없어요.`
+    ], F),
+    F.priceFrom? `확인된 최저가 기록은 ${F.priceFrom}입니다.`:'',
+    F.priceNote? `${F.priceNote}.`:''
+  ].filter(Boolean), table: F.pb.length? kvTable(['판매처','확인가'], F.pb.map(x=>[x.p, money(x.v)])) : null});
+  const priceBlockIdx = blocks.length - 1;
+  blocks.push({h: pickp('gear.budget.h3', [F=>`구성과 숨은 비용`, F=>`뭐가 포함되고 뭐가 더 들어`, F=>`배송·추가 비용`], F), ps:[
+    F.facil? `구성: ${F.facil}.`:'',
+    F.loc? `배송: ${F.loc}${F.locShort? ' ('+F.locShort+')':''}.`:'',
+    F.weak? `주의: ${F.weak}.`:`주의점 정보는 아직 부족해요.`,
+    `배송비와 옵션 가격이 추가될 수 있어요. 결제 화면에서 최종 금액을 확인하세요.`
+  ].filter(Boolean)});
+  blocks.push({h: pickp('gear.budget.h4', [F=>`평점·리뷰`, F=>`리뷰로 본 가성비`, F=>`돈값을 할까`], F), ps:[
+    pickp('gear.budget.l4', [
+      F=>`평점은 ${F.rv!=null? F.rv+'점(10점 만점)':'미확인'}${F.reviews? ', 리뷰 '+F.reviews+'건':''}${F.rnote? ' ('+F.rnote+')':''}입니다.`,
+      F=>`${F.rv!=null? '평점 '+F.rv+'점'+(F.reviews? ', 리뷰 '+F.reviews+'건':''):'평점은 미확인'}${F.rnote? ' ('+F.rnote+')':''}입니다.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('gear.budget.h5', [F=>`정리하면`, F=>`예약 꿀팁`, F=>`한 줄 결론`], F), ps:[
+    pickp('gear.budget.end', [
+      F=>`여행 준비물 ${nm}: ${F.price}${F.weak? ', 주의점은 '+F.weak:''}. 아래 구매 링크에서 옵션과 배송일을 확인하세요.`,
+      F=>`정리하면 ${F.price}${F.weak? ', 주의점은 '+F.weak:''}인 여행 준비물입니다. 결제 전 최종 금액을 확인하세요.`,
+      F=>`최저가 기록(${F.priceFrom||'미확인'})과 현재 표시가를 비교하고 아래 구매 링크에서 확인하세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx, gear:true, tpl:'budget'};
+};
+
+GEAR_TPL.qa = function(it, F){
+  const nm = gearName(it);
+  const titles = pvN('gear.qa.titles', [
+    `${nm} Q&A | 여행 준비물로 살 만한가요?`,
+    `여행 준비물 ${nm}, 자주 묻는 질문`,
+    `${nm} 괜찮을까? 질문으로 정리`,
+    `${nm} Q&A — 구성·가격·배송`
+  ], 3);
+  const blocks = [];
+  blocks.push({h: pickp('gear.qa.q1', [F=>`Q. ${nm}, 어떤 여행 준비물인가요?`, F=>`Q. 어떤 상품인가요?`, F=>`Q. 한 줄로 소개하면요?`], F), ps:[
+    pickp('gear.qa.a1', [
+      F=>`A. ${F.facil||it.name}인 여행 준비물입니다. ${F.rv!=null? '평점은 '+F.rv+'점(10점 만점)'+(F.reviews? ', 리뷰 '+F.reviews+'건':'')+(F.rnote? ' ('+F.rnote+')':''):'평점은 아직 미확인'}입니다.`,
+      F=>`A. ${it.name}${P.eun(it.name)} 여행 준비물입니다. ${F.rv!=null? '평점 '+F.rv+'점'+(F.reviews? ' · 리뷰 '+F.reviews+'건':''):''}${F.rnote? ' ('+F.rnote+')':''}.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('gear.qa.q2', [F=>`Q. 가격은 얼마인가요?`, F=>`Q. 얼마예요?`, F=>`Q. 가격과 할인은요?`], F), ps:[
+    F.hasPrice? `A. ${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.':''}`:`A. 가격은 상품 페이지에서 확인하세요.`,
+    F.priceFrom? `A. 확인된 최저가 기록은 ${F.priceFrom}입니다.`:'',
+    F.pb.length>=2? `A. ${F.pb.length}곳 비교 시 ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.':''}`:(F.pb.length===1? `A. ${F.pb[0].p} 확인가는 ${money(F.pb[0].v)}입니다.${F.priceByNote? ' '+F.priceByNote+'.':''}`:``)
+  ].filter(Boolean), table: F.pb.length? kvTable(['판매처','확인가'], F.pb.map(x=>[x.p, money(x.v)])) : null});
+  const priceBlockIdx = blocks.length - 1;
+  blocks.push({h: pickp('gear.qa.q3', [F=>`Q. 배송은 어떻게 되나요?`, F=>`Q. 어디서 사고 배송은요?`, F=>`Q. 배송 기간은요?`], F), ps:[
+    F.loc? `A. ${F.loc}.`:`A. 배송 정보는 상품 페이지에서 확인하세요.`,
+    F.locShort ? `A. 주문 채널은 ${F.locShort}입니다.` : '',
+    `A. 출발일이 정해졌다면 배송 기간을 먼저 확인하세요.`
+  ].filter(Boolean)});
+  blocks.push({h: pickp('gear.qa.q4', [F=>`Q. 아쉬운 점은 없나요?`, F=>`Q. 단점은요?`, F=>`Q. 주의할 점이 있나요?`], F), ps:[
+    pickp('gear.qa.a4', [
+      F=> F.weak? `A. ${F.weak}.`:`A. 단점 정보는 아직 부족해요. 최신 리뷰를 확인하세요.`,
+      F=> F.weak? `A. 주의할 점은 ${F.weak}.`:`A. 아쉬운 점 정보는 아직 부족해요.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('gear.qa.q5', [F=>`Q. 그래서 살 만한가요?`, F=>`Q. 결론은요?`, F=>`Q. 구매 전 마지막 체크`], F), ps:[
+    pickp('gear.qa.a5', [
+      F=>`A. ${F.weak? F.weak+P.eun(F.weak)+' 감안하고, ':''}여행 준비물로 챙길 만한지 아래 구매 링크에서 옵션과 배송일을 확인하세요.`,
+      F=>`A. ${F.price}${F.weak? ', 주의점은 '+F.weak:''}인 여행 준비물입니다. 아래 구매 링크에서 확인하세요.`,
+      F=>`A. 구성과 배송일을 확인하고 아래 구매 링크에서 결정하세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx, gear:true, tpl:'qa'};
+};
+
+GEAR_TPL.summary = function(it, F){
+  const nm = gearName(it);
+  const titles = pvN('gear.summary.titles', [
+    `${nm} 1분 요약 | 여행 준비물 체크`,
+    `여행 준비물 ${nm} 3줄 요약`,
+    `${nm} 핵심만 정리`,
+    `${nm} 빠른 요약 · 여행 준비물`
+  ], 3);
+  const blocks = [];
+  blocks.push({h: pickp('gear.summary.h1', [F=>`1분 요약`, F=>`3줄 핵심 요약`, F=>`먼저 요약부터`], F), ps:[
+    `· 여행 준비물: ${nm}\n· 가격: ${F.price}${F.priceNote? ' ('+F.priceNote+')':''}${F.priceFrom? ' · 최저가 기록 '+F.priceFrom:''}\n· 가격 비교: ${F.pb.length? F.pb.map(x=>x.p+' '+money(x.v)).join(' / ')+(F.priceByNote? ' ('+F.priceByNote+')':''):'미확인'}\n· 구성: ${F.facil||'상품 페이지 확인'}\n· 평점: ${F.rv!=null? F.rv+'/10':'미확인'}${F.reviews? ' (리뷰 '+F.reviews+'건)':''}${F.rnote? ' ('+F.rnote+')':''}\n· 주의: ${F.weak||'미확인'}\n· 주문 채널: ${F.locShort||'미확인'}`
+  ]});
+  blocks.push({h: pickp('gear.summary.h2', [F=>`출발 전 준비 순서`, F=>`구매 순서`, F=>`이렇게 준비하세요`], F), ps:[
+    pickp('gear.summary.l2', [
+      F=>`· 출발일 확인\n· 배송 기간 확인: ${F.loc||'상품 페이지 확인'}\n· 옵션·사이즈 선택\n· 결제 전 최종 금액 확인`,
+      F=>`1) 출발일 확인 → 2) 배송 기간 확인 → 3) 옵션 선택 → 4) 결제 전 최종 금액 확인`,
+      F=>`배송 기간을 먼저 보고, 옵션과 최종 금액을 확인한 뒤 주문하세요.`
+    ], F)
+  ]});
+  blocks.push({h: pickp('gear.summary.h3', [F=>`가격·배송`, F=>`요금과 배송`, F=>`얼마고 어떻게 오나요`], F), ps:[
+    pickp('gear.summary.l3', [
+      F=> F.hasPrice? `${F.price}입니다.${F.priceNote? ' '+F.priceNote+'.':''}`:`가격은 상품 페이지에서 확인하세요.`,
+      F=> F.hasPrice? `표시가는 ${F.price}${F.priceNote? ' ('+F.priceNote+')':''}입니다.`:`가격은 상품 페이지에서 확인하세요.`
+    ], F),
+    F.pb.length ? `가격 비교: ${priceByTxt(F)}.${F.priceByNote? ' '+F.priceByNote+'.':''}` : '',
+    F.loc||`배송 정보는 상품 페이지에서 확인하세요.`,
+    F.locShort ? `주문 채널은 ${F.locShort}입니다.` : ''
+  ].filter(Boolean)});
+  const priceBlockIdx = blocks.length - 1;
+  blocks.push({h: pickp('gear.summary.h4', [F=>`한 줄 정리`, F=>`마무리`, F=>`그래서 추천?`], F), ps:[
+    pickp('gear.summary.end', [
+      F=>`정리하면 ${nm}${P.eun(nm)} ${F.weak? F.weak+P.eun(F.weak)+' 감안하고, ':''}출발 전 여유 있게 주문하면 좋은 여행 준비물이에요. 아래 구매 링크에서 확인하세요.`,
+      F=>`${nm}${P.eul(it.name)} 여행 준비물로 챙기려면 아래 구매 링크에서 옵션과 배송일을 확인하세요.`,
+      F=>`${F.price}${F.weak? ', 주의점은 '+F.weak:''}인 여행 준비물이에요. 아래 구매 링크에서 확인하세요.`
+    ], F)
+  ]});
+  return {titles, blocks, priceBlockIdx, gear:true, tpl:'summary'};
+};
+
+/* ── 빌더 진입점 (기존 테스트·compose에서 이름을 그대로 씁니다) ── */
+function buildStay(it){
+  const F = buildFacts(it);
+  return (STAY_TPL[tplKey()] || STAY_TPL.review)(it, F);
+}
+function buildSingleTour(it){
+  const F = buildFacts(it);
+  return (TOUR_TPL[tplKey()] || TOUR_TPL.review)(it, F);
+}
 function tourTag(it){
   const n = (it.name+ ' ' + (it.facil||'') + ' ' + (it.includes||'')).toLowerCase();
   if(n.includes('키즈')||n.includes('가족')||n.includes('아이')) return '아이와 함께라면';
@@ -1344,118 +3272,14 @@ function tourTag(it){
   if(n.includes('버스')) return '여러 곳을 한 번에 돌고 싶다면';
   return '가볍게 둘러보고 싶다면';
 }
-function buildTourPair(a,b){
-  const pa = bestPrice(a), pb = bestPrice(b);
-  const va = pa? pa.v : null, vb = pb? pb.v : null;
-  const cheaper = (va!=null&&vb!=null) ? (va<=vb? a : b) : null;
-  const diff = (va!=null&&vb!=null) ? Math.abs(va-vb) : null;
-  const kids = [a,b].some(x=>tourTag(x)==='아이와 함께라면');
-  const titles = [
-    `${a.name} vs ${b.name}, 가격·포함내역 비교`,
-    `${a.city} ${kindWord(a)} 고민 끝 — ${a.name} vs ${b.name} 한눈에 정리`,
-    `${a.name}, ${b.name} 뭐가 다를까? 가격·소요시간·픽업 비교`
-  ];
-  const blocks = [];
-  blocks.push({h:null, ps:[
-    `${a.city}에서 ${kindWord(a)}를 고를 때 가장 많이 비교하는 두 개가 ${a.name}${P.wa(a.name)} ${b.name}입니다. 결론부터 말하면 ${cheaper? `가격은 ${cheaper.name}${P.i(cheaper.name)} ${money(diff)} 더 낮고, ` : ''}${kids? '아이와 함께라면 키즈·가족 상품, 어른끼리라면 액티비티가 많은 쪽입니다' : '포함 내역에서 갈립니다'}.`,
-    `같은 곳을 다녀와도 포함된 것이 다릅니다. 아래 표로 먼저 보고, 자세한 건 본문에서 이어서 확인하세요.`
-  ]});
-
-  const rows = [
-    ['가격', `${money(va)}${clean(a.priceNote)?` (${clean(a.priceNote)})`:''}`, `${money(vb)}${clean(b.priceNote)?` (${clean(b.priceNote)})`:''}`],
-    ['포함', clean(a.includes||a.facil)||'-', clean(b.includes||b.facil)||'-'],
-    ['소요시간', clean(a.duration)||'-', clean(b.duration)||'-'],
-    ['픽업', clean(a.loc)||'-', clean(b.loc)||'-']
-  ];
-  blocks.push({h:'한눈에 비교', table:{head:['구분', a.name, b.name], rows}});
-
-  blocks.push({h:`${a.name} — 가격부터 포함까지`, ps:[
-    `1인 ${money(va)}입니다.${clean(a.priceNote)? ' '+clean(a.priceNote)+'.' : ''}`,
-    `포함 내역: ${clean(a.includes||a.facil)||'상품 페이지 확인'}.`,
-    `소요 시간은 ${clean(a.duration)||'상품 페이지 확인'}, 픽업은 ${clean(a.loc)||'상품 페이지 확인'}.`,
-    a.weak? `주의할 점은 ${clean(a.weak)}.` : ''
-  ]});
-  blocks.push({h:`${b.name} — 같은 순서로`, ps:[
-    `1인 ${money(vb)}입니다.${clean(b.priceNote)? ' '+clean(b.priceNote)+'.' : ''}`,
-    `포함 내역: ${clean(b.includes||b.facil)||'상품 페이지 확인'}.`,
-    `소요 시간은 ${clean(b.duration)||'상품 페이지 확인'}, 픽업은 ${clean(b.loc)||'상품 페이지 확인'}.`,
-    b.weak? `주의할 점은 ${clean(b.weak)}.` : ''
-  ]});
-  blocks.push({h:'결론', ps:[
-    `정리하면 이래요. ${cheaper? `가격만 보면 ${cheaper.name}입니다. 차이는 ${diff?money(diff):'크지 않습니다'}.` : `두 상품 가격은 날짜별로 달라서 상품 페이지에서 확인하세요.`}`,
-    `「${tourTag(a)} ${a.name}, ${tourTag(b)} ${b.name}」`,
-    `예약 전에 취소 규정과 최소 인원은 꼭 확인하세요. 모객 인원이 안 차면 취소되는 상품도 있습니다.`
-  ]});
-  return {titles, blocks, priceBlockIdx:2};
-}
-
-function buildSingleTour(it){
-  const bp = bestPrice(it);
-  const titles = [
-    `${it.name} 예약 전 정리 | 가격·포함·소요시간`,
-    `${it.name}, ${money(bp?bp.v:it.price)}부터 — ${it.city}에서 쓸 만할까`,
-    `${it.name} 후기 대신 읽는 체크리스트 4가지`
-  ];
-  const blocks = [];
-  const kindHead = (it.kind==='package' || it.kind==='ticket')
-    ? `${it.city}에서 ${kindWord(it)} 하나 고를 때 ${it.name}${P.eul(it.name)} 보고 있다면, 예약 전에 볼 것은 네 가지입니다.`
-    : `${it.city}에서 ${it.name}${P.eul(it.name)} 고민하고 있다면, 예약 전에 볼 것은 네 가지입니다.`;
-  blocks.push({h:null, ps:[
-    `${kindHead} 가격, 포함 내역, 소요 시간, 픽업 여부예요. 결론부터 말하면 ${it.locShort||it.loc} 기준으로 움직이면 하루 일정이 깔끔하게 정리됩니다.`
-  ]});
-  blocks.push({h:'가격과 포함 내역', ps:[
-    `1인 ${money(bp?bp.v:it.price)}입니다.${clean(it.priceNote)? ' '+clean(it.priceNote)+'.' : ''}`,
-    it.includes? `포함: ${clean(it.includes)}.` : '',
-    it.facil? `${clean(it.facil)}.` : ''
-  ]});
-  blocks.push({h:'소요 시간과 픽업', ps:[
-    `소요 시간은 ${clean(it.duration)||'상품 페이지에서 확인'}.`,
-    `집결·픽업은 ${clean(it.loc)||'상품 페이지에서 확인'}.`
-  ]});
-  blocks.push({h:'예약 전 체크', ps:[
-    it.weak? `${clean(it.weak)}.` : '취소 규정과 최소 인원을 확인하세요.',
-    `성수기에는 마감이 빠르니 날짜가 정해졌다면 먼저 잡아 두는 편이 좋습니다.`
-  ]});
-  return {titles, blocks, priceBlockIdx:1};
-}
-
-/* 여행 준비물(지역 공통·쇼핑커넥트)은 투어가 아니라 살까 말까를 정리하는 구매 글로 씁니다. */
-function gearName(it){
-  const n = String(it.name||'');
-  return n.length > 44 ? n.slice(0,44).replace(/\s+\S*$/,'') + '…' : n;
+function buildTourPair(a, b){
+  return (PAIR_TPL[tplKey()] || PAIR_TPL.review)(a, b);
 }
 function buildGear(it){
-  const bp = bestPrice(it);
-  const hasPrice = !!(bp && bp.v != null);
-  const nm = gearName(it);
-  const rv = rating10(it);
-  const titles = [
-    `${nm} — 여행 준비물로 살 만할까? 가격·구성 정리`,
-    `출발 전 체크, ${nm} 후기 대신 보는 구매 포인트`,
-    `${nm} ${hasPrice? money(bp.v)+'부터':'가격 확인 필요'} · 챙길까 말까`
-  ];
-  const blocks = [];
-  blocks.push({h:null, ps:[
-    `여행 준비물은 현지에서 급하게 사면 비싸거나 원하는 게 없습니다. 이번에 비교해 둔 상품은 ${nm}입니다. 가격, 구성, 배송과 아쉬운 점 순서로 정리했습니다.`,
-    `광고 문구보다 중요한 건 내 여행 스타일에 맞는지입니다. 아래 내용을 보고 링크에서 옵션과 배송일을 확인하세요.`
-  ]});
-  blocks.push({h:'가격과 구성', ps:[
-    hasPrice ? `${money(bp.v)}입니다.${clean(it.priceNote)? ' '+clean(it.priceNote)+'.':''}` : `가격은 옵션·시즌에 따라 달라집니다.${clean(it.priceNote)? ' '+clean(it.priceNote)+'.':''}`,
-    it.facil? `${clean(it.facil)}.` : '',
-    `색상·사이즈 같은 옵션에 따라 가격이 달라질 수 있으니 결제 화면에서 한 번 더 확인하세요.`
-  ]});
-  blocks.push({h:'배송과 구입', ps:[
-    clean(it.loc)||'배송 정보는 상품 페이지에서 확인하세요.',
-    `출발일이 정해졌다면 배송 기간을 먼저 보고, 늦을 것 같으면 여유 있게 주문하세요.`
-  ]});
-  blocks.push({h:'아쉬운 점', ps:[
-    it.weak? `${clean(it.weak)}.` : '사이즈와 마감은 후기 사진을 보고 판단하세요.',
-    `평점은 ${rv!=null? rv+'점(10점 만점 환산)':'확인하지 못했습니다'}${it.reviews? `, 리뷰 ${Number(it.reviews).toLocaleString('ko-KR')}건`:''}입니다.`
-  ]});
-  blocks.push({h:'이런 분께 맞아요', ps:[
-    `· 여행 준비물을 미리 한 번에 사 두고 싶은 분\n· 가격과 실제 후기를 같이 보는 분\n· 출발 전에 짐을 미리 싸 두는 분`
-  ]});
-  return {titles, blocks, priceBlockIdx:1, gear:true};
+  const F = buildFacts(it);
+  const art = (GEAR_TPL[tplKey()] || GEAR_TPL.review)(it, F);
+  art.gear = true;
+  return art;
 }
 
 function compose(){
@@ -1492,7 +3316,6 @@ function compose(){
   if(S.links==='each'){
     art.blocks.forEach((b,i)=>{ if(lines[i]) (b.ps = b.ps||[]).push(lines[i]); });
   } else {
-    // 가격 블록 + 뒤 블록들에 분산
     for(let i=0;i<lines.length;i++){
       const bi = Math.min(S.pos==='flow'? pi : 0, art.blocks.length-1);
       const idx = Math.min(bi + i, art.blocks.length-1);
@@ -1511,7 +3334,7 @@ function compose(){
   }
   // 구글 지도 위치 링크
   if(S.maps){
-    const anchor = art.blocks.find(b=>b.h && (b.h.indexOf('위치')===0 || b.h.indexOf('소요 시간')===0)) || art.blocks[Math.min(1,art.blocks.length-1)];
+    const anchor = art.blocks.find(b=>b.h && /^(위치|소요 시간|어디|오시는|집결|걸어서|유모차)/.test(b.h)) || art.blocks[Math.min(1,art.blocks.length-1)];
     const p0 = picked[0];
     if(anchor && p0 && p0.googleMapsUrl){
       (anchor.ps = anchor.ps||[]).push(`📍 위치(구글 지도): ${p0.googleMapsUrl}`);
@@ -1543,11 +3366,12 @@ function compose(){
   const st = toneStyle();
   if(st) applyTone(art, st);
 
-  // 공식 사진 안내
+  // 공식 사진 안내 (출처 포함)
   if(S.official && (picked.some(p=>p.type==='stay') || offs.length)){
     const last = art.blocks[art.blocks.length-1];
+    const src = picked[0] && picked[0].officialPhotoSrc ? ' 출처: '+clean(picked[0].officialPhotoSrc)+'.' : '';
     (last.ps = last.ps||[]).push(offs.length
-      ? `사진은 ${picked.some(p=>p.type==='stay')?'숙소':'판매처'} 공식 사진을 사용했습니다.`
+      ? `사진은 ${picked.some(p=>p.type==='stay')?'숙소':'판매처'} 공식 사진을 사용했습니다.${src}`
       : '사진은 숙소 공식 사진을 사용했습니다.');
   }
   // 대가성 문구
@@ -1571,8 +3395,23 @@ function gen(){
   if(wasEmpty) goStep(3);
   LS.set('last_selection', S.sel.map(id=>{ const it=itemById(id); return {id, name:it.name, city:it.city, platform:it.platform, price:(bestPrice(it)||{}).v, url:it.url}; }));
 }
-$('#genBtn').onclick = gen;
-$('#regen').onclick = ()=>{ if(S.article) { S.article = compose(); renderOut(); } };
+function rotateSeed(){ S.seed = ((Number(S.seed)||0) + 1) % 100000; LS.set('seed', S.seed); }
+function updateVariantNote(){
+  const el = document.getElementById('variantNote');
+  if(el) el.textContent = `${TPL_NAME[tplKey()]||'기본'} · 문구 조합 #${S.seed} — [문구 새로 뽑기]를 누르면 도입부·소제목·마무리가 새로 뽑혀요.`;
+}
+function shuffleWords(){
+  if(!S.sel.length){ toast('먼저 글감을 골라 주세요'); return; }
+  rotateSeed();
+  gen();
+  updateVariantNote();
+  toast('문구를 새로 뽑았어요 (조합 #' + S.seed + ')');
+}
+$('#genBtn').onclick = ()=>{ rotateSeed(); gen(); updateVariantNote(); };
+$('#regen').onclick = ()=>{ rotateSeed(); if(S.article){ S.article = compose(); renderOut(); } updateVariantNote(); };
+$('#shuffleBtn').onclick = shuffleWords;
+$('#outShuffleBtn').onclick = shuffleWords;
+$('#outBody').addEventListener('click', e=>{ const b = e.target && e.target.closest ? e.target.closest('[data-shuffle]') : null; if(b) shuffleWords(); });
 
 function markerFig(n){
   const p = S.photos[n-1];
@@ -1596,6 +3435,20 @@ function sehiganjeonText(){
     L.push(`- 상품${picked.length>1?(i===0?'A':'B'):''}: ${it.name} (${it.city}, ${REGION_NAME[it.region]||''})`);
     L.push(`  · 플랫폼: ${it.platform} / ${kindLabel(it)}`);
     if(it.googleMapsUrl) L.push(`  · 구글 지도: ${it.googleMapsUrl}`);
+    const __F = buildFacts(it);
+    const __bits = [];
+    if(__F.rv!=null) __bits.push(`평점 ${__F.rv}/10${__F.reviews? '('+__F.reviews+'건)':''}`);
+    if(__F.sc.length) __bits.push('세부 ' + __F.sc.map(s=>s.label+' '+s.v).join('/'));
+    if(__F.room) __bits.push('객실 ' + __F.room.slice(0,90));
+    if(__F.duration) __bits.push('소요 ' + __F.duration);
+    if(__F.includes) __bits.push('포함 ' + __F.includes.slice(0,110));
+    if(__F.facil) __bits.push('시설 ' + __F.facil.slice(0,110));
+    if(__F.weak) __bits.push('단점 ' + __F.weak.slice(0,110));
+    if(__F.pb.length) __bits.push('가격비교 ' + __F.pb.map(x=>x.p+' '+money(x.v)).join(', '));
+    if(__F.priceFrom) __bits.push('최저가기록 ' + __F.priceFrom);
+    if(__F.priceCheckedAt) __bits.push('가격확인일 ' + __F.priceCheckedAt);
+    if(__F.detail.length) __bits.push('추가 ' + detailBrief(__F).slice(0,160));
+    if(__bits.length) L.push('  · 상세 팩트: ' + __bits.join(' · '));
     const ph = offSelFor(it).map(j=>offList(it)[j]).filter(Boolean);
     if(ph.length){
       L.push(`  · 공식 사진 ${ph.length}장:`);
@@ -1605,6 +3458,7 @@ function sehiganjeonText(){
     }
   });
   L.push(`- 글 유형: ${typeLabel(picked)}`);
+  L.push(`- 템플릿: ${TPL_NAME[tplKey()]||''} · 문구 조합 #${S.seed}`);
   L.push(`- 내 말투: ${st ? st.name + ' — ' + (st.profileNote||st.desc||'') : '적용 안 함(기본 문체)'}`);
   L.push(`- 본문 링크: ${S.links==='auto'?'글 종류대로':S.links} / 지도 링크 본문 포함: ${S.maps && picked.some(x=>x.googleMapsUrl)?'ON':'OFF'}`);
   const tt = S.article && S.article.titles[S.titlePick];
@@ -1620,7 +3474,8 @@ function renderOut(){
   $('#outEmpty').style.display='none';
   const body = $('#outBody'); body.style.display='block';
   const t = art.titles[S.titlePick] || art.titles[0];
-  let html = `<div class="titleopt" id="titleOpts">` +
+  let html = `<div class="outmeta"><span>템플릿 <b>${esc(TPL_NAME[tplKey()]||'')}</b> · 문구 조합 <b>#${S.seed}</b></span><button class="btn sm" data-shuffle="1" type="button">🎲 문구 새로 뽑기</button></div>`;
+  html += `<div class="titleopt" id="titleOpts">` +
     art.titles.map((x,i)=>`<button data-t="${i}" aria-pressed="${i===S.titlePick}"><span>제목 ${i+1}안</span>${esc(x)}</button>`).join('') + `</div>`;
   html += `<div class="paper" id="paper"><p class="tt">${esc(t)}</p>`;
   art.blocks.forEach(b=>{
@@ -1710,7 +3565,7 @@ function plainText(withTitle){
   art.blocks.forEach(b=>{
     if(b.h) out += (S.heads? b.h : `[${b.h}]`) + '\n';
     if(b.table){
-      out += b.table.rows.map(r=>`· ${r[0]}: ${r[1]} / ${r[2]}`).join('\n') + '\n';
+      out += b.table.rows.map(r=>`· ${r[0]}: ${r.slice(1).join(' / ')}`).join('\n') + '\n';
     }
     (b.ps||[]).forEach(p=>{ if(p) out += p + '\n'; });
     (b.off||[]).forEach(o=>{ out += `[공식사진${o.n}: ${o.label}]\n`; });
@@ -1897,6 +3752,7 @@ renderSel();
 renderThumbs();
 renderStamp();
 renderToneCard();
+updateVariantNote();
 window.addEventListener('error', e=>{ document.title = document.title; console.warn('err', e.message); });
 </script>
 </body>
