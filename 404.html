@@ -3469,6 +3469,46 @@ function sehiganjeonText(){
   return L.join('\n');
 }
 
+function birdGithubText(){
+  const picked = S.sel.map(itemById).filter(Boolean);
+  const st = toneStyle();
+  const L = [];
+  L.push('[여행 CPA · 버드 GitHub(ai-storage) 저장 요청]');
+  L.push('- 대상 저장소: betternaeunpark/ai-storage (pickle.json → target_agent: bird)');
+  L.push('- 발행 계정/원칙: 네이버 여행 블로그(lulus_travel) 임시저장 전용 · 발행 금지');
+  picked.forEach((it,i)=>{
+    L.push(`- 상품${picked.length>1?(i===0?'A':'B'):''}: ${it.name} (${it.city}, ${REGION_NAME[it.region]||''})`);
+    L.push(`  · 플랫폼: ${it.platform} / ${kindLabel(it)}`);
+    if(it.url) L.push(`  · 상품 URL: ${it.url}`);
+    if(it.googleMapsUrl) L.push(`  · 구글 지도: ${it.googleMapsUrl}`);
+    const __F = buildFacts(it);
+    const __bits = [];
+    if(__F.rv!=null) __bits.push(`평점 ${__F.rv}/10${__F.reviews? '('+__F.reviews+'건)':''}`);
+    if(__F.sc.length) __bits.push('세부 ' + __F.sc.map(s=>s.label+' '+s.v).join('/'));
+    if(__F.room) __bits.push('객실 ' + __F.room.slice(0,90));
+    if(__F.duration) __bits.push('소요 ' + __F.duration);
+    if(__F.includes) __bits.push('포함 ' + __F.includes.slice(0,110));
+    if(__bits.length) L.push(`  · 팩트: ${__bits.join(' | ')}`);
+    const allPh = offList(it);
+    const selIdx = offSelFor(it);
+    const ph = selIdx.length ? selIdx.map(idx=>allPh[idx]).filter(Boolean) : allPh;
+    if(ph.length){
+      L.push(`  · 저장할 공식 사진 (${ph.length}장):`);
+      ph.forEach((p,k)=>L.push(`    ${k+1}) ${p.label||'사진 '+(k+1)} | ${p.url}`));
+    } else {
+      L.push('  · 저장할 공식 사진: 없음 (세시간전/상품 페이지에서 5장 확보 필요)');
+    }
+  });
+  L.push(`- 글 유형: ${typeLabel(picked)}`);
+  L.push(`- 템플릿: ${TPL_NAME[tplKey()]||''} · 문구 조합 #${S.seed}`);
+  L.push(`- 내 말투: ${st ? st.name + ' — ' + (st.profileNote||st.desc||'') : '적용 안 함(기본 문체)'}`);
+  const tt = S.article && S.article.titles[S.titlePick];
+  if(tt) L.push(`- 고른 제목: ${tt}`);
+  if(S.note && S.note.trim()) L.push(`- 추가 메모: ${S.note.trim()}`);
+  L.push('지시: 위 상품의 글 작성 지시 내용(제목·팩트·말투·임시저장 전용 규칙)과 공식 사진 URL 목록을 GitHub betternaeunpark/ai-storage의 pickle.json에 버드(bird)용으로 저장해줘.');
+  return L.join('\n');
+}
+
 function renderOut(){
   const art = S.article; if(!art) return;
   $('#outEmpty').style.display='none';
@@ -3504,25 +3544,48 @@ function renderOut(){
   <p class="hint">네이버 에디터에서 <b>Ctrl+V(붙여넣기)</b> 하면 문단이 그대로 들어갑니다. 사진은 에디터에서 <b>사진</b> 버튼으로 위 순서대로 올려 주세요.</p>
   <div class="delegate">
     <a class="btn wide solid" id="ctaSehiganjeon" style="justify-content:center;text-decoration:none" href="prompt:여행 CPA 작성기에서 고른 상품 세시간전 수익링크 발급해서 공식사진·구글지도 넣어 내 말투로 블로그 임시저장까지 해줘">🔗 세시간전 링크 따서 글쓰기 &amp; 임시저장</a>
+    <a class="btn wide" id="ctaBirdGithub" style="justify-content:center;text-decoration:none;margin-top:8px" href="prompt:여행 CPA 작성기에서 고른 상품의 글 작성 내용과 공식 사진을 깃허브 ai-storage에 버드용으로 저장해줘">🐦 깃허브(ai-storage)에 버드 글감·사진 저장</a>
     <div class="copybox" style="margin-top:10px">
-      <div class="cbt">루루에게 넘길 요청서 <span id="payloadLen">–</span><button class="btn sm" id="copyPayload">복사(PC)</button></div>
+      <div class="cbt">
+        <span>요청서 <b id="payloadLen">–</b></span>
+        <span style="display:flex;gap:6px;align-items:center">
+          <button class="btn sm" id="tabReqLulu" type="button" aria-pressed="true">루루용</button>
+          <button class="btn sm" id="tabReqBird" type="button" aria-pressed="false">버드 GitHub용</button>
+          <button class="btn sm" id="copyPayload" type="button">복사(PC)</button>
+        </span>
+      </div>
       <textarea id="payloadArea" readonly spellcheck="false" style="height:210px"></textarea>
     </div>
-    <p class="hint" style="text-align:center">이 버튼은 <b>피클 앱 안에서만</b> 열립니다. 앱에서는 요청서를 <b>길게 눌러 복사</b>할 수도 있어요. PC 웹에서는 복사(PC) 버튼이나 요청서를 직접 복사해 붙여넣으세요.</p>
+    <p class="hint" style="text-align:center">위 버튼은 <b>피클 앱 안에서</b> 바로 전송되고, PC 웹에서는 클릭 시 자동 복사돼요. 버드용 버튼을 누르면 <b>betternaeunpark/ai-storage</b>의 <code>pickle.json</code>에 글감·공식 사진이 저장됩니다.</p>
   </div>`;
 
   body.innerHTML = html;
 
   const ptxt = sehiganjeonText();
+  const btxt = birdGithubText();
   LS.set('sesiganjeon', {at:new Date().toISOString(), text:ptxt});
   const cta = document.getElementById('ctaSehiganjeon');
   if(cta) cta.setAttribute('href', 'prompt:' + ptxt.replace(/\s+/g,' '));
+  const ctab = document.getElementById('ctaBirdGithub');
+  if(ctab) ctab.setAttribute('href', 'prompt:' + btxt.replace(/\s+/g,' '));
   const pa = document.getElementById('payloadArea');
-  if(pa) pa.value = ptxt;
   const pl = document.getElementById('payloadLen');
-  if(pl) pl.textContent = ptxt.length.toLocaleString('ko-KR') + '자 · 전송 시 이 기기에 저장';
   const cp = document.getElementById('copyPayload');
-  if(cp) cp.onclick = ()=>copyText(ptxt, '요청서를 복사했어요');
+  const tLulu = document.getElementById('tabReqLulu');
+  const tBird = document.getElementById('tabReqBird');
+  let curMode = 'lulu';
+  const syncPayloadBox = (mode)=>{
+    curMode = mode;
+    const txt = mode === 'bird' ? btxt : ptxt;
+    if(pa) pa.value = txt;
+    if(pl) pl.textContent = txt.length.toLocaleString('ko-KR') + '자';
+    if(tLulu) tLulu.setAttribute('aria-pressed', mode==='lulu' ? 'true' : 'false');
+    if(tBird) tBird.setAttribute('aria-pressed', mode==='bird' ? 'true' : 'false');
+  };
+  syncPayloadBox('lulu');
+  if(tLulu) tLulu.onclick = ()=>syncPayloadBox('lulu');
+  if(tBird) tBird.onclick = ()=>syncPayloadBox('bird');
+  if(cp) cp.onclick = ()=>copyText(curMode==='bird' ? btxt : ptxt, curMode==='bird' ? '버드 GitHub용 요청서를 복사했어요' : '요청서를 복사했어요');
 
   const ca = document.getElementById('copyArea');
   if(ca){
