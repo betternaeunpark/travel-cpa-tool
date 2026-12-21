@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 03:06 KST",
+  "updatedAt": "2026-12-22 03:15 KST",
   "checkedAt": "2026-12-11",
   "note": "평점·리뷰수·위치·객실·시설·가격대는 아고다·여기어때·트립닷컴·마이리얼트립·클룩·쇼핑커넥트 공개 정보를 2026-12-11에 확인한 값. 평점은 10점 만점으로 맞춰 보여 주며, 5점 만점으로 표기된 판매처는 환산값과 원래 표기를 함께 적음. 가격은 확인한 날짜와 조회처 기준 참고가이며 실시간으로 달라짐. 숙소 가격은 12/19~20(토·일) 1박 2인 기준으로 다시 확인함. 확인하지 못한 가격은 '가격 확인 필요'로 표기.",
   "items": [
@@ -15359,16 +15359,16 @@
       "region": "vietnam",
       "city": "나트랑",
       "platform": "트립닷컴",
-      "rating": null,
-      "reviews": null,
+      "rating": 9.6,
+      "reviews": 6,
       "scores": {},
-      "weak": "",
+      "weak": "2인 단독 투어 시 1인당 약 15.8~17.2만 원대로 단가가 올라감, 사용일 2일 전 23:59 이후 취소 시 100% 수수료",
       "loc": "나트랑 · 투어·액티비티",
       "locShort": "나트랑",
       "room": "",
       "facil": "투어·액티비티 · 성인 1인 최저가 기준(실시간 변동)",
-      "price": 58625,
-      "priceNote": "2026-12-10 확인, 1인 최저가",
+      "price": 59250,
+      "priceNote": "2026-12-22 확인, 9~15인 기준 1인 최저가(영어 가이드)",
       "url": "https://kr.trip.com/things-to-do/detail/108469265/",
       "pop": 60,
       "officialPhotos": [
@@ -15379,7 +15379,18 @@
       ],
       "officialPhotoSrc": "트립닷컴 상품 대표 이미지",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%5B%EB%8B%A8%EB%8F%85%ED%88%AC%EC%96%B4%5D%20%ED%8C%90%EB%9E%91%20%EC%82%AC%EB%A7%89%20%EA%B0%90%EC%84%B1%20%ED%88%AC%EC%96%B4%20/%20%EC%A0%84%EC%9A%A9%EC%B0%A8%EB%9F%89%20%2B%20%EC%A0%84%EB%AC%B8%20%EA%B0%80%EC%9D%B4%EB%93%9C%20%2B%20%EC%82%AC%EB%A7%89%20%EC%A7%80%ED%94%84%ED%88%AC%EC%96%B4%20%2B%20%EC%96%91%EB%AA%A9%EC%9E%A5%20%2B%20%EA%B0%90%EC%84%B1%EC%B9%B4%ED%8E%98%2C%20%EB%82%98%ED%8A%B8%EB%9E%91",
-      "mapsQuery": "[단독투어] 판랑 사막 감성 투어 / 전용차량 + 전문 가이드 + 사막 지프투어 + 양목장 + 감성카페, 나트랑"
+      "mapsQuery": "[단독투어] 판랑 사막 감성 투어 / 전용차량 + 전문 가이드 + 사막 지프투어 + 양목장 + 감성카페, 나트랑",
+      "priceCheckedAt": "2026-12-22",
+      "ratingSrc": "트립닷컴",
+      "includes": "전용차량, 전문 가이드, 사막 지프투어, 양목장·감성카페 방문",
+      "detail": {
+        "transport": "개별 그룹 픽업 제공, 스탠다드 5인승 등 인원별 전용차량 이동.",
+        "kids": "성인 만 8세(140cm) 이상, 어린이 4~7세(100~139cm), 영유아 3세 미만(99cm 미만) 기준 구분.",
+        "nearby": "판랑 사막 지프 포토존, 양목장, 감성카페를 묶어 반나절 코스로 둘러보기 좋음.",
+        "tips": "9~15인 최저가 기준이라 소인원·한국어 가이드 선택 시 옵션을 먼저 확인하고, 2일 전 취소 규정을 체크하세요.",
+        "updatedAt": "2026-12-22",
+        "source": "https://kr.trip.com/things-to-do/detail/108469265/"
+      }
     },
     {
       "id": "trip-poi56816156",
@@ -15422,16 +15433,16 @@
       "region": "vietnam",
       "city": "푸꾸옥",
       "platform": "트립닷컴",
-      "rating": null,
-      "reviews": null,
+      "rating": 10.0,
+      "reviews": 2,
       "scores": {},
-      "weak": "",
+      "weak": "사용일 3일 전 00:00 이후 취소 시 100% 수수료, 시기별로 예약 오픈 대기('준비 중') 상태가 있을 수 있음",
       "loc": "푸꾸옥 · 투어·액티비티",
       "locShort": "푸꾸옥",
       "room": "",
       "facil": "투어·액티비티 · 성인 1인 최저가 기준(실시간 변동)",
       "price": 92223,
-      "priceNote": "2026-12-10 확인, 1인 최저가",
+      "priceNote": "2026-12-22 확인 시 일시 준비 중(기존 92,223원 유지)",
       "url": "https://kr.trip.com/things-to-do/detail/113668456/",
       "pop": 60,
       "officialPhotos": [
@@ -15442,7 +15453,18 @@
       ],
       "officialPhotoSrc": "트립닷컴 상품 대표 이미지",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%ED%91%B8%EA%BE%B8%EC%98%A5%20%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80%20%ED%8C%8C%ED%8B%B0%20%ED%98%B8%ED%95%91%ED%88%AC%EC%96%B4%28%ED%95%9C%EA%B5%AD%EC%9D%B8%EA%B0%80%EC%9D%B4%EB%93%9C%2B%EB%B3%B4%EC%9D%BC%EB%A7%81%EC%94%A8%ED%91%B8%EB%93%9C%2B%EC%84%A0%EC%83%81BBQ%ED%8C%8C%ED%8B%B0%29%2C%20%ED%91%B8%EA%BE%B8%EC%98%A5",
-      "mapsQuery": "푸꾸옥 크레이지 파티 호핑투어(한국인가이드+보일링씨푸드+선상BBQ파티), 푸꾸옥"
+      "mapsQuery": "푸꾸옥 크레이지 파티 호핑투어(한국인가이드+보일링씨푸드+선상BBQ파티), 푸꾸옥",
+      "priceCheckedAt": "2026-12-22",
+      "ratingSrc": "트립닷컴",
+      "includes": "한국인 가이드, 보일링씨푸드, 열대과일, 무제한 맥주, 스노클링·낚시·미끄럼틀",
+      "detail": {
+        "transport": "푸꾸옥 해상 크루즈선 탑승 일정으로 출항·선착장 집결 안내는 확정 바우처 기준.",
+        "kids": "성인 11~99세, 어린이 3~10세 요금 적용. 선상 미끄럼틀·스노클링 시 보호자 동반 권장.",
+        "nearby": "푸꾸옥 남부·서부 해안 선셋 포인트 및 호핑 스노클링 구역 일대.",
+        "tips": "보일링씨푸드·무제한 맥주·선상 선셋까지 한 번에 즐기는 파티형 투어라 일정 오픈 여부를 미리 확인하세요.",
+        "updatedAt": "2026-12-22",
+        "source": "https://kr.trip.com/things-to-do/detail/113668456/"
+      }
     },
     {
       "id": "trip-poi89732",
@@ -15681,16 +15703,16 @@
       "region": "china-region",
       "city": "상하이",
       "platform": "트립닷컴",
-      "rating": null,
-      "reviews": null,
+      "rating": 9.8,
+      "reviews": 57,
       "scores": {},
-      "weak": "",
+      "weak": "집결지 검색 시 구글맵 대신 그랜드 센트럴 호텔 정문 직접 확인 필요, 왕복 버스 이동 약 2시간 20분 소요",
       "loc": "상하이 · 투어·액티비티",
       "locShort": "상하이",
       "room": "",
       "facil": "투어·액티비티 · 성인 1인 최저가 기준(실시간 변동)",
-      "price": 87992,
-      "priceNote": "2026-12-10 확인, 1인 최저가",
+      "price": 88517,
+      "priceNote": "2026-12-22 확인, 한국어가이드·리무진버스 1인 기준",
       "url": "https://kr.trip.com/things-to-do/detail/109030725/",
       "pop": 60,
       "officialPhotos": [
@@ -15701,7 +15723,19 @@
       ],
       "officialPhotoSrc": "트립닷컴 상품 대표 이미지",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%5B%EB%A7%A4%EC%9D%BC%EC%B6%9C%EB%B0%9C-%ED%95%9C%EA%B5%AD%EC%96%B4%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9D%B4%EB%93%9C-VIP%EB%A6%AC%EB%AC%B4%EC%A7%84%EB%B2%84%EC%8A%A4-%EC%83%81%ED%95%98%EC%9D%B4%EC%84%A0%EB%AC%BC3%EC%A2%85%EC%84%B8%ED%8A%B8%5D%EC%9A%B0%EC%A0%84%EC%88%98%ED%96%A5%EB%A7%88%EC%9D%84%EC%95%BC%EA%B2%BD%ED%88%AC%EC%96%B4%2C%20%EC%83%81%ED%95%98%EC%9D%B4",
-      "mapsQuery": "[매일출발-한국어전문가이드-VIP리무진버스-상하이선물3종세트]우전수향마을야경투어, 상하이"
+      "mapsQuery": "[매일출발-한국어전문가이드-VIP리무진버스-상하이선물3종세트]우전수향마을야경투어, 상하이",
+      "priceCheckedAt": "2026-12-22",
+      "ratingSrc": "트립닷컴",
+      "duration": "약 8시간 45분 (12:45~21:30)",
+      "includes": "한국어 전문가이드, 리무진버스 왕복, 우전 동책·서책 입장권, 우전 유람선(동책), 상하이 선물 3종",
+      "detail": {
+        "transport": "12:45 그랜드 센트럴 호텔 상하이(上海大酒店) 정문 집결, VIP 리무진버스 이동 후 21:30 동일 장소 해산.",
+        "kids": "신장 80~120cm 어린이·2세 미만 영유아·70세 이상 경로자 옵션이 구분돼 가족 동반 시 선택 편리.",
+        "nearby": "우전 동책(약 1시간 30분·유람선 포함)과 서책 야경 자유시간(약 1시간 30분) 연계 코스.",
+        "tips": "사용일 1일 전 23:59까지 무료 취소 가능. 집결지는 구글맵 오차가 있으니 호텔 중문명과 정문을 미리 확인하세요.",
+        "updatedAt": "2026-12-22",
+        "source": "https://kr.trip.com/things-to-do/detail/109030725/"
+      }
     },
     {
       "id": "trip-poi31677717",
@@ -15744,16 +15778,16 @@
       "region": "china-region",
       "city": "베이징",
       "platform": "트립닷컴",
-      "rating": null,
-      "reviews": null,
+      "rating": 9.8,
+      "reviews": 7829,
       "scores": {},
-      "weak": "",
+      "weak": "한국어 가이드 미지원(영어·스페인어·러시아어), 06:30~10:00 이른 출발이라 아침 출근길 지하철 이동 권장",
       "loc": "베이징 · 투어·액티비티",
       "locShort": "베이징",
       "room": "",
       "facil": "투어·액티비티 · 성인 1인 최저가 기준(실시간 변동)",
-      "price": 52570,
-      "priceNote": "2026-12-10 확인, 1인 최저가",
+      "price": 52883,
+      "priceNote": "2026-12-22 확인, 영어 버스+입장권+케이블카 1인 기준",
       "url": "https://kr.trip.com/things-to-do/detail/89362507/",
       "pop": 60,
       "officialPhotos": [
@@ -15764,7 +15798,19 @@
       ],
       "officialPhotoSrc": "트립닷컴 상품 대표 이미지",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B2%A0%EC%9D%B4%EC%A7%95%20%EB%AC%B4%ED%86%88%EC%9C%84%20%EB%A7%8C%EB%A6%AC%EC%9E%A5%EC%84%B1%20%ED%88%AC%EC%96%B4%20%28%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4%20%EB%B0%8F%20%EB%B2%84%EC%8A%A4%20%ED%8F%AC%ED%95%A8%29%20%28%EC%98%81%EC%96%B4%2C%20%EC%8A%A4%ED%8E%98%EC%9D%B8%EC%96%B4%2C%20%EB%9F%AC%EC%8B%9C%EC%95%84%EC%96%B4%20%EC%A7%80%EC%9B%90%20%2B%205%EC%8B%9C%EA%B0%84%20%EA%B4%80%EA%B4%91%20%2B%2C%20%EB%B2%A0%EC%9D%B4%EC%A7%95",
-      "mapsQuery": "베이징 무톈위 만리장성 투어 (케이블카 및 버스 포함) (영어, 스페인어, 러시아어 지원 + 5시간 관광 +, 베이징"
+      "mapsQuery": "베이징 무톈위 만리장성 투어 (케이블카 및 버스 포함) (영어, 스페인어, 러시아어 지원 + 5시간 관광 +, 베이징",
+      "priceCheckedAt": "2026-12-22",
+      "ratingSrc": "트립닷컴",
+      "duration": "약 8시간 (06:30~14:30, 장성 자유관람 5시간)",
+      "includes": "왕복 직행 버스, 무톈위 만리장성 입장권, 왕복 케이블카·관광지 셔틀버스, 방문자 센터 차·간식·짐보관",
+      "detail": {
+        "transport": "둥즈먼(동직문) 지하철역 C출구 집결(2·13호선·공항철도), 편도 약 1시간 30분 직행 노쇼핑 버스 이동.",
+        "kids": "성인 만 7세 이상, 6세 미만 어린이 구분. 케이블카 왕복 포함이라 아이·부모님 동반 도보 부담이 적음.",
+        "nearby": "전용 MuBus 방문자 센터(무료 차·간식·휴게·짐 보관) 및 무톈위 장성 망루 구간 5시간 자유 관람.",
+        "tips": "사용일 1일 전 23:59까지 무료 취소·날짜 변경 가능. 빨간색 MuBus 조끼 가이드를 C출구 앞에서 찾으면 됩니다.",
+        "updatedAt": "2026-12-22",
+        "source": "https://kr.trip.com/things-to-do/detail/89362507/"
+      }
     },
     {
       "id": "trip-poi10558849",
@@ -15806,16 +15852,16 @@
       "region": "china-region",
       "city": "홍콩",
       "platform": "트립닷컴",
-      "rating": null,
-      "reviews": null,
+      "rating": 9.0,
+      "reviews": 10,
       "scores": {},
-      "weak": "",
+      "weak": "사용일 5일 전부터 취소 수수료 30%, 2일 전부터 50~100% 부과로 취소 규정이 비교적 엄격함",
       "loc": "홍콩 · 투어·액티비티",
       "locShort": "홍콩",
       "room": "",
       "facil": "투어·액티비티 · 성인 1인 최저가 기준(실시간 변동)",
-      "price": 98419,
-      "priceNote": "2026-12-10 확인, 1인 최저가",
+      "price": 99006,
+      "priceNote": "2026-12-22 확인, 홍콩/선전 출발 1인 최저가",
       "url": "https://kr.trip.com/things-to-do/detail/110556420/",
       "pop": 60,
       "officialPhotos": [
@@ -15826,7 +15872,19 @@
       ],
       "officialPhotoSrc": "트립닷컴 상품 대표 이미지",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%ED%99%8D%EC%BD%A9%20%EC%A4%91%ED%99%98%20%ED%83%80%EC%9D%B4%ED%80%80%20%2B%20%EB%B9%85%ED%86%A0%EB%A6%AC%EC%95%84%20%ED%95%98%EB%B2%84%20%EC%95%BC%EA%B2%BD%20%ED%88%AC%EC%96%B4%20%2B%20%EB%B9%85%ED%86%A0%EB%A6%AC%EC%95%84%20%ED%94%BC%ED%81%AC%20%2B%20%EC%A4%91%ED%99%98%20%EB%8C%80%EA%B4%80%EB%9E%8C%EC%B0%A8%20%EC%88%9C%EC%88%98%20%EA%B4%80%EA%B4%91%20%EB%8B%B9%EC%9D%BC%20%EC%B9%98%EA%B8%B0%20%EC%97%AC%ED%96%89%2C%20%ED%99%8D%EC%BD%A9",
-      "mapsQuery": "홍콩 중환 타이퀀 + 빅토리아 하버 야경 투어 + 빅토리아 피크 + 중환 대관람차 순수 관광 당일 치기 여행, 홍콩"
+      "mapsQuery": "홍콩 중환 타이퀀 + 빅토리아 하버 야경 투어 + 빅토리아 피크 + 중환 대관람차 순수 관광 당일 치기 여행, 홍콩",
+      "priceCheckedAt": "2026-12-22",
+      "ratingSrc": "트립닷컴",
+      "duration": "당일 투어",
+      "includes": "전용 이동, 스타의 거리·스타 페리 하버·빅토리아 피크·센트럴 대관람차·타이퀀 노쇼핑 일정",
+      "detail": {
+        "transport": "홍콩·선전·광저우 출발 옵션별 조인 미팅 포인트 집결 후 45인 이하 차량 이동.",
+        "kids": "효도·방학 가족 여행 맞춤 노쇼핑 코스로 스타 페리·대관람차·야경 포인트 위주라 아이도 즐기기 좋음.",
+        "nearby": "센트럴 타이퀀, 스타의 거리, 빅토리아 하버(스타 페리), 빅토리아 피크, 센트럴 대관람차.",
+        "tips": "출발지(홍콩/선전/광저우)와 언어(한국어/영어 문의) 옵션이 나뉘어 있으니 예약 전 출발 도시를 꼭 확인하세요.",
+        "updatedAt": "2026-12-22",
+        "source": "https://kr.trip.com/things-to-do/detail/110556420/"
+      }
     },
     {
       "id": "trip-poi80595",
@@ -16066,13 +16124,13 @@
       "rating": null,
       "reviews": null,
       "scores": {},
-      "weak": "",
+      "weak": "전 일정 식사(1일차 조·중·석 및 자유 중·석식) 자비 부담, 2일차 디즈니랜드 당일에는 차량·가이드 미포함, 운전기사 중국어 기준",
       "loc": "도쿄 출발 · 항공+호텔 패키지",
       "locShort": "도쿄 출발",
       "room": "",
       "facil": "항공+호텔 패키지 · 1인 최저가 기준(실시간 변동)",
       "price": 1213963,
-      "priceNote": "2026-12-10 확인, 1인 최저가",
+      "priceNote": "2026-12-22 확인, 프라이빗 3박4일(기존 1,213,963원 유지)",
       "url": "https://kr.trip.com/package-tours/detail/from-tokyo-228/tokyo-private-tour-77519651/",
       "pop": 60,
       "officialPhotos": [
@@ -16083,7 +16141,18 @@
       ],
       "officialPhotoSrc": "트립닷컴 상품 대표 이미지",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%84%EC%BF%84%20%EB%8F%84%EC%8B%AC%2B%EB%94%94%EC%A6%88%EB%8B%88%EB%9E%9C%EB%93%9C%203%EB%B0%954%EC%9D%BC%2C%20%EB%8F%84%EC%BF%84",
-      "mapsQuery": "도쿄 도심+디즈니랜드 3박4일, 도쿄"
+      "mapsQuery": "도쿄 도심+디즈니랜드 3박4일, 도쿄",
+      "priceCheckedAt": "2026-12-22",
+      "duration": "3박 4일",
+      "includes": "하네다/나리타 공항 전용차량 픽업·샌딩, 엄선 호텔 3박, 주요 어트랙션·디즈니랜드 기본 입장권, 3일차 하코네 10시간 차량 대절",
+      "detail": {
+        "transport": "나리타·하네다 공항 전용차량(토요타 알파드/하이에이스) 무료 픽업·샌딩 및 3일차 하코네 10시간·300km 대절 포함.",
+        "kids": "2일차 도쿄 디즈니랜드 종일 일정과 3일차 하코네 크루즈·로프웨이가 포함돼 아이 동반 가족 단독 투어로 적합.",
+        "nearby": "1일차 하마리큐 은사정원·센소지·나카미세도리, 2일차 디즈니랜드, 3일차 아시노호·하코네 신사·오와쿠다니.",
+        "tips": "프라이빗 단독 투어라 여정 조정이 가능하며, 예약 시 원하는 등급의 호텔과 객실 타입을 직접 선택할 수 있습니다.",
+        "updatedAt": "2026-12-22",
+        "source": "https://kr.trip.com/package-tours/detail/from-tokyo-228/tokyo-private-tour-77519651/"
+      }
     },
     {
       "id": "trip-pk76347907",
@@ -16097,13 +16166,13 @@
       "rating": null,
       "reviews": null,
       "scores": {},
-      "weak": "",
+      "weak": "1일차 도착일은 자유 일정으로 공항 이동·가이드 미제공(픽업 시간 외 별도 준비), 영어 가이드 기준, 월요일 예원 휴무 시 성황묘 대체",
       "loc": "상하이 출발 · 항공+호텔 패키지",
       "locShort": "상하이 출발",
       "room": "",
       "facil": "항공+호텔 패키지 · 1인 최저가 기준(실시간 변동)",
       "price": 317967,
-      "priceNote": "2026-12-10 확인, 1인 최저가",
+      "priceNote": "2026-12-22 확인, 2~9명 소그룹 1박2일(기존 317,967원 유지)",
       "url": "https://kr.trip.com/package-tours/detail/from-shanghai-2/shanghai-group-tour-76347907/",
       "pop": 60,
       "officialPhotos": [
@@ -16114,7 +16183,18 @@
       ],
       "officialPhotoSrc": "트립닷컴 상품 대표 이미지",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EC%83%81%ED%95%98%EC%9D%B4%20%EC%B6%94%EC%B2%9C%20%ED%8F%AC%EC%9D%B8%ED%8A%B8%3A%20%EC%98%88%EC%9B%90%2C%20%EC%A3%BC%EC%9E%90%EC%9E%90%EC%98%A4%20%EC%88%98%ED%96%A5%2C%20%EC%84%B1%ED%99%A9%EB%AC%98%2C%20%EC%99%80%EC%9D%B4%ED%83%84%20%EB%B0%8F%20%ED%9B%A0%EA%B6%88%20%EC%A0%90%EC%8B%AC%20%ED%8F%AC%ED%95%A8%201%EB%B0%952%EC%9D%BC%2C%20%EC%83%81%ED%95%98%EC%9D%B4",
-      "mapsQuery": "상하이 추천 포인트: 예원, 주자자오 수향, 성황묘, 와이탄 및 훠궈 점심 포함 1박2일, 상하이"
+      "mapsQuery": "상하이 추천 포인트: 예원, 주자자오 수향, 성황묘, 와이탄 및 훠궈 점심 포함 1박2일, 상하이",
+      "priceCheckedAt": "2026-12-22",
+      "duration": "1박 2일",
+      "includes": "푸둥/훙차오 공항 전용차량 픽업·샌딩, 선택 호텔 1박(2일차 조식), 2일차 영어 가이드·차량, 예원·커즈위안 입장권, 훠궈 뷔페 중식",
+      "detail": {
+        "transport": "푸둥·훙차오 공항 09:00~23:00 전용차량 픽업·17:00~23:00 샌딩 제공(무료 구역 외 개별 이동).",
+        "kids": "최대 9명 노쇼핑 소그룹 진행. 만 80세 이상 동반자 필수이며 2일차 이동 거리가 약 100km로 빡빡한 편.",
+        "nearby": "예원, 성황묘, 주자자오 수향마을·과식원(커즈위안), 와이탄 야경 스카이라인.",
+        "tips": "7일 전 무료 취소 가능. 1인 100위안 기준 훠궈 뷔페 점심이 포함돼 있어 2일차 알찬 시내·근교 일주에 좋습니다.",
+        "updatedAt": "2026-12-22",
+        "source": "https://kr.trip.com/package-tours/detail/from-shanghai-2/shanghai-group-tour-76347907/"
+      }
     },
     {
       "id": "trip-pk69077681",
@@ -16128,13 +16208,13 @@
       "rating": null,
       "reviews": null,
       "scores": {},
-      "weak": "",
+      "weak": "전 일정 중·석식 자비 부담(호텔 조식은 객실 옵션에 따라 상이), 영어 가이드 진행, 5일차는 종일 자유시간",
       "loc": "다낭 출발 · 항공+호텔 패키지",
       "locShort": "다낭 출발",
       "room": "",
       "facil": "항공+호텔 패키지 · 1인 최저가 기준(실시간 변동)",
       "price": 490272,
-      "priceNote": "2026-12-10 확인, 1인 최저가",
+      "priceNote": "2026-12-22 확인, 소그룹 5박6일(기존 490,272원 유지)",
       "url": "https://kr.trip.com/package-tours/detail/from-da-nang-1356/da-nang-group-tour-69077681/",
       "pop": 60,
       "officialPhotos": [
@@ -16145,7 +16225,18 @@
       ],
       "officialPhotoSrc": "트립닷컴 상품 대표 이미지",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B2%A0%ED%8A%B8%EB%82%A8%EC%9D%98%20%ED%99%9C%EA%B8%B0%EC%B0%AC%20%ED%95%B4%EC%95%88%20%EB%8F%84%EC%8B%9C%20%EB%8B%A4%EB%82%AD%20%EC%97%AC%ED%96%89%205%EB%B0%956%EC%9D%BC%2C%20%EB%8B%A4%EB%82%AD",
-      "mapsQuery": "베트남의 활기찬 해안 도시 다낭 여행 5박6일, 다낭"
+      "mapsQuery": "베트남의 활기찬 해안 도시 다낭 여행 5박6일, 다낭",
+      "priceCheckedAt": "2026-12-22",
+      "duration": "5박 6일",
+      "includes": "다낭 공항 전용차량 픽업·샌딩, 선택 호텔 5박, 2~4일차 전용차량·영어 가이드, 오행산·호이안 올드타운·미선 유적 입장권, 깜낌 섬 바구니배",
+      "detail": {
+        "transport": "다낭 국제공항 24시간 전용차량 픽업·샌딩 제공, 2~4일차 하루 10시간·100km 기준 투어 차량 운행.",
+        "kids": "최대 9명 노쇼핑 소그룹이며 5일차 종일 자유일정이 있어 아이와 리조트 휴양을 섞기 좋음.",
+        "nearby": "다낭 대성당·용다리·오행산·손짜 반도, 호이안 깜낌 섬 바구니배·올드타운, 미선 유적지.",
+        "tips": "예약 단계에서 '호텔 변경'으로 원하는 리조트와 조식 포함 객실 옵션을 직접 고를 수 있어 가성비 조합이 쉽습니다.",
+        "updatedAt": "2026-12-22",
+        "source": "https://kr.trip.com/package-tours/detail/from-da-nang-1356/da-nang-group-tour-69077681/"
+      }
     },
     {
       "id": "trip-pk68752945",
@@ -16202,13 +16293,13 @@
       "rating": null,
       "reviews": null,
       "scores": {},
-      "weak": "",
+      "weak": "왕복 항공권 및 중·석식 미포함, 영어 가이드 진행, 2일차 일정이 09:00~18:30으로 빡빡한 편",
       "loc": "제주 출발 · 항공+호텔 패키지",
       "locShort": "제주 출발",
       "room": "",
       "facil": "항공+호텔 패키지 · 1인 최저가 기준(실시간 변동)",
       "price": 600686,
-      "priceNote": "2026-12-10 확인, 1인 최저가",
+      "priceNote": "2026-12-22 확인, 최대 4인 소그룹 2박3일(기존 600,686원 유지)",
       "url": "https://kr.trip.com/package-tours/detail/from-jeju-city-737/jeju-city-group-tour-72740165/",
       "pop": 60,
       "officialPhotos": [
@@ -16219,7 +16310,18 @@
       ],
       "officialPhotoSrc": "트립닷컴 상품 대표 이미지",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B5%9C%EA%B3%A0%EC%9D%98%20%EC%97%AC%ED%96%89%EC%A7%80%3A%20%EC%A0%9C%EC%A3%BC%EB%8F%84%20%2B%20%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%202%EB%B0%953%EC%9D%BC%2C%20%EC%A0%9C%EC%A3%BC",
-      "mapsQuery": "최고의 여행지: 제주도 + 대한민국 2박3일, 제주"
+      "mapsQuery": "최고의 여행지: 제주도 + 대한민국 2박3일, 제주",
+      "priceCheckedAt": "2026-12-22",
+      "duration": "2박 3일",
+      "includes": "제주공항 24시간 전용차량 픽업·샌딩, 선택 호텔 2박, 2일차 9시간 전용차량·영어 가이드, 새별프렌즈 동물원·카멜리아 힐·주상절리대 입장권",
+      "detail": {
+        "transport": "제주국제공항 24시간 전용차량 픽업·샌딩 및 2일차 08:00~20:00 사이 9시간 전용차량 이동 포함.",
+        "kids": "최대 4명 소규모 노쇼핑 투어로 새별프렌즈 동물원·돌핀 하이웨이·협재해수욕장 등 아이 친화 코스가 포함.",
+        "nearby": "새별프렌즈 동물원, 카멜리아 힐, 대포해안주상절리대, 협재해수욕장, 애월한담공원 해안도로.",
+        "tips": "24시간 개인 컨시어지 서비스와 호텔 선택 기능이 제공되니, 항공권 시간에 맞춰 공항 픽업을 신청하세요.",
+        "updatedAt": "2026-12-22",
+        "source": "https://kr.trip.com/package-tours/detail/from-jeju-city-737/jeju-city-group-tour-72740165/"
+      }
     },
     {
       "id": "trip-pk70787304",
@@ -16233,13 +16335,13 @@
       "rating": null,
       "reviews": null,
       "scores": {},
-      "weak": "",
+      "weak": "중·석식 자비 부담, 영어 가이드 진행, 경복궁 화요일 휴무 시 대체 명소 진행, 국제선 왕복 항공권 별도",
       "loc": "부산 출발 · 항공+호텔 패키지",
       "locShort": "부산 출발",
       "room": "",
       "facil": "항공+호텔 패키지 · 1인 최저가 기준(실시간 변동)",
       "price": 1675922,
-      "priceNote": "2026-12-10 확인, 1인 최저가",
+      "priceNote": "2026-12-22 확인, 최대 4인 소그룹 4박5일(기존 1,675,922원 유지)",
       "url": "https://kr.trip.com/package-tours/detail/from-seoul-274/seoul-group-tour-70787304/",
       "pop": 60,
       "officialPhotos": [
@@ -16250,7 +16352,18 @@
       ],
       "officialPhotoSrc": "트립닷컴 상품 대표 이미지",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%84%9C%EC%9A%B8%20%2B%20%EB%B6%80%EC%82%B0%204%EB%B0%955%EC%9D%BC%2C%20%EB%B6%80%EC%82%B0",
-      "mapsQuery": "대한민국 서울 + 부산 4박5일, 부산"
+      "mapsQuery": "대한민국 서울 + 부산 4박5일, 부산",
+      "priceCheckedAt": "2026-12-22",
+      "duration": "4박 5일",
+      "includes": "인천/김포/김해공항 전용차량 픽업·샌딩, 서울-부산 국내선 편도 항공, 선택 호텔 4박, 2·4일차 9시간 프라이빗 차량·영어 가이드, 경복궁 입장권",
+      "detail": {
+        "transport": "인천·김포공항 픽업 및 김해공항 샌딩 전용차량 제공, 3일차 서울-부산 편도 국내선 항공 이동 포함.",
+        "kids": "어린이(2~11세) 요금 구분 및 최대 4인 프라이빗 차량 투어라 가족 단위 서울·부산 연계 이동이 편리함.",
+        "nearby": "서울 경복궁·북촌 한옥마을·인사동·남산공원, 부산 감천문화마을·해운대·청사포·해동용궁사.",
+        "tips": "경복궁 휴무일(매주 화요일)이 2일차에 겹치면 대체 코스로 변경되니 출발 요일을 미리 체크해 보세요.",
+        "updatedAt": "2026-12-22",
+        "source": "https://kr.trip.com/package-tours/detail/from-seoul-274/seoul-group-tour-70787304/"
+      }
     },
     {
       "id": "yeogi-seoul-45200",
