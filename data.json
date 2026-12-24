@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24 03:10 KST",
+ "updatedAt": "2026-12-25 03:13 KST",
  "checkedAt": "2026-12-11",
  "note": "평점·리뷰수·위치·객실·시설·가격대는 아고다·여기어때·트립닷컴·마이리얼트립·클룩·쇼핑커넥트 공개 정보를 2026-12-11에 확인한 값. 평점은 10점 만점으로 맞춰 보여 주며, 5점 만점으로 표기된 판매처는 환산값과 원래 표기를 함께 적음. 가격은 확인한 날짜와 조회처 기준 참고가이며 실시간으로 달라짐. 숙소 가격은 12/19~20(토·일) 1박 2인 기준으로 다시 확인함. 확인하지 못한 가격은 '가격 확인 필요'로 표기.",
  "items": [
@@ -12362,19 +12362,19 @@
    "city": "오사카",
    "platform": "트립닷컴",
    "rating": 9.5,
-   "reviews": 181,
+   "reviews": 182,
    "scores": {
     "clean": 9.7,
     "location": 9.6,
     "service": 9.4
    },
-   "weak": "",
+   "weak": "부정 리뷰는 없으나 서비스 대응 속도·조식 메뉴 다양성·객실 청소 세심함 개선 제안",
    "loc": "우메다 · '오사카 역'에서 가까움",
    "locShort": "오사카 역",
    "room": "디럭스 킹룸 · 킹침대 1개",
    "facil": "애프터눈 티 · 실내 수영장 · 프랑스 요리 · 일본식 조식 · 무료 취소",
-   "price": 2285498,
-   "priceNote": "2026-12-10 확인, 12/18 1박 세금·서비스 포함",
+   "price": 1242164,
+   "priceNote": "2026-12-25 확인, 12/26~1/1 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=107956768&cityId=219",
    "pop": 84,
    "officialPhotos": [
@@ -12401,7 +12401,20 @@
    ],
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Waldorf%20Astoria%20Osaka%2C%20%EC%9A%B0%EB%A9%94%EB%8B%A4",
-   "mapsQuery": "Waldorf Astoria Osaka, 우메다"
+   "mapsQuery": "Waldorf Astoria Osaka, 우메다",
+   "priceCheckedAt": "2026-12-25",
+   "detail": {
+    "checkIn": "체크인 15:00 이후이며 연중무휴 24시간 프런트를 운영하고 체크인 전 숙소에 전화로 연락해야 합니다.",
+    "checkOut": "체크아웃은 12:00 이전까지이며 1박당 JPY30,000 보증금이 필요하고 체크아웃 당일에 환불됩니다.",
+    "transport": "JR 오사카역 710m, 지하철 니시우메다역 930m이며 오사카 국제공항까지 15.1km 거리입니다.",
+    "breakfast": "조식 뷔페(양식·일식) 06:30~10:30, 성인 JPY6,500, 6~11세 JPY3,250, 5세 이하 무료입니다.",
+    "pool": "실내 수영장과 사우나, 24시간 피트니스 센터, 스파를 운영하며 수영장과 사우나는 무료입니다.",
+    "kids": "어린이 나이 제한은 없으나 유아용 침대 요청은 불가하고, 어린이 기존 침대 사용 시 추가 요금이 붙을 수 있습니다.",
+    "nearby": "우메다 720m, 오사카역 710m, 우메다 스카이빌딩 720m, 신우메다 시티 760m가 도보 거리입니다.",
+    "tips": "1박당 JPY30,000 보증금이 별도이며 조식은 현장 결제, 18세 미만은 단독 체크인이 불가합니다.",
+    "updatedAt": "2026-12-25",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=107956768&cityId=219"
+   }
   },
   {
    "id": "trip-conrad-osaka",
@@ -12588,20 +12601,20 @@
    "region": "japan",
    "city": "삿포로",
    "platform": "트립닷컴",
-   "rating": 9.5,
-   "reviews": 596,
+   "rating": 9.6,
+   "reviews": 644,
    "scores": {
     "clean": 9.7,
-    "location": 9.7,
+    "location": 9.8,
     "service": 9.5
    },
-   "weak": "",
+   "weak": "방음·청결 불만, 침구·베개 불편 지적(2개 리뷰)",
    "loc": "'삿포로역 역'에서 가까움 · 타마코지 상점가",
    "locShort": "삿포로역 역",
    "room": "스탠다드 더블룸 (금연) · 퀸침대 1개",
    "facil": "맛있는 조식 · 바 · 빼어난 전망 · 탁월한 프라이버시 보호",
-   "price": 547726,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 세금·서비스 포함 표시가",
+   "price": 250549,
+   "priceNote": "2026-12-25 확인, 12/26~1/1 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=129923417&cityId=641",
    "pop": 84,
    "officialPhotos": [
@@ -12629,7 +12642,19 @@
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=THE%20GATE%20HOTEL%20SAPPORO%20by%20HULIC%2C%20%EC%82%BF%ED%8F%AC%EB%A1%9C",
    "mapsQuery": "THE GATE HOTEL SAPPORO by HULIC, 삿포로",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-25",
+   "detail": {
+    "checkIn": "체크인 14:00~24:00이며 최소 연령은 만 18세이고 연중무휴 24시간 프런트를 운영합니다.",
+    "checkOut": "체크아웃은 11:00까지이고 보증금은 없으며 무료 짐 보관과 24시간 프런트를 운영합니다.",
+    "transport": "삿포로역 390m(지하 연결), 지하철역 110m, 삿포로 오카다마 공항까지 8.8km입니다.",
+    "breakfast": "조식 세트 메뉴(양식·일식) 06:30~10:00, 성인 JPY3,800, 6~12세 JPY1,800, 5세 이하 무료입니다.",
+    "pool": "수영장은 없지만 대욕장(욕탕 시설)과 헬스장, 바·식당·카페를 갖추고 라운지 혜택 객실이 있습니다.",
+    "kids": "어린이 나이 제한은 없고 5세 이하 어린이 조식이 무료이며 객실 유형에 따라 침대 추가가 가능합니다.",
+    "nearby": "삿포로역 390m, 오도리 공원 620m, 홋카이도대학 800m, 타마코지 상점가 890m입니다.",
+    "tips": "방음과 청결이 아쉽다는 리뷰가 있고 주차장이 없어 인근 공영주차장을 이용해야 합니다.",
+    "updatedAt": "2026-12-25",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=129923417&cityId=641"
+   }
   },
   {
    "id": "trip-vessel-hotel-campana-susukino",
@@ -12703,19 +12728,19 @@
    "city": "다낭",
    "platform": "트립닷컴",
    "rating": 9.4,
-   "reviews": 3225,
+   "reviews": 3272,
    "scores": {
     "clean": 9.5,
     "location": 9.3,
     "service": 9.5
    },
-   "weak": "",
+   "weak": "온수 공급·방음 부족 불만, 직원 친절·서비스 개선 지적(36개 리뷰)",
    "loc": "My Khe Beach · '용다리'에서 가까움",
    "locShort": "용다리",
    "room": "디럭스 킹룸 · 킹침대 1개",
    "facil": "전용 테라스 · 서비스 최고 · 스카이 바 · 고층빌딩 뷰 · 조식 포함",
-   "price": 55271,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 세금·서비스 포함 표시가",
+   "price": 50709,
+   "priceNote": "2026-12-25 확인, 12/26~1/1 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=12173614&cityId=1356",
    "pop": 87,
    "officialPhotos": [
@@ -12743,7 +12768,19 @@
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=San%20Marino%20Boutique%20Danang%2C%20My%20Khe%20Beach",
    "mapsQuery": "San Marino Boutique Danang, My Khe Beach",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-25",
+   "detail": {
+    "checkIn": "체크인 14:00 이후이며 24시간 프런트를 운영하고 도착 시 직원이 직접 맞이합니다.",
+    "checkOut": "체크아웃은 12:00까지이고 보증금은 없으며 별도 요금의 24시간 공항 셔틀을 운행합니다.",
+    "transport": "다낭 국제공항까지 4.0km(차로 13분), 용다리까지 700m이며 유료 공항·해변 셔틀을 운행합니다.",
+    "breakfast": "조식 뷔페(양식·아시안·현지) 06:30~09:30, 성인 VND300,000, 11세 이하 VND250,000입니다.",
+    "pool": "야외 수영장(루프탑)과 스윔업 바, 스파·마사지실, 24시간 피트니스 센터를 운영합니다.",
+    "kids": "어린이 나이 제한은 없고 아동용 수영장이 있으며, 유아용 침대 요청은 불가하고 추가 침대는 객실별로 다릅니다.",
+    "nearby": "용다리 700m, Oh Morning Spa 580m, 다낭 국제공항 4.0km, 미케 비치까지 약 2.5km입니다.",
+    "tips": "온수 공급과 방음이 약하다는 리뷰가 있으며 조식은 현장 결제이고 09:30에 마감합니다.",
+    "updatedAt": "2026-12-25",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=12173614&cityId=1356"
+   }
   },
   {
    "id": "trip-wink-danang-centre-unscripted-by-hyatt-24-hour-stays",
@@ -12855,19 +12892,19 @@
    "city": "방콕",
    "platform": "트립닷컴",
    "rating": 9.6,
-   "reviews": 5620,
+   "reviews": 5709,
    "scores": {
     "clean": 9.6,
     "location": 9.7,
     "service": 9.6
    },
-   "weak": "",
+   "weak": "객실 청결·일회용품 부족, 직원 응대, 방음·욕실 수온 불안정 지적(41개 리뷰)",
    "loc": "'시암 파라곤'에서 가까움 · 시암 센터 · 시암",
    "locShort": "시암 파라곤",
    "room": "슈페리어 파노라마룸 · 킹침대 1개 또는 싱글 침대 2개",
    "facil": "위치 최고 · 서비스 최고 · 일출 · 일식",
-   "price": 295196,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 세금·서비스 포함 표시가",
+   "price": 284288,
+   "priceNote": "2026-12-25 확인, 12/26~1/1 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=107192874&cityId=359",
    "pop": 90,
    "officialPhotos": [
@@ -12895,7 +12932,19 @@
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Eastin%20Grand%20Hotel%20Phayathai%2C%20%EC%8B%9C%EC%95%94",
    "mapsQuery": "Eastin Grand Hotel Phayathai, 시암",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-25",
+   "detail": {
+    "checkIn": "체크인은 14:00 이후이며 연중무휴 24시간 프런트 데스크를 운영하고 최소 연령은 만 18세입니다.",
+    "checkOut": "체크아웃은 12:00까지이며 보증금 THB1이 신용카드로 결제되고 체크아웃 후 14일 이내 환불됩니다.",
+    "transport": "공항철도·BTS 파야타이역 380m, 돈므앙 국제공항까지 21.5km(차로 24분) 거리입니다.",
+    "breakfast": "조식 뷔페(미국식·아시안·비건·채식·현지) 06:00~11:00, 성인 THB750, 5세 이하 무료입니다.",
+    "pool": "야외 수영장 2곳과 24시간 피트니스 센터, 스파·마사지실, 이그제큐티브 라운지를 운영합니다.",
+    "kids": "어린이 나이 제한은 없고 아동용 수영장과 유모차, 아이 돌봄 서비스(별도 요금)를 제공합니다.",
+    "nearby": "시암 파라곤 1.7km, 시암 센터 1.4km, 센트럴 월드 1.9km, 에라완 사당 2.8km 거리입니다.",
+    "tips": "수영장 2곳 중 고층 수영장 물이 차다는 리뷰가 있으며 조식은 객실 요금에 포함되지 않습니다.",
+    "updatedAt": "2026-12-25",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=107192874&cityId=359"
+   }
   },
   {
    "id": "trip-go-hotel-bangkok-suvarnabhumi-airport",
@@ -13372,19 +13421,19 @@
    "city": "베이징",
    "platform": "트립닷컴",
    "rating": 9.8,
-   "reviews": 26522,
+   "reviews": 26759,
    "scores": {
     "clean": 9.8,
-    "location": 9.8,
+    "location": 9.7,
     "service": 9.9
    },
-   "weak": "",
+   "weak": "객실 냄새·침구 청결, 요청 대응 미흡, 가성비 불만 지적(54개 리뷰)",
    "loc": "'베이징 수도국제공항'에서 가까움 · 베이징 신국제전시센터 · 서우두공항-신국제전시관 지구",
    "locShort": "베이징 수도국제공항",
    "room": "익셉셔널 투베드룸 (창문 없음) · 싱글 침대 2개",
    "facil": "무료 공항 셔틀 서비스 · 무료 짐 보관 서비스 · 서비스 최고 · 동물 체험 · 무료 취소",
-   "price": 47054,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 세금·서비스 포함 표시가",
+   "price": 45119,
+   "priceNote": "2026-12-25 확인, 12/26~1/1 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=80920781&cityId=1",
    "pop": 99,
    "officialPhotos": [
@@ -13412,7 +13461,19 @@
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=VOYAGE%20INTERNATIONAL%20HOTEL%20%28Capital%20Airport%20New%20National%20Exhibition%20Store%29%2C%20%EC%84%9C%EC%9A%B0%EB%91%90%EA%B3%B5%ED%95%AD-%EC%8B%A0%EA%B5%AD%EC%A0%9C%EC%A0%84%EC%8B%9C%EA%B4%80%20%EC%A7%80%EA%B5%AC",
    "mapsQuery": "VOYAGE INTERNATIONAL HOTEL (Capital Airport New National Exhibition Store), 서우두공항-신국제전시관 지구",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-25",
+   "detail": {
+    "checkIn": "체크인 12:00 이후이며 24시간 프런트를 운영하고 무료 공항 픽업·샌딩 셔틀을 제공합니다.",
+    "checkOut": "체크아웃은 12:00까지이며 보증금은 없고 무료 짐 보관과 무료 공항 샌딩을 제공합니다.",
+    "transport": "베이징 수도국제공항까지 3.0km(차로 8분), 지하철 제2터미널역 3.6km이며 무료 셔틀이 운행됩니다.",
+    "breakfast": "조식 뷔페(양식·중식·아시안·채식) 06:00~11:00, 성인 CNY68, 1.2m 미만 어린이 무료입니다.",
+    "pool": "수영장은 없으며 헬스장, 도서관, 티룸, 어린이 놀이공간, 양·다람쥐가 있는 정원을 갖추고 있습니다.",
+    "kids": "0~17세는 침대 추가 없이 무료 투숙하며 1.2m 미만 어린이 조식 무료, 어린이 놀이공간이 있습니다.",
+    "nearby": "베이징 수도국제공항 3.0km, 신국제전시센터 3.1km, 나홍촬영예술관 3.8km 거리입니다.",
+    "tips": "조식은 현장 결제이고 반려동물·보조동물 동반이 불가하며, 객실 냄새·청결 불만 리뷰가 있습니다.",
+    "updatedAt": "2026-12-25",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=80920781&cityId=1"
+   }
   },
   {
    "id": "trip-radisson-hotel-beijing-daxing-airport",
@@ -13549,19 +13610,19 @@
    "city": "광저우",
    "platform": "트립닷컴",
    "rating": 9.6,
-   "reviews": 15358,
+   "reviews": 15562,
    "scores": {
     "clean": 9.7,
     "location": 9.7,
-    "service": 9.6
+    "service": 9.7
    },
-   "weak": "",
+   "weak": "객실 청결·위생, 프런트 데스크 서비스, 방음 문제 개선 제안(71개 리뷰)",
    "loc": "'베이징루 거리'에서 가까움 · 베이징루 지하철역 · 하이주/해주 광장-베이징루/북경로 보행자거리",
    "locShort": "베이징루 거리",
    "room": "스탠다드 퀸룸 · 퀸침대 1개",
    "facil": "아름다운 야경 · 음식 배달 로봇 · 프랑스풍 인테리어 · 서비스 최고 · 무료 취소",
-   "price": 189020,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 세금·서비스 포함 표시가",
+   "price": 209423,
+   "priceNote": "2026-12-25 확인, 12/26~1/1 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=110021953&cityId=32",
    "pop": 99,
    "officialPhotos": [
@@ -13589,7 +13650,19 @@
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mercure%20Guangzhou%20Beijing%20Road%20Pedestrian%20Street%20Hotel%2C%20%ED%95%98%EC%9D%B4%EC%A3%BC/%ED%95%B4%EC%A3%BC%20%EA%B4%91%EC%9E%A5-%EB%B2%A0%EC%9D%B4%EC%A7%95%EB%A3%A8/%EB%B6%81%EA%B2%BD%EB%A1%9C%20%EB%B3%B4%ED%96%89%EC%9E%90%EA%B1%B0%EB%A6%AC",
    "mapsQuery": "Mercure Guangzhou Beijing Road Pedestrian Street Hotel, 하이주/해주 광장-베이징루/북경로 보행자거리",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-25",
+   "detail": {
+    "checkIn": "체크인 15:00 이후이며 연중무휴 24시간 프런트와 셀프 체크인 키오스크를 운영합니다.",
+    "checkOut": "체크아웃은 12:00까지이며 보증금은 없고 모든 국가·지역 투숙객이 이용할 수 있습니다.",
+    "transport": "지하철 베이징루역 270m, 광저우역 4.35km이며 바이윈 국제공항까지 33.2km(차로 44분)입니다.",
+    "breakfast": "조식 뷔페 07:00~10:00, 성인 CNY78, 12세 이하 어린이 무료이며 현장 결제입니다.",
+    "pool": "수영장은 없으며 30층 세탁실·헬스장, 식당(중식·현지식), 로비 바, 서비스 로봇을 갖췄습니다.",
+    "kids": "어린이 나이 제한은 없고 0~17세는 침대 추가 없이 무료 투숙하며 12세 이하 조식도 무료입니다.",
+    "nearby": "광저우 대불사 200m, 베이징루 거리 430m, 해주광장 860m, 베이징루 지하철역 280m입니다.",
+    "tips": "호텔 주차장이 없어 인근 공영주차장을 이용해야 하며, 침대 추가는 모든 객실에서 요청할 수 없습니다.",
+    "updatedAt": "2026-12-25",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=110021953&cityId=32"
+   }
   },
   {
    "id": "trip-ka-lai-waikiki-beach-lxr-hotels-resorts",
@@ -14913,20 +14986,20 @@
    "region": "korea",
    "city": "부산",
    "platform": "트립닷컴",
-   "rating": 9.3,
-   "reviews": 424,
+   "rating": 9.4,
+   "reviews": 456,
    "scores": {
     "clean": 9.7,
     "location": 9.7,
-    "service": 9.0
+    "service": 9.1
    },
-   "weak": "",
+   "weak": "객실 청소·수건 교체 불충분, 기본 비품 요청 필요, 직원 응대 부족 지적(9개 리뷰)",
    "loc": "'해운대해수욕장'에서 가까움 · 해운대 지하철역 · 해운대/센텀시티",
    "locShort": "해운대해수욕장",
    "room": "슈페리어(뷰프리/더블) · 더블 침대 1개",
    "facil": "편안한 객실 · 고층빌딩 뷰 · 서비스 최고 · 신규 오픈 · 무료 취소",
-   "price": 173649,
-   "priceNote": "2026-12-10 확인, 12/18 1박 세금·서비스 포함",
+   "price": 130765,
+   "priceNote": "2026-12-25 확인, 12/26~1/1 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=133399783&cityId=253",
    "pop": 83,
    "officialPhotos": [
@@ -14953,7 +15026,20 @@
    ],
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Palatium%20Haeundae%20by%20SONO%20Felice%2C%20%ED%95%B4%EC%9A%B4%EB%8C%80/%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0",
-   "mapsQuery": "Palatium Haeundae by SONO Felice, 해운대/센텀시티"
+   "mapsQuery": "Palatium Haeundae by SONO Felice, 해운대/센텀시티",
+   "priceCheckedAt": "2026-12-25",
+   "detail": {
+    "checkIn": "체크인 15:00~22:00이며 22시 이후 입실은 사전에 프런트(051-710-7630)로 연락해야 합니다.",
+    "checkOut": "체크아웃은 11:00 이전까지이며 늦은 체크아웃은 추가요금이 발생하고 보증금은 없습니다.",
+    "transport": "해운대역 350m, 해운대해수욕장 270m 거리이며 김해국제공항까지 직선거리 19.4km입니다.",
+    "breakfast": "조식 뷔페 07:00~10:00, 성인 40,000원, 3~6세 15,000원, 7~12세 25,000원이고 현장 결제입니다.",
+    "pool": "수영장은 없지만 무료 헬스장, 짐 보관, 식당·카페·편의점과 무료 전용 주차장을 운영합니다.",
+    "kids": "만 3세 이상만 투숙 가능하고 1인 추가 시 1박 11,000원(7세 미만 면제), 소파베드 44,000원입니다.",
+    "nearby": "해운대해수욕장 270m, 씨라이프 부산 아쿠아리움 240m, 해운대 구남로 문화광장 140m입니다.",
+    "tips": "입실이 15~22시로 제한되고 조식은 현장 결제이니 22시 이후 도착 시 미리 프런트에 연락하세요.",
+    "updatedAt": "2026-12-25",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=133399783&cityId=253"
+   }
   },
   {
    "id": "trip-arban-hotel",
@@ -18591,14 +18677,14 @@
    "city": "세부",
    "platform": "여기어때",
    "rating": 8.5,
-   "reviews": 23049,
+   "reviews": 23119,
    "scores": {},
    "loc": "라후그, 세부 시티, 필리핀 · 세부 (CEB-막탄 - 세부 국제공항) 8.3km",
    "locShort": "라후그, 세부",
    "room": "Superior (2 Single Beds) · 호텔 4성급",
    "facil": "무료 Wi-Fi (모든 객실) · 스파 · 사우나 · 숙소 내 피트니스 센터 입장 · 조식 서비스 · 셀프 주차 (무료)",
-   "price": 52662,
-   "priceNote": "2026-12-10 00:20 KST 확인, 12/12~13 1박 2인 최저가(쿠폰 적용가)",
+   "price": 51705,
+   "priceNote": "2026-12-25 03:15 KST 확인, 2027-01-26~27 1박 2인 최저가(3% 쿠폰 적용가)",
    "url": "https://www.yeogi.com/overseas-accommodations/210054",
    "pop": 76,
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mandarin+Plaza+Hotel%2C+%EC%84%B8%EB%B6%80%2C+%ED%95%84%EB%A6%AC%ED%95%80",
@@ -18625,7 +18711,21 @@
      "label": "숙소"
     }
    ],
-   "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)"
+   "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)",
+   "weak": "대로변 차·오토바이 소음, 뜨거운 물 부족, 조식 가짓수 적음 지적(일부 리뷰)",
+   "priceCheckedAt": "2026-12-25",
+   "detail": {
+    "checkIn": "체크인 15:00 이후이며 프런트 직원이 안내하고 최소 체크인 연령은 만 18세입니다.",
+    "checkOut": "체크아웃은 12:00까지이며 숙소당 PHP2,000 보증금이 숙박 기간 중 1회 부과됩니다.",
+    "transport": "세부 막탄 국제공항까지 8.3km, 아얄라 센터까지 300m, 아얄라 몰까지 1.2km 거리입니다.",
+    "breakfast": "주문 조식이 06:00~10:00 운영되며 성인 PHP688, 어린이 PHP488 수준입니다.",
+    "pool": "수영장은 07:00~20:00 운영하며 스파·사우나·피트니스 센터와 3층 수영장·헬스장이 있습니다.",
+    "kids": "어린이 동반은 가능하나 발코니·테라스 등 야외 공간이 있어 어린이가 있으면 숙소에 미리 확인하세요.",
+    "nearby": "아얄라 센터 300m, 아얄라 몰 1.2km, 로빈슨 플라자 1.5km, 세부 SM시티 1.9km입니다.",
+    "tips": "반려동물은 안내견 포함 전면 금지이며, 체크인 시 신분증과 보증금 PHP2,000을 준비하세요.",
+    "updatedAt": "2026-12-25",
+    "source": "https://www.yeogi.com/overseas-accommodations/210054"
+   }
   },
   {
    "id": "yeogi-cebu-1193620",
@@ -18866,14 +18966,14 @@
    "city": "발리",
    "platform": "여기어때",
    "rating": 9,
-   "reviews": 5438,
+   "reviews": 5454,
    "scores": {},
    "loc": "우붓 도심, 우붓, 인도네시아 · 덴파사르 (DPS-응우라라이 국제공항) 27.3km",
    "locShort": "우붓 도심, 발리",
    "room": "Deluxe Room · 리조트 5성급",
    "facil": "무료 Wi-Fi (모든 객실) · 아동용 수영장 · 수영장 일광욕 의자 · 스파 · 스파 트리트먼트 룸 · 숙소 내 피트니스 센터 입장",
-   "price": 166603,
-   "priceNote": "2026-12-10 00:20 KST 확인, 12/12~13 1박 2인 최저가(쿠폰 적용가)",
+   "price": 181385,
+   "priceNote": "2026-12-25 03:15 KST 확인, 2027-01-26~27 1박 2인 최저가",
    "url": "https://www.yeogi.com/overseas-accommodations/61941",
    "pop": 69,
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Alaya+Resort+Ubud%2C+%EB%B0%9C%EB%A6%AC%2C+%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84",
@@ -18900,7 +19000,21 @@
      "label": "숙소"
     }
    ],
-   "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)"
+   "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)",
+   "weak": "수압 약함, 수영장 조기 마감, 어린이 놀거리 적음 지적(일부 리뷰)",
+   "priceCheckedAt": "2026-12-25",
+   "detail": {
+    "checkIn": "체크인 15:00 이후이며 최소 연령은 만 18세이고 비대면 체크인·체크아웃을 운영합니다.",
+    "checkOut": "체크아웃은 12:00까지이며 추가 요금을 내면 늦은 체크아웃이 가능합니다(객실 상황에 따라).",
+    "transport": "응우라라이 국제공항까지 27.3km이며 유료 공항 셔틀(차량당 IDR1,089,000, 정원 3명)을 운행합니다.",
+    "breakfast": "주문 조식이 07:00~10:30 운영되며 성인 IDR292,875, 어린이 IDR140,580 수준입니다.",
+    "pool": "수영장과 아동용 수영장, 스파·마사지실·피트니스 센터, 요가 클래스를 운영합니다.",
+    "kids": "만 8세 이하 어린이 1명은 기존 침대 사용 시 무료이며 탁아 서비스와 아동용 수영장이 있습니다.",
+    "nearby": "우붓 원숭이 숲 480m, 와양 꿀릿 260m, 아궁 라이 미술관 470m, 우붓 전통예술시장 1.2km입니다.",
+    "tips": "녜삐(침묵의 날)에는 24시간 숙소 내 체류가 의무이고 체크인·체크아웃과 공항 운항이 중단됩니다.",
+    "updatedAt": "2026-12-25",
+    "source": "https://www.yeogi.com/overseas-accommodations/61941"
+   }
   },
   {
    "id": "yeogi-taipei-178779",
@@ -19141,14 +19255,14 @@
    "city": "마카오",
    "platform": "여기어때",
    "rating": 8.2,
-   "reviews": 29941,
+   "reviews": 29945,
    "scores": {},
    "loc": "마카오, 마카오 특별행정구 · 마카오(MFM-마카오 국제공항) 5.1km",
    "locShort": "마카오",
    "room": "수페리어 트윈룸 · 호텔 5성급",
    "facil": "무료 Wi-Fi (모든 객실) · 수영장 일광욕 의자 · 사우나 · 숙소 내 피트니스 센터 입장 · 조식 서비스 · 주차 (한정된 공간)",
-   "price": 95506,
-   "priceNote": "2026-12-10 00:20 KST 확인, 12/12~13 1박 2인 최저가(쿠폰 적용가)",
+   "price": 83759,
+   "priceNote": "2026-12-25 03:15 KST 확인, 2027-01-26~27 1박 2인 최저가",
    "url": "https://www.yeogi.com/overseas-accommodations/46330",
    "pop": 76,
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel+Royal+Macau%2C+%EB%A7%88%EC%B9%B4%EC%98%A4%2C+%EB%A7%88%EC%B9%B4%EC%98%A4+%ED%8A%B9%EB%B3%84%ED%96%89%EC%A0%95%EA%B5%AC",
@@ -19175,7 +19289,21 @@
      "label": "숙소"
     }
    ],
-   "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)"
+   "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)",
+   "weak": "노후 시설·객실 먼지와 냄새 등 위생 불만, 체크인 지연 사례(일부 리뷰)",
+   "priceCheckedAt": "2026-12-25",
+   "detail": {
+    "checkIn": "체크인 15:00 이후이며 최소 체크인 연령은 만 18세, 체크인 시 보증금이 필요합니다.",
+    "checkOut": "체크아웃은 11:00까지이며 숙소당 HKD500 보증금이 숙박 기간 중 1회 부과됩니다.",
+    "transport": "마카오 국제공항까지 5.1km, 세나도 광장까지 차로 2분, 코타이 스트립까지 차로 9분입니다.",
+    "breakfast": "조식 뷔페 07:00~10:00 운영이며 성인과 어린이 모두 HKD110 수준입니다.",
+    "pool": "수영장은 07:00~21:00 운영하고 스파·사우나·한증실·피트니스 센터를 갖추고 있습니다.",
+    "kids": "만 12세 이하 어린이 1명은 기존 침대 사용 시 무료 투숙할 수 있으며 이용 상황에 따라 객실 연결이 가능합니다.",
+    "nearby": "바스코 다 가마 정원 60m, 마카오 박물관 520m, 루 림 록 정원 480m, 기아 힐 방공호 320m입니다.",
+    "tips": "파두 레스토랑은 수요일, 카탈파 가든은 월요일 휴무이며 셀프 주차는 1일 HKD480입니다.",
+    "updatedAt": "2026-12-25",
+    "source": "https://www.yeogi.com/overseas-accommodations/46330"
+   }
   },
   {
    "id": "yeogi-macau-69077",
