@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25 03:13 KST",
- "checkedAt": "2026-12-11",
+ "updatedAt": "2026-12-26 03:09 KST",
+ "checkedAt": "2026-12-26",
  "note": "평점·리뷰수·위치·객실·시설·가격대는 아고다·여기어때·트립닷컴·마이리얼트립·클룩·쇼핑커넥트 공개 정보를 2026-12-11에 확인한 값. 평점은 10점 만점으로 맞춰 보여 주며, 5점 만점으로 표기된 판매처는 환산값과 원래 표기를 함께 적음. 가격은 확인한 날짜와 조회처 기준 참고가이며 실시간으로 달라짐. 숙소 가격은 12/19~20(토·일) 1박 2인 기준으로 다시 확인함. 확인하지 못한 가격은 '가격 확인 필요'로 표기.",
  "items": [
   {
@@ -12255,25 +12255,25 @@
   {
    "id": "trip-the-tokyo-edition-ginza",
    "name": "도쿄 에디션, 긴자",
-   "nameLocal": "",
+   "nameLocal": "The Tokyo Edition, Ginza",
    "type": "stay",
    "region": "japan",
    "city": "도쿄",
    "platform": "트립닷컴",
-   "rating": 9.4,
-   "reviews": 174,
+   "rating": 9.5,
+   "reviews": 177,
    "scores": {
     "clean": 9.5,
     "location": 9.6,
     "service": 9.5
    },
-   "weak": "",
+   "weak": "객실이 좁고 주변 건물에 둘러싸여 도시 전망이 제한적이며 조식 응대가 느렸다는 일부 의견이 있습니다.",
    "loc": "긴자 · 도쿄 도심부",
    "locShort": "긴자",
    "room": "디럭스 킹룸 - 시티 뷰 · 킹침대 1개",
    "facil": "스카이 바 · 서비스 최고 · 옥상 레스토랑 · 애프터눈 티",
-   "price": 2601565,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 세금·서비스 포함 표시가",
+   "price": 2495383,
+   "priceNote": "2026-12-26 확인, 12/27~1/2 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=113698633&cityId=228",
    "pop": 83,
    "officialPhotos": [
@@ -12301,7 +12301,19 @@
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Tokyo%20Edition%2C%20Ginza%2C%20%EA%B8%B4%EC%9E%90",
    "mapsQuery": "The Tokyo Edition, Ginza, 긴자",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-26",
+   "detail": {
+    "checkIn": "체크인은 15:00 이후, 연중무휴 24시간 프런트를 운영하고 최소 체크인 연령은 만 18세입니다.",
+    "checkOut": "체크아웃은 12:00 이전이며 1박당 JPY20,000 보증금이 필요하고 체크아웃 당일 환불됩니다.",
+    "transport": "지하철 긴자이초메역 180m, 유라쿠초역 490m이고 하네다 공항까지 차로 17.6km·약 24분입니다.",
+    "breakfast": "조식 세트 메뉴 07:00~10:30, 성인·13~17세 JPY6,300, 12세 이하 JPY3,500이며 현장 결제입니다.",
+    "pool": "수영장은 없고 24시간 피트니스 센터, 레스토랑 2곳과 4개의 바·라운지를 운영합니다.",
+    "kids": "어린이 나이 제한이 없고 아동용 목욕가운·슬리퍼·장난감·보드게임을 제공하며 12세 이하 조식 JPY3,500입니다.",
+    "nearby": "긴자 도보 100m 이내, 긴자이초메역 180m, 도쿄국제포럼 590m, 쓰키지 아우터 마켓 800m 거리입니다.",
+    "tips": "주차장이 없어 근처 공영주차장을 이용해야 하고 1박당 JPY20,000 보증금, 반려동물 동반은 불가합니다.",
+    "updatedAt": "2026-12-26",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=113698633&cityId=228"
+   }
   },
   {
    "id": "trip-tokyo-prince-hotel",
@@ -12419,25 +12431,25 @@
   {
    "id": "trip-conrad-osaka",
    "name": "콘래드 오사카",
-   "nameLocal": "",
+   "nameLocal": "Conrad Osaka",
    "type": "stay",
    "region": "japan",
    "city": "오사카",
    "platform": "트립닷컴",
    "rating": 9.4,
-   "reviews": 210,
+   "reviews": 212,
    "scores": {
-    "clean": 9.6,
+    "clean": 9.5,
     "location": 9.4,
-    "service": 9.2
+    "service": 9.3
    },
-   "weak": "",
+   "weak": "일부 고객은 직원 응대 지연과 스파 위치 안내 미흡, 짐 정리 대응 지연을 지적했습니다.",
    "loc": "나카노시마 · '오사카 역'에서 가까움",
    "locShort": "오사카 역",
    "room": "프리미엄 뷰 트윈룸 · 싱글 침대 2개",
    "facil": "스카이 바 · 일몰 뷰 · 실내 온수 수영장 · 야경 전망",
-   "price": 1920549,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 세금·서비스 포함 표시가",
+   "price": 1202730,
+   "priceNote": "2026-12-26 확인, 12/27~1/2 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=8033133&cityId=219",
    "pop": 83,
    "officialPhotos": [
@@ -12465,7 +12477,19 @@
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Conrad%20Osaka%2C%20%EB%82%98%EC%B9%B4%EB%85%B8%EC%8B%9C%EB%A7%88",
    "mapsQuery": "Conrad Osaka, 나카노시마",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-26",
+   "detail": {
+    "checkIn": "체크인은 15:00 이후, 연중무휴 24시간 프런트를 운영하고 최소 체크인 연령은 만 18세입니다.",
+    "checkOut": "체크아웃은 12:00 이전이며 1박당 JPY20,000 보증금이 필요하고 체크아웃 후 7일 이내 환불됩니다.",
+    "transport": "지하철 히고바시역 <100m, 오사카역 890m이고 이타미 공항 15.2km, 간사이 공항 37.6km 거리입니다.",
+    "breakfast": "조식 뷔페(미국식·컨티넨탈·이탈리아식·채식) 06:30~10:30, 성인 JPY5,000, 6~12세 JPY2,500, 5세 이하 무료입니다.",
+    "pool": "실내 온수 수영장과 사우나·스파·마사지실·헬스장을 갖추고 있으며 40층 스카이 바와 레스토랑 3곳이 있습니다.",
+    "kids": "어린이 나이 제한이 없고 만 5세 이하 조식 무료, 어린이 식사 가능·어린이용 칫솔을 제공합니다.",
+    "nearby": "지하철 히고바시역 <100m, 오사카역 890m, 우메다 800m, 나카노시마 페스티벌 홀 200m 거리입니다.",
+    "tips": "1박당 JPY20,000 보증금이 별도이고 주차는 JPY3,700, 조식은 현장 결제이며 반려동물 동반은 불가합니다.",
+    "updatedAt": "2026-12-26",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=8033133&cityId=219"
+   }
   },
   {
    "id": "trip-nishitetsu-hotel-croom-hakata-gion-kushida-shrine",
@@ -13667,25 +13691,25 @@
   {
    "id": "trip-ka-lai-waikiki-beach-lxr-hotels-resorts",
    "name": "카라이 와이키키 비치 LXR 호텔 & 리조트",
-   "nameLocal": "",
+   "nameLocal": "Ka Laʻi Waikiki Beach, LXR Hotels & Resorts",
    "type": "stay",
    "region": "oceania",
    "city": "호놀룰루",
    "platform": "트립닷컴",
    "rating": 9.4,
-   "reviews": 193,
+   "reviews": 197,
    "scores": {
     "clean": 9.6,
     "location": 9.3,
     "service": 9.3
    },
-   "weak": "",
+   "weak": "일부 고객은 성수기 체크인 지연과 객실 청결 상태가 미흡했다는 점을 언급했습니다.",
    "loc": "와이키키 · '와이키키 해변'에서 가까움",
    "locShort": "와이키키 해변",
    "room": "디럭스 일부 오션 뷰룸 - 킹 침대 1개 및 소파베드 포함 · 킹침대 1개 & 소파침대 1개",
    "facil": "서비스 최고 · 오션 뷰 · 인피니티 풀 · 가든 레스토랑",
-   "price": 996855,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 세금·서비스 포함 표시가",
+   "price": 1210157,
+   "priceNote": "2026-12-26 확인, 12/27~1/2 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=1523127&cityId=757",
    "pop": 83,
    "officialPhotos": [
@@ -13713,30 +13737,42 @@
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ka%20La%CA%BBi%20Waikiki%20Beach%2C%20LXR%20Hotels%20%26%20Resorts%2C%20%EC%99%80%EC%9D%B4%ED%82%A4%ED%82%A4",
    "mapsQuery": "Ka Laʻi Waikiki Beach, LXR Hotels & Resorts, 와이키키",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-26",
+   "detail": {
+    "checkIn": "체크인은 16:00 이후이며 연중무휴 24시간 프런트를 운영하고 최소 체크인 연령은 만 21세입니다.",
+    "checkOut": "체크아웃은 12:00 이전이며 1박당 USD100 보증금이 필요하고 체크아웃 당일 결제 계좌로 환불됩니다.",
+    "transport": "와이키키 비치 워크 도보 3분, 로얄 하와이안 센터 도보 5분이고 호놀룰루 공항까지 14.1km·약 20분입니다.",
+    "breakfast": "조식 뷔페(미국식) 07:30~10:30, 성인 USD59.31, 6~12세 USD19, 5세 이하 무료이며 현장 결제입니다.",
+    "pool": "인피니티 풀과 온수 야외 수영장, 어린이 수영장을 운영하고 24시간 피트니스 센터와 스파가 있습니다.",
+    "kids": "어린이 나이 제한이 없고 어린이 수영장·아동용 목욕가운·장난감·유모차·책을 제공하며 5세 이하 조식 무료입니다.",
+    "nearby": "와이키키 해변 780m, 와이키키 비치 워크 270m, 포트 드루시 해변 공원 300m 거리입니다.",
+    "tips": "주차는 USD55/일, 반려견 동반은 USD150/숙박이며 1박당 USD100 보증금과 현장 조식 결제가 필요합니다.",
+    "updatedAt": "2026-12-26",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=1523127&cityId=757"
+   }
   },
   {
    "id": "trip-prince-waikiki",
    "name": "프린스 와이키키",
-   "nameLocal": "",
+   "nameLocal": "Prince Waikiki",
    "type": "stay",
    "region": "oceania",
    "city": "호놀룰루",
    "platform": "트립닷컴",
    "rating": 9.1,
-   "reviews": 309,
+   "reviews": 319,
    "scores": {
     "clean": 9.3,
-    "location": 9.3,
-    "service": 9.0
+    "location": 9.2,
+    "service": 8.9
    },
-   "weak": "",
+   "weak": "주차 요금이 높은데 사전 안내가 없고 프런트 응대·객실 소음·청결 개선이 필요하다는 의견이 있습니다.",
    "loc": "와이키키 · '와이키키 해변'에서 가까움",
    "locShort": "와이키키 해변",
    "room": "오션 프론트 하버 - 킹사이즈침대 1개 · 킹침대 1개",
    "facil": "호평받는 다이닝 옵션 · 오션 뷰 · 위치 최고 · 해수풀 · 무료 취소",
-   "price": 478890,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 세금·서비스 포함 표시가",
+   "price": 441590,
+   "priceNote": "2026-12-26 확인, 12/27~1/2 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=729855&cityId=757",
    "pop": 83,
    "officialPhotos": [
@@ -13764,7 +13800,19 @@
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Prince%20Waikiki%2C%20%EC%99%80%EC%9D%B4%ED%82%A4%ED%82%A4",
    "mapsQuery": "Prince Waikiki, 와이키키",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-26",
+   "detail": {
+    "checkIn": "체크인은 15:00 이후, 연중무휴 24시간 프런트를 운영하고 최소 체크인 연령은 만 18세입니다.",
+    "checkOut": "체크아웃은 11:00 이전이며 1박당 USD100 보증금이 필요하고 체크아웃 당일 환불됩니다.",
+    "transport": "알라모아나 센터 도보 6분, 와이키키 해변 710m, 호놀룰루 공항까지 12.7km·약 20분 거리입니다.",
+    "breakfast": "조식 뷔페(양식·일식) 월~토 06:30~10:30, 일 06:30~09:00, 성인 USD40.84, 6~10세 USD20.42, 5세 이하 무료입니다.",
+    "pool": "해수 수영장과 성인 전용 수영장 2곳, 풀 바를 운영하고 24시간 피트니스 센터가 있습니다.",
+    "kids": "어린이 나이 제한이 없고 어린이 식사가 가능하며 5세 이하 조식 무료, 6~10세 조식 USD20.42입니다.",
+    "nearby": "알라모아나 공원 450m, 와이키키 해변 710m, 힐튼 라군 730m, 알라모아나 센터 도보 6분입니다.",
+    "tips": "주차는 셀프·발렛 모두 별도 요금(약 USD47/일)이고 1박당 USD100 보증금, 반려동물 동반은 불가합니다.",
+    "updatedAt": "2026-12-26",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=729855&cityId=757"
+   }
   },
   {
    "id": "trip-sheraton-waikiki-beach-resort",
@@ -13921,25 +13969,25 @@
   {
    "id": "trip-the-tsubaki-tower",
    "name": "더 츠바키 타워",
-   "nameLocal": "",
+   "nameLocal": "The Tsubaki Tower",
    "type": "stay",
    "region": "oceania",
    "city": "괌",
    "platform": "트립닷컴",
    "rating": 9.4,
-   "reviews": 178,
+   "reviews": 181,
    "scores": {
     "clean": 9.7,
     "location": 9.0,
     "service": 9.4
    },
-   "weak": "",
+   "weak": "체크인 대기와 응대 혼선, 객실 청소 상태와 룸서비스 품질 개선이 필요하다는 일부 의견이 있습니다.",
    "loc": "타뮤닝 투몬 · 'Crystal Chapel'에서 가까움 · 투몬",
    "locShort": "Crystal Chapel",
    "room": "Camellia Two Double Room · 더블 침대 2개",
    "facil": "오션 뷰 · 인피니티 풀 · 편안한 객실 · 풀 바 · 무료 취소",
-   "price": 632239,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 세금·서비스 포함 표시가",
+   "price": 630470,
+   "priceNote": "2026-12-26 확인, 12/27~1/2 기준 트립닷컴 참고 최저가",
    "url": "https://kr.trip.com/hotels/detail/?hotelId=47395785&cityId=753",
    "pop": 83,
    "officialPhotos": [
@@ -13967,7 +14015,19 @@
    "officialPhotoSrc": "트립닷컴 숙소 갤러리(숙소 제공 공식 사진)",
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Tsubaki%20Tower%2C%20%ED%88%AC%EB%AA%AC",
    "mapsQuery": "The Tsubaki Tower, 투몬",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-26",
+   "detail": {
+    "checkIn": "체크인은 15:00 이후, 연중무휴 24시간 프런트를 운영하고 최소 체크인 연령은 만 18세입니다.",
+    "checkOut": "체크아웃은 12:00 이전이며 USD100 보증금이 숙박당 1회 부과되고 반려동물 동반은 불가합니다.",
+    "transport": "안토니오 B. 원 팻 국제공항까지 5.2km·약 11분이고, 무료 공항 픽업과 무료 해변 셔틀을 운영합니다.",
+    "breakfast": "조식 뷔페(콘티넨탈) 07:00~10:00, 성인 USD44, 12~17세 USD40, 11세 이하 USD26이며 현장 결제입니다.",
+    "pool": "인피니티 풀과 야외 수영장을 운영하며 야간 음악 분수쇼를 볼 수 있고 스파·헬스장·골프장이 있습니다.",
+    "kids": "어린이 나이 제한이 없고 어린이 놀이공간·어린이 식사가 가능하며 11세 이하 조식은 USD26입니다.",
+    "nearby": "투몬 샌드 플라자 150m, Crystal Chapel 150m, 건 해변 500m, 타오타오타시 비치쇼 560m 거리입니다.",
+    "tips": "셀프 주차는 무료이고 USD100 보증금이 별도이며, 조식은 현장 결제하고 만 18세 이상만 체크인됩니다.",
+    "updatedAt": "2026-12-26",
+    "source": "https://kr.trip.com/hotels/detail/?hotelId=47395785&cityId=753"
+   }
   },
   {
    "id": "trip-dusit-thani-guam-resort",
@@ -17665,14 +17725,14 @@
    "city": "오사카",
    "platform": "여기어때",
    "rating": 8.9,
-   "reviews": 50881,
+   "reviews": 51181,
    "scores": {},
    "loc": "기타, 오사카, 일본 · 오사카 (ITM-이타미 공항) 10.8km",
    "locShort": "기타, 오사카",
    "room": "13-23층 더블(금연) · 호텔 4성급",
    "facil": "무료 Wi-Fi (모든 객실) · 24시간 피트니스 시설 · 조식 서비스 · 셀프 주차 (추가 비용 발생) · 24시간 프런트 데스크 · 코인 세탁소",
-   "price": 170297,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 2인 최저가(쿠폰 적용 표시가)",
+   "price": 153627,
+   "priceNote": "2026-12-26 03:09 KST 확인, 2027-01-26~27 1박 2인 최저가(15% 쿠폰 적용가)",
    "url": "https://www.yeogi.com/overseas-accommodations/14125",
    "pop": 83,
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel+Hankyu+RESPIRE+OSAKA%2C+%EC%98%A4%EC%82%AC%EC%B9%B4%2C+%EC%9D%BC%EB%B3%B8",
@@ -17700,7 +17760,20 @@
     }
    ],
    "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-26",
+   "detail": {
+    "checkIn": "체크인은 15:00부터이며 셀프 체크인을 운영하고 만 18세 이상, 모든 투숙객의 여권 등록이 필요합니다.",
+    "checkOut": "체크아웃은 12:00까지이며 짐 보관 서비스와 코인 세탁소, 공용 전자레인지를 이용할 수 있습니다.",
+    "transport": "우메다역(한큐) 220m, 오사카역 260m, 이타미 공항 10.8km 거리이고 리무진버스 정류장이 가깝습니다.",
+    "breakfast": "조식 뷔페는 07:00~10:00 운영하고 1인당 JPY3,200 수준이며 리뷰에서 깔끔하고 맛있다는 평가가 있습니다.",
+    "pool": "수영장은 없고 24시간 피트니스 시설과 정원, 공용 전자레인지·정수기를 운영합니다.",
+    "kids": "만 5세 이하 아동은 침구 추가 없이 무료로 투숙할 수 있으며 전용 욕실과 비데가 갖춰져 있습니다.",
+    "nearby": "그랜드 프런트 오사카 몰 160m, 루쿠아 오사카 200m, 한큐백화점 280m, 우메다 스카이빌딩 도보 10분 이내입니다.",
+    "tips": "주차는 1박 JPY3,000, 도시세가 1인 1박 JPY100~10,000 별도이며 현금 결제는 받지 않습니다.",
+    "updatedAt": "2026-12-26",
+    "source": "https://www.yeogi.com/overseas-accommodations/14125"
+   },
+   "weak": "객실이 좁아 캐리어 펴기 어렵고 어매니티 종류가 적으며 일부 객실은 오래된 느낌과 슬리퍼 부재가 언급됩니다."
   },
   {
    "id": "yeogi-osaka-31996",
@@ -17987,14 +18060,14 @@
    "city": "오키나와",
    "platform": "여기어때",
    "rating": 9.0,
-   "reviews": 29023,
+   "reviews": 30846,
    "scores": {},
    "loc": "미하마, 차탄, 일본 · 나하 (OKA) 15.8km",
    "locShort": "미하마, 오키나와",
    "room": "별관 컴팩트 트윈(금연) · 리조트 3.5성급",
    "facil": "실외 수영장 · 숙소 내 주차장 · 대중 목욕탕",
-   "price": 196091,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 2인 최저가(쿠폰 적용 표시가)",
+   "price": 258984,
+   "priceNote": "2026-12-26 03:09 KST 확인, 2027-01-26~27 1박 2인 최저가(6% 쿠폰 적용가)",
    "url": "https://www.yeogi.com/overseas-accommodations/40951",
    "pop": 84,
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Vessel+Hotel+Campana+Okinawa%2C+%EC%98%A4%ED%82%A4%EB%82%98%EC%99%80%2C+%EC%9D%BC%EB%B3%B8",
@@ -18022,7 +18095,20 @@
     }
    ],
    "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-26",
+   "detail": {
+    "checkIn": "체크인은 16:00부터, 체크아웃은 10:00까지이며 체크인 시 일본 숙박세가 별도 부과됩니다(1인 1박 200엔 이상).",
+    "checkOut": "체크아웃은 10:00까지로 이른 편이고 전망 대욕장은 6:00~10:00, 15:00~25:00 운영합니다.",
+    "transport": "나하 공항에서 차로 40분, 셔틀버스 차탄 라이너로 약 50분이며 평면·입체 주차장 243대가 무료입니다.",
+    "breakfast": "조식 레스토랑은 07:00~10:30(라스트 오더 10:00) 운영하며 현지 오키나와 메뉴와 블루씰 아이스크림이 호평입니다.",
+    "pool": "실외 수영장(하계 스카이 풀)과 오션뷰 전망 대욕장을 운영하며 대욕장은 본관·별관 모두 이용할 수 있습니다.",
+    "kids": "18세 이하 아동 동반 숙박이 무료이고 기저귀·물티슈 등 아동용 대여 용품을 무료로 제공합니다.",
+    "nearby": "아메리칸 빌리지 도보권(데포아일랜드 80m, 아메리칸 디포 220m)이고 선셋 비치가 바로 앞입니다.",
+    "tips": "주차장이 무료이고 웰컴 드링크를 제공하며, 공사로 일부 오션뷰 객실 전망이 가릴 수 있어 확인이 필요합니다.",
+    "updatedAt": "2026-12-26",
+    "source": "https://www.yeogi.com/overseas-accommodations/40951"
+   },
+   "weak": "건물 외관이 오래됐고 조식 메뉴가 이틀 이상 머물면 질린다는 의견과 앞쪽 공사로 뷰가 가린 사례가 있습니다."
   },
   {
    "id": "yeogi-okinawa-24753",
@@ -18079,14 +18165,14 @@
    "city": "다낭",
    "platform": "여기어때",
    "rating": 9.2,
-   "reviews": 20798,
+   "reviews": 25682,
    "scores": {},
    "loc": "손트라, 다낭, 베트남 · 다낭 (DAD-다낭 국제공항) 4.6km",
    "locShort": "손트라, 다낭",
    "room": "Superior Double Room · 호텔 4성급",
    "facil": "무료 Wi-Fi (모든 객실) · 수영장 일광욕 의자 · 스파 · 근처 건강 또는 미용 스파 · 사우나 · 시설 내 피트니스 클래스",
-   "price": 78243,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 2인 최저가(쿠폰 적용 표시가)",
+   "price": 78516,
+   "priceNote": "2026-12-26 03:09 KST 확인, 2027-01-26~27 1박 2인 최저가(4% 쿠폰 적용가)",
    "url": "https://www.yeogi.com/overseas-accommodations/188960",
    "pop": 84,
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sala+Danang+Beach+Hotel%2C+%EB%8B%A4%EB%82%AD%2C+%EB%B2%A0%ED%8A%B8%EB%82%A8",
@@ -18114,7 +18200,20 @@
     }
    ],
    "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-26",
+   "detail": {
+    "checkIn": "체크인은 14:00부터이며 만 18세 이상만 가능하고 비대면 체크인·체크아웃을 운영합니다.",
+    "checkOut": "체크아웃은 12:00까지이며 추가 요금을 내면 늦은 체크아웃이 가능합니다(객실 상황에 따라).",
+    "transport": "다낭 국제공항까지 4.6km, 미케 비치 도보 3분 거리이고 정해진 시간에 무료 왕복 공항 셔틀을 운행합니다.",
+    "breakfast": "조식은 리뷰에서 종류가 다양하고 쌀국수·오믈렛·스테이크가 나온다고 평가되며 매일 무료 리셉션이 열립니다.",
+    "pool": "25층 루프탑 수영장을 07:00~20:00 운영하며 오션뷰 전망이 좋지만 규모는 작다는 평가가 있습니다.",
+    "kids": "무료 어린이 클럽이 있고 만 5세 이하 아동은 침구 추가 없이 최대 2명까지 무료로 투숙할 수 있습니다.",
+    "nearby": "미케 비치 도보 3분, 박 마이 안 비치 도보 12분, 다낭 야시장 1.4km, 한 마켓 2.4km 거리입니다.",
+    "tips": "스파·마사지는 사전 예약이 필요하고 공항 픽업은 도착 24시간 전에 연락하며 주차·발레파킹은 무료입니다.",
+    "updatedAt": "2026-12-26",
+    "source": "https://www.yeogi.com/overseas-accommodations/188960"
+   },
+   "weak": "방음이 약하고 시설이 노후했다는 지적과 수영장·헬스장이 작고 한 시장까지는 택시를 이용해야 합니다."
   },
   {
    "id": "yeogi-danang-189273",
@@ -18216,15 +18315,15 @@
    "region": "vietnam",
    "city": "나트랑",
    "platform": "여기어때",
-   "rating": 9.0,
-   "reviews": 21954,
+   "rating": 8.9,
+   "reviews": 29315,
    "scores": {},
    "loc": "쩐푸 비치, 나트랑, 베트남 · 나트랑 (CXR-깜라인) 25.6km",
    "locShort": "쩐푸 비치, 나트랑",
    "room": "디럭스 시티뷰 트윈베드 · 호텔 5성급",
    "facil": "무료 Wi-Fi (모든 객실) · 아동용 수영장 · 수영장 일광욕 의자 · 스파 · 스파 트리트먼트 룸 · 사우나",
-   "price": 86104,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 2인 최저가(쿠폰 적용 표시가)",
+   "price": 86578,
+   "priceNote": "2026-12-26 03:09 KST 확인, 2027-01-26~27 1박 2인 최저가",
    "url": "https://www.yeogi.com/overseas-accommodations/192484",
    "pop": 83,
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Premier+Havana+Hotel%2C+%EB%82%98%ED%8A%B8%EB%9E%91%2C+%EB%B2%A0%ED%8A%B8%EB%82%A8",
@@ -18252,7 +18351,20 @@
     }
    ],
    "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-26",
+   "detail": {
+    "checkIn": "체크인은 15:00부터이며 만 18세 이상, 체크인 시 보증금이 필요할 수 있고 공항 픽업은 48시간 전 예약입니다.",
+    "checkOut": "체크아웃은 12:00까지이며 추가 요금을 내면 늦은 체크아웃이 가능합니다(객실 상황에 따라).",
+    "transport": "나트랑 깜라인 공항까지 25.6km이며 유료 공항 셔틀(차량당 VND480,000)을 도착 48시간 전 예약제로 운행합니다.",
+    "breakfast": "호텔에 4개 레스토랑이 있고 리뷰에서 조식 가짓수가 다양해 만족도가 높다고 평가되며 오션뷰를 보며 식사할 수 있습니다.",
+    "pool": "수영장과 아동용 수영장, 스파·스팀룸·사우나·요가 클래스를 운영하며 일부 리뷰는 수영장 보수 공사를 언급합니다.",
+    "kids": "아동용 수영장이 있고 만 5세 이하 아동 1명은 침구 추가 없이 무료로 투숙할 수 있습니다.",
+    "nearby": "나트랑 야시장 420m, 빈콤 플라자 레 탄 통 280m, 카인호아 박물관 700m, 나트랑역 1.4km 거리입니다.",
+    "tips": "수영장 이용 가능 여부와 공사 일정을 미리 확인하고, 스파·마사지는 사전 예약, 공항 셔틀은 유료입니다.",
+    "updatedAt": "2026-12-26",
+    "source": "https://www.yeogi.com/overseas-accommodations/192484"
+   },
+   "weak": "인접 공사로 인한 소음과 야간 클럽 소리, 조식 맛이 무난한 수준이라는 의견 및 시설 노후화가 언급됩니다."
   },
   {
    "id": "yeogi-nhatrang-347875",
@@ -18539,14 +18651,14 @@
    "city": "방콕",
    "platform": "여기어때",
    "rating": 8.9,
-   "reviews": 47539,
+   "reviews": 52229,
    "scores": {},
    "loc": "수쿰윗, 방콕, 태국 · 방콕 (DMK-돈므앙 국제공항) 20.6km",
    "locShort": "수쿰윗, 방콕",
    "room": "슈페리어룸 · 호텔 5성급",
    "facil": "무료 Wi-Fi (모든 객실) · 아동용 수영장 · 수영장 일광욕 의자 · 스파 · 근처 건강 또는 미용 스파 · 사우나",
-   "price": 214584,
-   "priceNote": "2026-12-11 확인, 12/19~20 1박 2인 최저가(쿠폰 적용 표시가)",
+   "price": 227082,
+   "priceNote": "2026-12-26 03:09 KST 확인, 2027-01-26~27 1박 2인 최저가",
    "url": "https://www.yeogi.com/overseas-accommodations/200955",
    "pop": 83,
    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Grande+Centre+Point+Hotel+Terminal+21%2C+%EB%B0%A9%EC%BD%95%2C+%ED%83%9C%EA%B5%AD",
@@ -18574,7 +18686,20 @@
     }
    ],
    "officialPhotoSrc": "여기어때 상품 사진(숙소 제공)",
-   "priceCheckedAt": "2026-12-11"
+   "priceCheckedAt": "2026-12-26",
+   "detail": {
+    "checkIn": "체크인은 14:00부터이며 만 18세 이상, 체크인 시 예약자 명의 신용카드와 신분증이 필요합니다.",
+    "checkOut": "체크아웃은 12:00까지이고 추가 요금으로 늦은 체크아웃을 요청할 수 있습니다(객실 상황에 따라).",
+    "transport": "Asok BTS역·Sukhumvit MRT역과 터미널 21 쇼핑몰이 건물과 직결되고 돈므앙 공항까지 20.6km입니다.",
+    "breakfast": "조식 뷔페는 06:30~10:30 운영하고 성인 THB800, 어린이 THB400 수준이며 조식 미포함 요금제도 있습니다.",
+    "pool": "루프탑 수영장과 아동용 수영장, 사우나·스파·피트니스·게임룸을 운영한다는 리뷰가 많습니다.",
+    "kids": "아동용 수영장과 무료 어린이 클럽·어린이용 장난감이 있고 만 11세 이하 1명은 기존 침구 사용 시 무료입니다.",
+    "nearby": "터미널 21 쇼핑몰 70m, Asok BTS역 80m, Sukhumvit역 160m, 벤짜킷티 공원 도보 10분 이내입니다.",
+    "tips": "셀프 주차는 무료이고 조식은 현장 결제, 스파는 사전 예약이 필요하며 반려동물 동반은 불가합니다.",
+    "updatedAt": "2026-12-26",
+    "source": "https://www.yeogi.com/overseas-accommodations/200955"
+   },
+   "weak": "같은 가격대에서 조식 가짓수가 적고 오래된 쇼핑몰이라는 의견, 아속역 주변 교통 체증이 심하다는 지적이 있습니다."
   },
   {
    "id": "yeogi-bangkok-384591",
